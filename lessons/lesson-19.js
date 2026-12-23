@@ -38,6 +38,9 @@ lessonData[19] = {
             'I, you, we, they และหลายสิ่งใช้ *have*: We *have finished*. (พวกเราทำเสร็จแล้ว)',
             'he, she, it และสิ่งเดียวใช้ *has*: The rain *has stopped*. (ฝนหยุดแล้ว)',
             'กริยาข้างหลังใช้รูปพิเศษ เรียกว่า กริยาช่อง 3 คำทั่วไปเติม ed เหมือนอดีต'
+          ],
+          form: [
+            'ทำแล้ว: ประธาน + have, has + V3'
           ]
         }
       ],
@@ -152,6 +155,11 @@ lessonData[19] = {
             'จบแล้ว: I *worked* here last year. (ปีที่แล้วฉันทำงานที่นี่)',
             'ยังทำอยู่ นับระยะเวลาใช้ *for*: I *have worked* here *for* 2 months. (ฉันทำงานที่นี่มา 2 เดือนแล้ว)',
             'ยังทำอยู่ บอกจุดเริ่มใช้ *since*: I *have worked* here *since* Monday. (ฉันทำงานที่นี่ตั้งแต่วันจันทร์)'
+          ],
+          form: [
+            'จบแล้ว: ประธาน + V2 + เวลาที่จบไปแล้ว',
+            'ยังทำอยู่: ประธาน + have, has + V3 + for + ระยะเวลา',
+            'ยังทำอยู่: ประธาน + have, has + V3 + since + จุดเริ่ม'
           ]
         }
       ],
@@ -209,6 +217,10 @@ lessonData[19] = {
             "ยังไม่ได้ทำ: I *haven't finished*. He *hasn't finished*. (ย่อมาจาก have not, has not)",
             'เคยไหม: *Have* you *ever* used this app? (คุณเคยใช้แอปนี้ไหม)',
             "ตอบ Yes, I *have*. หรือ No, I *haven't*."
+          ],
+          form: [
+            "ยังไม่ได้ทำ: ประธาน + haven't, hasn't + V3",
+            'เคยไหม: Have, Has + ประธาน + ever + V3?'
           ]
         }
       ],

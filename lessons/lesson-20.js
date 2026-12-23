@@ -38,6 +38,10 @@ lessonData[20] = {
             'ทำเอง: The company *exports* rice. (บริษัทส่งออกข้าว)',
             'ถูกทำ: Rice *is exported*. (ข้าวถูกส่งออก)',
             'ภาษาไทยมักไม่พูดคำว่า "ถูก" เช่น "ถุงใบนี้ผลิตในญี่ปุ่น" แต่อังกฤษต้องใช้ This bag *is made* in Japan.'
+          ],
+          form: [
+            'ทำเอง: ประธาน + V1 (he, she, it เติม s/es)',
+            'ถูกทำ: ประธาน + am, is, are + V3'
           ]
         }
       ],
@@ -90,6 +94,10 @@ lessonData[20] = {
           points: [
             "ไม่ถูกทำ ใส่ not หลัง is: This car *isn't made* here. (รถคันนี้ไม่ได้ผลิตที่นี่)",
             'ถาม ย้าย is มาข้างหน้า: *Is* this car *made* here? (รถคันนี้ผลิตที่นี่ไหม)'
+          ],
+          form: [
+            'ไม่ถูกทำ: ประธาน + am, is, are + not + V3',
+            'ถาม: Is, Are + ประธาน + V3?'
           ],
           verbs: true
         }
@@ -149,6 +157,10 @@ lessonData[20] = {
           points: [
             'ปัจจุบัน: The car *is* made here. อดีต: The car *was* made here in 2020.',
             'อยากบอกว่าใครทำ ใส่ *by* แปลว่า "โดย": This robot was made *by* my father. (หุ่นยนต์ตัวนี้ทำโดยพ่อของฉัน)'
+          ],
+          form: [
+            'ถูกทำไปแล้ว: ประธาน + was, were + V3',
+            'บอกคนทำ: ... + V3 + by + คนทำ'
           ]
         }
       ],

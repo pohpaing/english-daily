@@ -95,6 +95,10 @@ lessonData[18] = {
           points: [
             'because ตามด้วยเหตุ: I drink water *because* it is hot. (ฉันดื่มน้ำเพราะอากาศร้อน)',
             'so ตามด้วยผล: It is hot, *so* I drink water. (อากาศร้อน ฉันจึงดื่มน้ำ)'
+          ],
+          form: [
+            'ผล + because + เหตุ',
+            'เหตุ, so + ผล'
           ]
         }
       ],
@@ -152,6 +156,9 @@ lessonData[18] = {
             '*Although* it was cold, we played football. (ถึงแม้อากาศจะหนาว พวกเราก็เล่นฟุตบอล)',
             'ภาษาไทยพูด "ถึงแม้...แต่..." และ "เพราะ...จึง..." เป็นคู่',
             'กฎจำง่าย: ภาษาอังกฤษใช้คำเดียวพอ มี although แล้วไม่ใส่ but มี because แล้วไม่ใส่ so'
+          ],
+          form: [
+            'Although + เรื่องที่ขัดกัน, ผลที่เกิดขึ้น'
           ]
         }
       ],
@@ -273,6 +280,9 @@ lessonData[18] = {
             'If he *comes*, we *will go*. (ถ้าเขามา พวกเราจะไป)',
             'When he *comes*, we *will go*. (เมื่อเขามา พวกเราจะไป)',
             'กริยาหลัง if, when ใช้แบบปัจจุบัน จึงยังต้องเติม s ตามประธาน'
+          ],
+          form: [
+            'If, When + ประธาน + V1, ประธาน + will + V1'
           ]
         },
         {

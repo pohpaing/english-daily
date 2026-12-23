@@ -236,7 +236,7 @@ lessonData[14] = {
       teach: [
         {
           heading: 'ถามรายละเอียดของเรื่องที่ผ่านไปแล้ว',
-          text: 'เรียงเป็น คำถาม + did + ประธาน + กริยารูปเดิม',
+          text: 'ใส่ What, Where, When หรือ Why ไว้หน้า did',
           points: [
             '*What did* you *see*? (คุณเห็นอะไร)',
             '*Why did* they *move*? (ทำไมพวกเขาจึงย้าย)'
