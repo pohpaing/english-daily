@@ -24,35 +24,105 @@
 
 <body>
   <h1>สวัสดีค่ะแม่</h1>
-  <p>เติมคำให้ถูก: I ___ water.</p>
-  <button onclick="answer('drink')">drink</button>
-  <button onclick="answer('drinks')">drinks</button>
+  <h2>บทที่ 1: กริยาเติม s เมื่อไร</h2>
+  <p>ประธาน คือผู้ที่ทำกริยานั้นๆ ส่วนกริยา คือสิ่งที่ทำ</p>
+  <ul>
+    <li>I, you, we, they: กริยาไม่เติม s เช่น I run.</li>
+    <li>he, she, it หรือคนเดียว สิ่งเดียว: กริยาเติม s เช่น She runs.</li>
+  </ul>
+  <h3>เมื่อไรเติม es</h3>
+  <p>ถ้ากริยาลงท้ายด้วย s, sh, ch, x, o ให้เติม es แทน s</p>
+  <ul>
+    <li>wash เป็น washes เช่น She washes the car.</li>
+    <li>fix เป็น fixes เช่น He fixes the car.</li>
+  </ul>
+  <p id="question"></p>
+  <button id="choice0" onclick="check(0)"></button>
+  <button id="choice1" onclick="check(1)"></button>
   <p id="result"></p>
-  <div id="again" hidden>
-    <p>ลองอีกข้อ: She ___ rice.</p>
-    <button onclick="answerAgain('eat')">eat</button>
-    <button onclick="answerAgain('eats')">eats</button>
-    <p id="resultAgain"></p>
-  </div>
+  <button id="next" onclick="nextQuestion()" hidden>ข้อต่อไป</button>
+  <p id="summary"></p>
 
   <script>
-    function answer(word) {
+    const questions = [
+      {
+        text: 'I ___ water.',
+        choices: ['drink', 'drinks'],
+        correct: 'drink',
+        why: 'เพราะ I เป็นประธานพิเศษ กริยาไม่เติม s เหมือน you, we, they ส่วน he, she, it เติม s เช่น She drinks water.'
+      },
+      {
+        text: 'She ___ rice.',
+        choices: ['eat', 'eats'],
+        correct: 'eats',
+        why: 'เพราะ She คือคนเดียว กริยาต้องเติม s เหมือน he, it ส่วน I, you, we, they ไม่เติม s เช่น I eat rice.'
+      },
+      {
+        text: 'They ___ football.',
+        choices: ['play', 'plays'],
+        correct: 'play',
+        why: 'เพราะ They คือหลายคน กริยาไม่เติม s เหมือน I, you, we ส่วน he, she, it เติม s เช่น He plays football.'
+      },
+      {
+        text: 'My father ___ books.',
+        choices: ['read', 'reads'],
+        correct: 'reads',
+        why: 'เพราะ My father คือคนเดียว ใช้แทนด้วย he ได้ กริยาจึงต้องเติม s ส่วน I, you, we, they ไม่เติม s เช่น I read books.'
+      },
+      {
+        text: 'The bus ___ to Chiang Mai.',
+        choices: ['gos', 'goes'],
+        correct: 'goes',
+        why: 'เพราะ The bus คือสิ่งเดียว ใช้แทนด้วย it ได้ และ go ลงท้ายด้วย o จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I go to Chiang Mai.'
+      },
+      {
+        text: 'My mother ___ TV.',
+        choices: ['watches', 'watchs'],
+        correct: 'watches',
+        why: 'เพราะ My mother คือคนเดียว ใช้แทนด้วย she ได้ และ watch ลงท้ายด้วย ch จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I watch TV.'
+      }
+    ];
+    let current = 0;
+    let score = 0;
+
+    function lockChoices(locked) {
+      document.getElementById('choice0').disabled = locked;
+      document.getElementById('choice1').disabled = locked;
+    }
+
+    function showQuestion() {
+      const q = questions[current];
+      document.getElementById('question').textContent = 'เติมคำให้ถูก: ' + q.text;
+      document.getElementById('choice0').textContent = q.choices[0];
+      document.getElementById('choice1').textContent = q.choices[1];
+      lockChoices(false);
+    }
+
+    function check(number) {
+      const q = questions[current];
       const box = document.getElementById('result');
-      if (word === 'drink') {
-        box.textContent = 'ถูกต้อง! I ใช้ drink ไม่ต้องเติม s';
+      lockChoices(true);
+      if (q.choices[number] === q.correct) {
+        score = score + 1;
+        box.textContent = 'ถูกต้อง! ' + q.why;
       } else {
-        box.textContent = 'ยังไม่ใช่ คำตอบที่ถูกคือ drink เพราะ I เป็นประธานพิเศษ กริยาไม่เติม s เหมือน you, we, they ส่วน he, she, it จึงเติม s เช่น She drinks water.';
-        document.getElementById('again').hidden = false;
+        box.textContent = 'ยังไม่ใช่ คำตอบที่ถูกคือ ' + q.correct + ' ' + q.why;
+      }
+      if (current < questions.length - 1) {
+        document.getElementById('next').hidden = false;
+      } else {
+        document.getElementById('summary').textContent = 'จบบทที่ 1 แล้ว ได้ ' + score + ' จาก ' + questions.length + ' ข้อ';
       }
     }
-    function answerAgain(word) {
-      const box = document.getElementById('resultAgain');
-      if (word === 'eats') {
-        box.textContent = 'ถูกต้อง! She ใช้ eats ต้องเติม s';
-      } else {
-        box.textContent = 'ยังไม่ใช่ คำตอบที่ถูกคือ eats เพราะ She คือคนเดียว กริยาต้องเติม s เหมือน he, it ส่วน I, you, we, they ไม่เติม s เช่น I eat rice.';
-      }
+
+    function nextQuestion() {
+      current = current + 1;
+      showQuestion();
+      document.getElementById('result').textContent = '';
+      document.getElementById('next').hidden = true;
     }
+
+    showQuestion();
   </script>
 </body>
 
