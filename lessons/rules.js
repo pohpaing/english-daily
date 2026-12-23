@@ -1151,6 +1151,126 @@ const rules = {
     detail: 'told me to คือให้ทำ ส่วน told me not to คืออย่าทำ'
   },
 
+  // บทที่ 25
+  'subj-real': {
+    lesson: 25,
+    name: 'หาประธานตัวจริง ใส่วงเล็บแล้วข้ามไป',
+    detail: 'เจอ of, in, with, near หลังประธาน ให้ข้ามไปจนถึงกริยา เช่น The bags (in this shop) are cheap.',
+    wrong: 'The door of the rooms are old.',
+    right: 'The door of the rooms is old.'
+  },
+  'subj-and': {
+    lesson: 25,
+    name: 'มี and เชื่อม 2 คน 2 สิ่ง นับเป็นหลาย',
+    detail: 'จึงใช้ are และกริยาไม่เติม s',
+    wrong: 'Ann and Ben is late.',
+    right: 'Ann and Ben are late.'
+  },
+  'subj-each': {
+    lesson: 25,
+    name: 'each, every, everyone นับเป็นหนึ่ง',
+    detail: 'แปลเหมือนมีหลายคน แต่มองทีละคน จึงใช้ is, has หรือเติม s',
+    wrong: 'Everyone are here.',
+    right: 'Everyone is here.'
+  },
+  'subj-one-of': {
+    lesson: 25,
+    name: 'one of ให้ดูที่ one',
+    detail: 'one of แปลว่า หนึ่งใน ตามด้วยหลายสิ่ง แต่กริยาเป็นแบบสิ่งเดียว',
+    wrong: 'One of the cars are old.',
+    right: 'One of the cars is old.'
+  },
+  'subj-several': {
+    lesson: 25,
+    name: 'both, several, many นับเป็นหลาย',
+    detail: 'จึงใช้ are และกริยาไม่เติม s',
+    wrong: 'Both cars is old.',
+    right: 'Both cars are old.'
+  },
+  'time-clue': {
+    lesson: 25,
+    name: 'คำบอกเวลาชี้รูปกริยา',
+    detail: 'in 2020 เกิดในปีนั้นและจบแล้ว ใช้กริยาช่อง 2 ส่วน since 2020 เริ่มปีนั้นและยังไม่จบ ใช้ have, has กับกริยาช่อง 3',
+    wrong: 'He worked here since 2020.',
+    right: 'He has worked here since 2020.'
+  },
+  'one-verb': {
+    lesson: 25,
+    name: '1 ประธาน ต่อ 1 กริยา',
+    detail: 'กริยาตัวที่สองต้องมี who, which, that นำหน้า และถ้ายังไม่มีกริยาเลย ต้องใส่ is, are',
+    wrong: 'The man lives here is a doctor.',
+    right: 'The man who lives here is a doctor.'
+  },
+  'listen-subject': {
+    lesson: 25,
+    name: 'ฟังให้ออกว่าประธานคืออะไร',
+    detail: 'คำที่อยู่หลัง of, in, with เป็นแค่ส่วนขยาย'
+  },
+  'listen-still': {
+    lesson: 25,
+    name: 'ฟังว่ายังทำอยู่ หรือจบแล้ว',
+    detail: 'have, has กับ since คือยังไม่จบ ส่วนกริยาช่อง 2 กับ in ปีที่ผ่านมา คือจบแล้ว'
+  },
+
+  // บทที่ 26
+  'form-noun': {
+    lesson: 26,
+    name: 'หลัง a, the, my ที่ไม่มีคำนามตามมา ใช้คำนาม',
+    detail: 'ดูคำหน้าและคำหลังช่องว่างก่อนแปล เช่น This is a success.',
+    wrong: 'This is a successful.',
+    right: 'This is a success.'
+  },
+  'form-adj': {
+    lesson: 26,
+    name: 'หน้าคำนาม ใช้คำบอกลักษณะ',
+    detail: 'เช่น a successful team ทีมที่ประสบความสำเร็จ',
+    wrong: 'a successfully team',
+    right: 'a successful team'
+  },
+  'form-adv': {
+    lesson: 26,
+    name: 'บอกว่าทำอย่างไร ใช้คำเติม ly',
+    detail: 'เช่น She worked successfully. ส่วนหน้าคำนามไม่เติม ly',
+    wrong: 'She worked successful.',
+    right: 'She worked successfully.'
+  },
+  'form-ending': {
+    lesson: 26,
+    name: 'ท้ายคำบอกหน้าที่',
+    detail: 'tion, sion, ment, ness เป็นคำนาม ส่วน ful, ive, able เป็นคำบอกลักษณะ และ ly มักบอกวิธีทำ'
+  },
+  'ed-ing-adj': {
+    lesson: 26,
+    name: 'ing แปลว่า น่า... ส่วน ed แปลว่า รู้สึก...',
+    detail: 'เช่น I am bored. ฉันรู้สึกเบื่อ ส่วน The film is boring. หนังน่าเบื่อ',
+    wrong: 'The film is bored.',
+    right: 'The film is boring.'
+  },
+  'parallel': {
+    lesson: 26,
+    name: 'มี and แล้วต้องเป็นรูปเดียวกัน',
+    detail: 'ดูตัวที่อยู่หน้า and แล้วทำตาม เช่น ตัวแรกเติม ing ตัวที่เหลือก็เติม ing',
+    wrong: 'I like swimming and run.',
+    right: 'I like swimming and running.'
+  },
+  'pair-words': {
+    lesson: 26,
+    name: 'คำเชื่อมที่มาเป็นคู่',
+    detail: 'both คู่กับ and, either คู่กับ or, not only คู่กับ but also',
+    wrong: 'This phone is both cheap or good.',
+    right: 'This phone is both cheap and good.'
+  },
+  'listen-ed-ing': {
+    lesson: 26,
+    name: 'ฟังท้ายคำว่า ed หรือ ing',
+    detail: 'bored รู้สึกเบื่อ ส่วน boring น่าเบื่อ'
+  },
+  'listen-pair': {
+    lesson: 26,
+    name: 'ฟังคำที่มาเป็นคู่',
+    detail: 'either กับ or เลือกอย่างเดียว ส่วน not only กับ but also คือทั้งสองอย่าง'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,
