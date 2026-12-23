@@ -73,7 +73,7 @@ function makeReview() {
         for (const question of [main, main.retry]) {
           if (question) {
             byRule[question.rule] = byRule[question.rule] || [];
-            byRule[question.rule].push({ ...question, passage: part.passage, retry: null });
+            byRule[question.rule].push({ ...question, passage: part.passage || question.passage, retry: null });
           }
         }
       }
