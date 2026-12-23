@@ -39,11 +39,13 @@ const lesson = {
       questions: [
         {
           text: 'I ___ at home.',
+          thai: 'ฉันอยู่ที่บ้าน',
           choices: ['am', 'is'],
           correct: 'am',
           why: 'เพราะ I ใช้ am เท่านั้น ส่วน he, she, it ใช้ is เช่น She is at home.',
           retry: {
             text: 'I ___ busy today.',
+            thai: 'วันนี้ฉันยุ่ง',
             choices: ['are', 'am'],
             correct: 'am',
             why: 'เพราะ I ใช้ am เท่านั้น ส่วน you, we, they ใช้ are เช่น They are busy today.'
@@ -51,11 +53,13 @@ const lesson = {
         },
         {
           text: 'The weather ___ hot today.',
+          thai: 'วันนี้อากาศร้อน',
           choices: ['is', 'are'],
           correct: 'is',
           why: 'เพราะ The weather คือสิ่งเดียว ใช้แทนด้วย it ได้ จึงใช้ is ส่วนหลายคนหรือหลายสิ่งใช้ are เช่น They are hot.',
           retry: {
             text: 'The air ___ bad today.',
+            thai: 'วันนี้คุณภาพอากาศแย่',
             choices: ['are', 'is'],
             correct: 'is',
             why: 'เพราะ The air คือสิ่งเดียว ใช้แทนด้วย it ได้ จึงใช้ is ส่วนหลายสิ่งใช้ are เช่น The phones are bad.'
@@ -63,11 +67,13 @@ const lesson = {
         },
         {
           text: 'We ___ safe.',
+          thai: 'พวกเราปลอดภัย',
           choices: ['is', 'are'],
           correct: 'are',
           why: 'เพราะ We คือหลายคน จึงใช้ are เหมือน you, they ส่วนคนเดียวใช้ is เช่น He is safe.',
           retry: {
             text: 'They ___ busy.',
+            thai: 'พวกเขายุ่ง',
             choices: ['is', 'are'],
             correct: 'are',
             why: 'เพราะ They คือหลายคน จึงใช้ are เหมือน you, we ส่วนคนเดียวใช้ is เช่น She is busy.'
@@ -93,11 +99,13 @@ const lesson = {
       questions: [
         {
           text: 'The prices ___ high.',
+          thai: 'ราคา (หลายราคา) สูง',
           choices: ['is', 'are'],
           correct: 'are',
           why: 'เพราะ prices มี s คือหลายราคา จึงใช้ are ส่วนราคาเดียวใช้ is เช่น The price is high.',
           retry: {
             text: 'The phones ___ new.',
+            thai: 'โทรศัพท์ (หลายเครื่อง) ใหม่',
             choices: ['is', 'are'],
             correct: 'are',
             why: 'เพราะ phones มี s คือหลายเครื่อง จึงใช้ are ส่วนเครื่องเดียวใช้ is เช่น The phone is new.'
@@ -105,11 +113,13 @@ const lesson = {
         },
         {
           text: 'The news ___ bad today.',
+          thai: 'ข่าววันนี้ไม่ดี',
           choices: ['is', 'are'],
           correct: 'is',
           why: 'เพราะ news เป็นคำพิเศษ มี s แต่ใช้ is เสมอ ต่างจาก messages ที่เป็นหลายข้อความ เช่น The messages are bad.',
           retry: {
             text: 'The news ___ on my phone.',
+            thai: 'ข่าวอยู่ในโทรศัพท์ของฉัน',
             choices: ['are', 'is'],
             correct: 'is',
             why: 'เพราะ news มี s แต่ใช้ is เสมอ ต่างจาก messages ที่ใช้ are เช่น The messages are on my phone.'
@@ -134,11 +144,13 @@ const lesson = {
       questions: [
         {
           text: 'The message ___ safe.',
+          thai: 'ข้อความไม่ปลอดภัย',
           choices: ['is not', 'not is'],
           correct: 'is not',
           why: 'เพราะ not ต้องอยู่หลัง is ถ้าไม่มี not ความหมายจะตรงข้าม เช่น The message is safe.',
           retry: {
             text: 'I ___ busy.',
+            thai: 'ฉันไม่ยุ่ง',
             choices: ['not am', 'am not'],
             correct: 'am not',
             why: 'เพราะ not ต้องอยู่หลัง am ถ้าไม่มี not ความหมายจะตรงข้าม เช่น I am busy.'
@@ -146,11 +158,13 @@ const lesson = {
         },
         {
           text: 'The prices ___ high today.',
+          thai: 'วันนี้ราคา (หลายราคา) ไม่สูง',
           choices: ['is not', 'are not'],
           correct: 'are not',
           why: 'เพราะ prices คือหลายราคา จึงใช้ are แล้วตามด้วย not ส่วนราคาเดียวใช้ is not เช่น The price is not high.',
           retry: {
             text: 'We ___ at home.',
+            thai: 'พวกเราไม่ได้อยู่ที่บ้าน',
             choices: ['is not', 'are not'],
             correct: 'are not',
             why: 'เพราะ We คือหลายคน จึงใช้ are แล้วตามด้วย not ส่วนคนเดียวใช้ is not เช่น He is not at home.'
@@ -165,6 +179,7 @@ const lesson = {
         { heading: 'อ่านเรื่องสั้น', text: 'อ่านแล้วตอบคำถามด้านล่าง ไม่ต้องแปลทุกคำ', points: [] }
       ],
       passage: 'Today is Monday. The weather is hot and the air is not good. My sister is at home. She reads the news on her phone. The prices are high today. Then she sees a message. The message is not safe. She calls the bank.',
+      passageThai: 'วันนี้วันจันทร์ อากาศร้อนและคุณภาพอากาศไม่ดี พี่สาวหรือน้องสาวของฉันอยู่ที่บ้าน เธออ่านข่าวในโทรศัพท์ วันนี้ราคาสูง แล้วเธอก็เห็นข้อความหนึ่ง ข้อความนั้นไม่ปลอดภัย เธอโทรหาธนาคาร',
       questions: [
         {
           text: 'พี่สาวหรือน้องสาวอยู่ที่ไหน',
@@ -202,12 +217,14 @@ const lesson = {
         {
           text: 'โทรศัพท์เป็นอย่างไร',
           say: 'The phones are not new.',
+          thai: 'โทรศัพท์ (หลายเครื่อง) ไม่ใหม่',
           choices: ['ใหม่', 'ไม่ใหม่'],
           correct: 'ไม่ใหม่',
           why: 'เพราะประโยคคือ The phones are not new. มี not หลัง are ถ้าใหม่จะเป็น The phones are new.',
           retry: {
             text: 'ข้อความเป็นอย่างไร',
             say: 'The message is safe.',
+            thai: 'ข้อความปลอดภัย',
             choices: ['ปลอดภัย', 'ไม่ปลอดภัย'],
             correct: 'ปลอดภัย',
             why: 'เพราะประโยคคือ The message is safe. ไม่มี not ถ้าไม่ปลอดภัยจะเป็น The message is not safe.'
@@ -216,12 +233,14 @@ const lesson = {
         {
           text: 'วันนี้อากาศเป็นอย่างไร',
           say: 'The weather is not hot today.',
+          thai: 'วันนี้อากาศไม่ร้อน',
           choices: ['ร้อน', 'ไม่ร้อน'],
           correct: 'ไม่ร้อน',
           why: 'เพราะประโยคคือ The weather is not hot today. มี not หลัง is ถ้าร้อนจะเป็น The weather is hot today.',
           retry: {
             text: 'ราคาเป็นอย่างไร',
             say: 'The prices are not high.',
+            thai: 'ราคา (หลายราคา) ไม่สูง',
             choices: ['สูง', 'ไม่สูง'],
             correct: 'ไม่สูง',
             why: 'เพราะประโยคคือ The prices are not high. มี not หลัง are ถ้าสูงจะเป็น The prices are high.'
@@ -239,60 +258,70 @@ const lesson = {
       questions: [
         {
           text: 'My mother ___ busy today.',
+          thai: 'วันนี้แม่ของฉันยุ่ง',
           choices: ['am', 'is', 'are'],
           correct: 'is',
           why: 'เพราะ My mother คือคนเดียว ใช้แทนด้วย she ได้ จึงใช้ is ส่วนหลายคนใช้ are เช่น They are busy today.'
         },
         {
           text: 'The messages ___ on my phone.',
+          thai: 'ข้อความ (หลายข้อความ) อยู่ในโทรศัพท์ของฉัน',
           choices: ['am', 'is', 'are'],
           correct: 'are',
           why: 'เพราะ messages คือหลายข้อความ จึงใช้ are ส่วนข้อความเดียวใช้ is เช่น The message is on my phone.'
         },
         {
           text: 'I ___ not at home.',
+          thai: 'ฉันไม่ได้อยู่ที่บ้าน',
           choices: ['am', 'is', 'are'],
           correct: 'am',
           why: 'เพราะ I ใช้ am เท่านั้น แม้มี not ตามหลัง ส่วนคนเดียวอื่น ๆ ใช้ is เช่น He is not at home.'
         },
         {
           text: 'The news ___ good today.',
+          thai: 'ข่าววันนี้ดี',
           choices: ['am', 'is', 'are'],
           correct: 'is',
           why: 'เพราะ news ใช้ is เสมอ แม้มี s ต่างจาก prices ที่ใช้ are เช่น The prices are good today.'
         },
         {
           text: 'You ___ safe here.',
+          thai: 'คุณปลอดภัยที่นี่',
           choices: ['am', 'is', 'are'],
           correct: 'are',
           why: 'เพราะ You ใช้ are แม้พูดกับคนเดียว ส่วน he, she, it ใช้ is เช่น She is safe here.'
         },
         {
           text: 'My sister and I ___ at home.',
+          thai: 'ฉันกับพี่สาวหรือน้องสาวอยู่ที่บ้าน',
           choices: ['am', 'is', 'are'],
           correct: 'are',
           why: 'เพราะ My sister and I คือสองคน เท่ากับ we จึงใช้ are อย่าดูแค่คำว่า I เทียบกับ I am at home.'
         },
         {
           text: 'ประโยคไหนถูก',
+          thai: 'คุณภาพอากาศไม่ดี',
           choices: ['The air is not good.', 'The air not is good.', 'The air are not good.'],
           correct: 'The air is not good.',
           why: 'เพราะ The air คือสิ่งเดียวจึงใช้ is และ not ต้องอยู่หลัง is ส่วนหลายสิ่งใช้ are not เช่น The phones are not good.'
         },
         {
           text: 'My brother ___ the news.',
+          thai: 'พี่ชายหรือน้องชายของฉันอ่านข่าว',
           choices: ['read', 'reads'],
           correct: 'reads',
           why: 'เพราะ My brother คือคนเดียว กริยาจึงเติม s ส่วน I, you, we, they ไม่เติม เช่น I read the news.'
         },
         {
           text: 'They ___ in a bank.',
+          thai: 'พวกเขาทำงานในธนาคาร',
           choices: ['work', 'works'],
           correct: 'work',
           why: 'เพราะ They คือหลายคน กริยาไม่เติม s ส่วนคนเดียวเติม s เช่น She works in a bank.'
         },
         {
           text: 'My father ___ English.',
+          thai: 'พ่อของฉันสอนภาษาอังกฤษ',
           choices: ['teachs', 'teaches'],
           correct: 'teaches',
           why: 'เพราะ My father คือคนเดียว และ teach ลงท้ายด้วย ch จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I teach English.'

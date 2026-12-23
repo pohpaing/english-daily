@@ -46,3 +46,9 @@ button {
   border-radius: 8px;
   line-height: 1.6;
 }
+
+/* คำแปลหลังตอบ */
+#translation:not(:empty) {
+  padding-left: 12px;
+  border-left: 4px solid #767676;
+}

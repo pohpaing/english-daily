@@ -128,6 +128,7 @@ function clearQuestion() {
   find('sentence').textContent = '';
   find('choices').replaceChildren();
   find('result').textContent = '';
+  find('translation').textContent = '';
   find('summary').textContent = '';
   find('next').hidden = true;
 }
@@ -170,6 +171,11 @@ function check(number) {
     find('result').textContent = 'ยังไม่ใช่ คำตอบที่ถูกคือ ' + q.correct + ' ' + q.why;
   }
 
+  // คำแปลแสดงหลังตอบเท่านั้น จะได้ไม่เฉลยไปก่อน
+  if (q.thai) {
+    find('translation').textContent = 'แปล: ' + q.thai;
+  }
+
   // นับคะแนนเฉพาะข้อหลัก
   if (isCorrect && !retrying) {
     score = score + 1;
@@ -204,6 +210,11 @@ function finishPart() {
     }
   }
   find('summary').textContent = message;
+
+  // อ่านจบครบทุกข้อแล้วจึงแสดงคำแปลทั้งเรื่อง
+  if (part.passageThai) {
+    find('translation').textContent = 'แปลทั้งเรื่อง: ' + part.passageThai;
+  }
 
   if (!isLastPart) {
     showNext('part', 'ไปตอนต่อไป');

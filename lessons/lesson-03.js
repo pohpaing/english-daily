@@ -112,11 +112,13 @@ const lesson = {
         },
         {
           text: 'Their account ___ safe.',
+          thai: 'บัญชีของพวกเขาปลอดภัย',
           choices: ['are', 'is'],
           correct: 'is',
           why: 'เพราะ account มีบัญชีเดียว จึงใช้ is แม้เจ้าของมีหลายคน ถ้ามีหลายบัญชีใช้ are เช่น Their accounts are safe.',
           retry: {
             text: 'Their phones ___ old.',
+            thai: 'โทรศัพท์ (หลายเครื่อง) ของพวกเขาเก่า',
             choices: ['is', 'are'],
             correct: 'are',
             why: 'เพราะ phones คือหลายเครื่อง จึงใช้ are ถ้ามีเครื่องเดียวใช้ is เช่น Their phone is old.'
@@ -141,11 +143,13 @@ const lesson = {
       questions: [
         {
           text: 'โทรศัพท์อยู่ในมือฉัน: ___ is my phone.',
+          thai: 'นี่คือโทรศัพท์ของฉัน',
           choices: ['This', 'That'],
           correct: 'This',
           why: 'เพราะอยู่ใกล้ตัวใช้ this ถ้าอยู่ไกลใช้ that เช่น That is my phone.',
           retry: {
             text: 'ลิงก์อยู่บนหน้าจอตรงหน้าเรา: ___ link is safe.',
+            thai: 'ลิงก์นี้ปลอดภัย',
             choices: ['That', 'This'],
             correct: 'This',
             why: 'เพราะอยู่ใกล้ตัวใช้ this ถ้าอยู่ไกลใช้ that เช่น That link is safe.'
@@ -153,11 +157,13 @@ const lesson = {
         },
         {
           text: 'โทรศัพท์อยู่อีกฝั่งของห้อง: ___ is your phone.',
+          thai: 'นั่นคือโทรศัพท์ของคุณ',
           choices: ['This', 'That'],
           correct: 'That',
           why: 'เพราะอยู่ไกลตัวใช้ that ถ้าอยู่ใกล้ใช้ this เช่น This is your phone.',
           retry: {
             text: 'รูปอยู่บนผนังอีกฝั่ง: ___ photo is old.',
+            thai: 'รูปนั้นเก่า',
             choices: ['That', 'This'],
             correct: 'That',
             why: 'เพราะอยู่ไกลตัวใช้ that ถ้าอยู่ใกล้ใช้ this เช่น This photo is old.'
@@ -172,6 +178,7 @@ const lesson = {
         { heading: 'อ่านเรื่องสั้น', text: 'อ่านแล้วตอบคำถามด้านล่าง ไม่ต้องแปลทุกคำ', points: [] }
       ],
       passage: 'My brother is at home. His phone is old and the battery is low. He sees a message: "Your account is not safe." He reads the message and calls his bank. His account is safe. That message is not safe.',
+      passageThai: 'พี่ชายหรือน้องชายของฉันอยู่ที่บ้าน โทรศัพท์ของเขาเก่าและแบตเตอรี่เหลือน้อย เขาเห็นข้อความว่า "บัญชีของคุณไม่ปลอดภัย" เขาอ่านข้อความแล้วโทรหาธนาคารของเขา บัญชีของเขาปลอดภัย ข้อความนั้นต่างหากที่ไม่ปลอดภัย',
       questions: [
         {
           text: 'โทรศัพท์ของพี่ชายหรือน้องชายเป็นอย่างไร',
@@ -209,12 +216,14 @@ const lesson = {
         {
           text: 'รหัสผ่านของใคร',
           say: 'Her password is not safe.',
+          thai: 'รหัสผ่านของเธอไม่ปลอดภัย',
           choices: ['ของผู้ชาย', 'ของผู้หญิง'],
           correct: 'ของผู้หญิง',
           why: 'เพราะประโยคคือ Her password is not safe. คำว่า her คือของผู้หญิง ถ้าของผู้ชายจะเป็น His password is not safe.',
           retry: {
             text: 'แบตเตอรี่ของใคร',
             say: 'His battery is low.',
+            thai: 'แบตเตอรี่ของเขาเหลือน้อย',
             choices: ['ของผู้ชาย', 'ของผู้หญิง'],
             correct: 'ของผู้ชาย',
             why: 'เพราะประโยคคือ His battery is low. คำว่า his คือของผู้ชาย ถ้าของผู้หญิงจะเป็น Her battery is low.'
@@ -223,12 +232,14 @@ const lesson = {
         {
           text: 'รูปของใคร',
           say: 'That is our photo.',
+          thai: 'นั่นคือรูปของเรา',
           choices: ['ของเรา', 'ของพวกเขา'],
           correct: 'ของเรา',
           why: 'เพราะประโยคคือ That is our photo. คำว่า our คือของเรา ถ้าของพวกเขาจะเป็น That is their photo.',
           retry: {
             text: 'แอปของใคร',
             say: 'This is their app.',
+            thai: 'นี่คือแอปของพวกเขา',
             choices: ['ของเรา', 'ของพวกเขา'],
             correct: 'ของพวกเขา',
             why: 'เพราะประโยคคือ This is their app. คำว่า their คือของพวกเขา ถ้าของเราจะเป็น This is our app.'
@@ -270,36 +281,42 @@ const lesson = {
         },
         {
           text: 'Our phones ___ new.',
+          thai: 'โทรศัพท์ (หลายเครื่อง) ของเราใหม่',
           choices: ['am', 'is', 'are'],
           correct: 'are',
           why: 'เพราะ phones คือหลายเครื่อง ให้ดูที่สิ่งของ ไม่ใช่เจ้าของ ถ้ามีเครื่องเดียวใช้ is เช่น Our phone is new.'
         },
         {
           text: 'ชี้คนที่ยืนอยู่ไกล ๆ: ___ is my mother.',
+          thai: 'นั่นคือแม่ของฉัน',
           choices: ['This', 'That', 'Her'],
           correct: 'That',
           why: 'เพราะอยู่ไกลตัวใช้ that ส่วน her แปลว่าของเธอ ถ้าอยู่ใกล้ใช้ this เช่น This is my mother.'
         },
         {
           text: 'ประโยคไหนถูก',
+          thai: 'นี่คือโทรศัพท์ของเขา',
           choices: ['This is his phone.', 'This is he phone.', 'This is phone his.'],
           correct: 'This is his phone.',
           why: 'เพราะ he เปลี่ยนเป็น his และเจ้าของอยู่หน้าสิ่งของ ส่วน he ใช้เป็นประธาน เช่น He is busy.'
         },
         {
           text: 'The news ___ on my screen.',
+          thai: 'ข่าวอยู่บนหน้าจอของฉัน',
           choices: ['am', 'is', 'are'],
           correct: 'is',
           why: 'เพราะ news มี s แต่ใช้ is เสมอ ต่างจาก photos ที่ใช้ are เช่น The photos are on my screen.'
         },
         {
           text: 'Your photos ___ old.',
+          thai: 'รูป (หลายรูป) ของคุณไม่เก่า',
           choices: ['is not', 'are not', 'not are'],
           correct: 'are not',
           why: 'เพราะ photos คือหลายรูป จึงใช้ are และ not อยู่หลัง are ถ้ามีรูปเดียวใช้ is not เช่น Your photo is not old.'
         },
         {
           text: 'My sister ___ her phone.',
+          thai: 'พี่สาวหรือน้องสาวของฉันซ่อมโทรศัพท์ของเธอ',
           choices: ['fix', 'fixs', 'fixes'],
           correct: 'fixes',
           why: 'เพราะ My sister คือคนเดียว และ fix ลงท้ายด้วย x จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I fix my phone.'

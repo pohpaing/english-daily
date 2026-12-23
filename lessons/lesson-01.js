@@ -30,11 +30,13 @@ const lesson = {
       questions: [
         {
           text: 'I ___ water.',
+          thai: 'ฉันดื่มน้ำ',
           choices: ['drink', 'drinks'],
           correct: 'drink',
           why: 'เพราะ I เป็นประธานพิเศษ กริยาไม่เติม s เหมือน you, we, they ส่วน he, she, it เติม s เช่น She drinks water.',
           retry: {
             text: 'You ___ English.',
+            thai: 'คุณพูดภาษาอังกฤษ',
             choices: ['speak', 'speaks'],
             correct: 'speak',
             why: 'เพราะ You กริยาไม่เติม s เหมือน I, we, they แม้พูดกับคนเดียว ส่วน he, she, it เติม s เช่น He speaks English.'
@@ -42,11 +44,13 @@ const lesson = {
         },
         {
           text: 'She ___ rice.',
+          thai: 'เธอกินข้าว',
           choices: ['eat', 'eats'],
           correct: 'eats',
           why: 'เพราะ She คือคนเดียว กริยาต้องเติม s เหมือน he, it ส่วน I, you, we, they ไม่เติม s เช่น I eat rice.',
           retry: {
             text: 'He ___ milk.',
+            thai: 'เขาชอบนม',
             choices: ['like', 'likes'],
             correct: 'likes',
             why: 'เพราะ He คือคนเดียว กริยาต้องเติม s เหมือน she, it ส่วน I, you, we, they ไม่เติม s เช่น I like milk.'
@@ -54,11 +58,13 @@ const lesson = {
         },
         {
           text: 'They ___ football.',
+          thai: 'พวกเขาเล่นฟุตบอล',
           choices: ['play', 'plays'],
           correct: 'play',
           why: 'เพราะ They คือหลายคน กริยาไม่เติม s เหมือน I, you, we ส่วน he, she, it เติม s เช่น He plays football.',
           retry: {
             text: 'We ___ rice.',
+            thai: 'พวกเราหุงข้าว',
             choices: ['cook', 'cooks'],
             correct: 'cook',
             why: 'เพราะ We คือหลายคน กริยาไม่เติม s เหมือน I, you, they ส่วน he, she, it เติม s เช่น She cooks rice.'
@@ -66,11 +72,13 @@ const lesson = {
         },
         {
           text: 'My father ___ books.',
+          thai: 'พ่อของฉันอ่านหนังสือ',
           choices: ['read', 'reads'],
           correct: 'reads',
           why: 'เพราะ My father คือคนเดียว ใช้แทนด้วย he ได้ กริยาจึงต้องเติม s ส่วน I, you, we, they ไม่เติม s เช่น I read books.',
           retry: {
             text: 'My mom ___ cookies.',
+            thai: 'แม่ของฉันอบคุกกี้',
             choices: ['bake', 'bakes'],
             correct: 'bakes',
             why: 'เพราะ My mom คือคนเดียว ใช้แทนด้วย she ได้ กริยาจึงต้องเติม s ส่วน I, you, we, they ไม่เติม s เช่น I bake cookies.'
@@ -78,11 +86,13 @@ const lesson = {
         },
         {
           text: 'The bus ___ to Chiang Mai.',
+          thai: 'รถบัสไปเชียงใหม่',
           choices: ['go', 'goes'],
           correct: 'goes',
           why: 'เพราะ The bus คือสิ่งเดียว ใช้แทนด้วย it ได้ และ go ลงท้ายด้วย o จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I go to Chiang Mai.',
           retry: {
             text: 'She ___ her homework.',
+            thai: 'เธอทำการบ้านของเธอ',
             choices: ['do', 'does'],
             correct: 'does',
             why: 'เพราะ She คือคนเดียว และ do ลงท้ายด้วย o จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I do my homework.'
@@ -90,11 +100,13 @@ const lesson = {
         },
         {
           text: 'My mother ___ TV.',
+          thai: 'แม่ของฉันดูทีวี',
           choices: ['watches', 'watchs'],
           correct: 'watches',
           why: 'เพราะ My mother คือคนเดียว ใช้แทนด้วย she ได้ และ watch ลงท้ายด้วย ch จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I watch TV.',
           retry: {
             text: 'He ___ his teeth.',
+            thai: 'เขาแปรงฟัน',
             choices: ['brushs', 'brushes'],
             correct: 'brushes',
             why: 'เพราะ He คือคนเดียว และ brush ลงท้ายด้วย sh จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I brush my teeth.'
