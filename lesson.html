@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>อังกฤษวันละนิด</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="big-link" href="index.html">กลับหน้าแรก</a>
+  <h1 id="title">กำลังเปิดบทเรียน</h1>
+  <div id="parts"></div>
+  <div id="teach"></div>
+
+  <p id="question"></p>
+  <div id="listen" hidden>
+    <button onclick="playQuestion()">ฟังเสียง</button>
+    <button onclick="showSentence()">ไม่ได้ยิน ดูประโยค</button>
+    <p id="sentence" lang="en"></p>
+  </div>
+  <div id="choices"></div>
+  <p id="result" aria-live="polite"></p>
+  <p id="summary"></p>
+  <button id="next" onclick="goNext()" hidden>ข้อต่อไป</button>
+
+  <script src="lessons/list.js"></script>
+  <script src="lesson.js"></script>
+</body>
+
+</html>
