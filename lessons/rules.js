@@ -1,29 +1,38 @@
 // ชื่อกฎทั้งหมด หน้าสถิติใช้รวมข้อที่พลาดตามกฎ
 // name คือชื่อสั้น ส่วน detail คือคำอธิบายพร้อมตัวอย่าง
+// wrong กับ right คือตัวอย่างที่มักพลาดกับแบบที่ถูก แสดงในหน้าเคล็ดลับ ไม่ต้องมีทุกกฎ
 // แก้ name และ detail ได้ แต่ห้ามเปลี่ยนรหัสด้านหน้า เพราะประวัติเก่าอ้างถึงรหัสนี้
 const rules = {
   // บทที่ 1
   's-none': {
     lesson: 1,
     name: 'I, you, we, they กริยาไม่เติม s',
-    detail: 'ใช้กริยารูปเดิม เช่น I drink water. ต่างจาก She drinks water.'
+    detail: 'ใช้กริยารูปเดิม เช่น I drink water. ต่างจาก She drinks water.',
+    wrong: 'I drinks water.',
+    right: 'I drink water.'
   },
   's-add': {
     lesson: 1,
     name: 'คนเดียว สิ่งเดียว กริยาเติม s',
-    detail: 'he, she, it หรือคนเดียว เช่น My father กริยาต้องเติม s เช่น My father reads books.'
+    detail: 'he, she, it หรือคนเดียว เช่น My father กริยาต้องเติม s เช่น My father reads books.',
+    wrong: 'She drink water.',
+    right: 'She drinks water.'
   },
   'es-add': {
     lesson: 1,
     name: 'กริยาลงท้ายด้วย s, sh, ch, x, o เติม es',
-    detail: 'ใช้กับ he, she, it หรือคนเดียว สิ่งเดียว เช่น watch เป็น watches, go เป็น goes, fix เป็น fixes'
+    detail: 'ใช้กับ he, she, it หรือคนเดียว สิ่งเดียว เช่น watch เป็น watches, go เป็น goes, fix เป็น fixes',
+    wrong: 'She watchs TV.',
+    right: 'She watches TV.'
   },
 
   // บทที่ 2
   'be-am': {
     lesson: 2,
     name: 'I ใช้ am',
-    detail: 'I ใช้ am คำเดียวเท่านั้น เช่น I am at home. แม้มี not ก็ยังใช้ am เช่น I am not busy.'
+    detail: 'I ใช้ am คำเดียวเท่านั้น เช่น I am at home. แม้มี not ก็ยังใช้ am เช่น I am not busy.',
+    wrong: 'I busy.',
+    right: 'I am busy.'
   },
   'be-is': {
     lesson: 2,
@@ -33,17 +42,23 @@ const rules = {
   'be-are': {
     lesson: 2,
     name: 'you, we, they และหลายสิ่ง ใช้ are',
-    detail: 'เช่น The prices are high. ส่วน you ใช้ are แม้พูดกับคนเดียว และ My sister and I เท่ากับ we จึงใช้ are'
+    detail: 'เช่น The prices are high. ส่วน you ใช้ are แม้พูดกับคนเดียว และ My sister and I เท่ากับ we จึงใช้ are',
+    wrong: 'My sister and I am at home.',
+    right: 'My sister and I are at home.'
   },
   'be-news': {
     lesson: 2,
     name: 'news ใช้ is เสมอ',
-    detail: 'news มี s ท้ายคำ แต่ภาษาอังกฤษใช้เหมือนสิ่งเดียว เช่น The news is good.'
+    detail: 'news มี s ท้ายคำ แต่ภาษาอังกฤษใช้เหมือนสิ่งเดียว เช่น The news is good.',
+    wrong: 'The news are good.',
+    right: 'The news is good.'
   },
   'be-not': {
     lesson: 2,
     name: 'not อยู่หลัง am, is, are',
-    detail: 'เช่น The air is not good. พูดว่า not is ไม่ได้'
+    detail: 'เช่น The air is not good. พูดว่า not is ไม่ได้',
+    wrong: 'The air not good.',
+    right: 'The air is not good.'
   },
   'listen-not': {
     lesson: 2,
@@ -60,12 +75,16 @@ const rules = {
   'owner-first': {
     lesson: 3,
     name: 'พูดเจ้าของก่อน แล้วตามด้วยสิ่งของ',
-    detail: 'ภาษาไทยพูด "โทรศัพท์ + ของฉัน" แต่ภาษาอังกฤษสลับเป็น "ของฉัน + โทรศัพท์" คือ my phone'
+    detail: 'ภาษาไทยพูด "โทรศัพท์ + ของฉัน" แต่ภาษาอังกฤษสลับเป็น "ของฉัน + โทรศัพท์" คือ my phone',
+    wrong: 'phone my',
+    right: 'my phone'
   },
   'owner-be': {
     lesson: 3,
     name: 'จะใช้ is หรือ are ให้นับสิ่งของ ไม่ใช่นับเจ้าของ',
-    detail: 'Their app is new. เจ้าของหลายคน แต่มีแอปเดียว จึงใช้ is ส่วน My photos are new. เจ้าของคนเดียว แต่มีหลายรูป จึงใช้ are'
+    detail: 'Their app is new. เจ้าของหลายคน แต่มีแอปเดียว จึงใช้ is ส่วน My photos are new. เจ้าของคนเดียว แต่มีหลายรูป จึงใช้ are',
+    wrong: 'My photos is new.',
+    right: 'My photos are new.'
   },
   'this-that': {
     lesson: 3,
@@ -82,17 +101,23 @@ const rules = {
   'a-an': {
     lesson: 4,
     name: 'a กับ an ดูเสียงแรกของคำที่ตามมา',
-    detail: 'ถ้าเสียงแรกเป็นเสียงสระ คือฟังเหมือนขึ้นต้นด้วย อ ให้ใช้ an เช่น an egg (เอ้ก), an old bag (โอลด์) ส่วนใหญ่เป็นคำที่ขึ้นต้นด้วย a, e, i, o, u ถ้าเป็นเสียงอื่นใช้ a เช่น a bag (แบ็ก)'
+    detail: 'ถ้าเสียงแรกเป็นเสียงสระ คือฟังเหมือนขึ้นต้นด้วย อ ให้ใช้ an เช่น an egg (เอ้ก), an old bag (โอลด์) ส่วนใหญ่เป็นคำที่ขึ้นต้นด้วย a, e, i, o, u ถ้าเป็นเสียงอื่นใช้ a เช่น a bag (แบ็ก)',
+    wrong: 'a egg',
+    right: 'an egg'
   },
   'plural-s': {
     lesson: 4,
     name: 'ของหลายอย่างเติม s หรือ es',
-    detail: 'ส่วนใหญ่เติม s เช่น egg เป็น eggs ถ้าลงท้ายด้วย s, sh, ch, x เติม es เช่น box เป็น boxes'
+    detail: 'ส่วนใหญ่เติม s เช่น egg เป็น eggs ถ้าลงท้ายด้วย s, sh, ch, x เติม es เช่น box เป็น boxes',
+    wrong: 'I buy 3 egg.',
+    right: 'I buy 3 eggs.'
   },
   'plural-special': {
     lesson: 4,
     name: 'คำพิเศษ เช่น children, oxen',
-    detail: 'บางคำไม่เติม s แต่เปลี่ยนรูป ต้องจำ เช่น child เป็น children (เด็ก), ox เป็น oxen (วัว)'
+    detail: 'บางคำไม่เติม s แต่เปลี่ยนรูป ต้องจำ เช่น child เป็น children (เด็ก), ox เป็น oxen (วัว)',
+    wrong: '2 childs',
+    right: '2 children'
   },
   'the': {
     lesson: 4,
@@ -102,7 +127,9 @@ const rules = {
   'these-those': {
     lesson: 4,
     name: 'these ใกล้ตัว those ไกลตัว',
-    detail: 'ใช้เมื่อมีหลายสิ่ง เช่น These eggs คือไข่พวกนี้ (ใกล้) ส่วน Those eggs คือไข่พวกนั้น (ไกล)'
+    detail: 'ใช้เมื่อมีหลายสิ่ง เช่น These eggs คือไข่พวกนี้ (ใกล้) ส่วน Those eggs คือไข่พวกนั้น (ไกล)',
+    wrong: 'This eggs are cheap.',
+    right: 'These eggs are cheap.'
   },
   'listen-count': {
     lesson: 4,
@@ -119,22 +146,30 @@ const rules = {
   'dont-doesnt': {
     lesson: 5,
     name: "เลือก don't หรือ doesn't ตามประธาน",
-    detail: "I, you, we, they และหลายคนใช้ don't เช่น I don't know. ส่วน he, she, it และคนเดียวใช้ doesn't เช่น She doesn't know."
+    detail: "I, you, we, they และหลายคนใช้ don't เช่น I don't know. ส่วน he, she, it และคนเดียวใช้ doesn't เช่น She doesn't know.",
+    wrong: "She don't know the code.",
+    right: "She doesn't know the code."
   },
   'dont-base': {
     lesson: 5,
     name: "หลัง doesn't กริยาไม่เติม s",
-    detail: "s อยู่ใน doesn't แล้ว กริยาจึงกลับเป็นรูปเดิม เช่น She knows the code. เป็น She doesn't know the code."
+    detail: "s อยู่ใน doesn't แล้ว กริยาจึงกลับเป็นรูปเดิม เช่น She knows the code. เป็น She doesn't know the code.",
+    wrong: "She doesn't knows the code.",
+    right: "She doesn't know the code."
   },
   'dont-or-be': {
     lesson: 5,
     name: "มีกริยาหลักใช้ doesn't ไม่มีใช้ is not",
-    detail: "กริยาหลักคือคำที่บอกการกระทำหรือความคิด เช่น He doesn't call. ถ้าไม่มีกริยาหลัก ใช้ is not เช่น He is not busy."
+    detail: "กริยาหลักคือคำที่บอกการกระทำหรือความคิด เช่น He doesn't call. ถ้าไม่มีกริยาหลัก ใช้ is not เช่น He is not busy.",
+    wrong: "He doesn't busy.",
+    right: 'He is not busy.'
   },
   'dont-command': {
     lesson: 5,
     name: "บอกว่าอย่าทำ ขึ้นต้นด้วย Don't",
-    detail: "ประโยคนี้ละประธาน You ไว้ จึงใช้ Don't เสมอ แล้วตามด้วยกริยารูปเดิม เช่น Don't click the link. (อย่ากดลิงก์)"
+    detail: "ประโยคนี้ละประธาน You ไว้ จึงใช้ Don't เสมอ แล้วตามด้วยกริยารูปเดิม เช่น Don't click the link. (อย่ากดลิงก์)",
+    wrong: 'Not click the link.',
+    right: "Don't click the link."
   },
   'listen-dont': {
     lesson: 5,
@@ -146,17 +181,23 @@ const rules = {
   'ask-do': {
     lesson: 6,
     name: 'ถามด้วย Do หรือ Does ดูที่ประธาน',
-    detail: 'I, you, we, they และหลายคนใช้ Do เช่น Do you know? ส่วน he, she, it และคนเดียวใช้ Does เช่น Does she know?'
+    detail: 'I, you, we, they และหลายคนใช้ Do เช่น Do you know? ส่วน he, she, it และคนเดียวใช้ Does เช่น Does she know?',
+    wrong: 'Do she know the source?',
+    right: 'Does she know the source?'
   },
   'ask-base': {
     lesson: 6,
     name: 'มี Does แล้ว กริยาหลักไม่เติม s',
-    detail: 'Does เป็นกริยาช่วย กริยาหลักข้างหลังจึงใช้รูปเดิม เช่น She reads the news. เป็น Does she read the news?'
+    detail: 'Does เป็นกริยาช่วย กริยาหลักข้างหลังจึงใช้รูปเดิม เช่น She reads the news. เป็น Does she read the news?',
+    wrong: 'Does she reads the news?',
+    right: 'Does she read the news?'
   },
   'ask-be': {
     lesson: 6,
     name: 'ไม่มีกริยาหลัก ให้ย้าย is, are มาข้างหน้า',
-    detail: 'ไม่ต้องใช้ Do หรือ Does เช่น The story is true. เป็น Is the story true? ถ้ามีหลายอย่างใช้ Are เช่น Are the posts fake?'
+    detail: 'ไม่ต้องใช้ Do หรือ Does เช่น The story is true. เป็น Is the story true? ถ้ามีหลายอย่างใช้ Are เช่น Are the posts fake?',
+    wrong: 'Does the story true?',
+    right: 'Is the story true?'
   },
   'ask-word': {
     lesson: 6,
@@ -166,12 +207,16 @@ const rules = {
   'ask-order': {
     lesson: 6,
     name: 'หลังคำถามต้องมี do หรือ does',
-    detail: 'ใช้เมื่อมีกริยาหลัก เรียงเป็น คำถาม + do/does + ประธาน + กริยารูปเดิม เช่น What does she read?'
+    detail: 'ใช้เมื่อมีกริยาหลัก เรียงเป็น คำถาม + do/does + ประธาน + กริยารูปเดิม เช่น What does she read?',
+    wrong: 'Where you work?',
+    right: 'Where do you work?'
   },
   'answer-short': {
     lesson: 6,
     name: 'ถามด้วยคำไหน ตอบด้วยคำนั้น',
-    detail: "เช่น Does he know? ตอบ Yes, he does. ส่วน Is it true? ตอบ No, it isn't. และ Can you see? ตอบ Yes, I can."
+    detail: "เช่น Does he know? ตอบ Yes, he does. ส่วน Is it true? ตอบ No, it isn't. และ Can you see? ตอบ Yes, I can.",
+    wrong: 'Is it true? Yes, it does.',
+    right: 'Is it true? Yes, it is.'
   },
   'listen-question': {
     lesson: 6,
@@ -188,7 +233,9 @@ const rules = {
   'can-base': {
     lesson: 7,
     name: 'can, must ไม่เติม s และกริยาหลังเป็นรูปเดิม',
-    detail: 'ใช้เหมือนกันทุกประธาน เช่น She can use this app. และ He must lock his phone.'
+    detail: 'ใช้เหมือนกันทุกประธาน เช่น She can use this app. และ He must lock his phone.',
+    wrong: 'She can uses this app.',
+    right: 'She can use this app.'
   },
   'can-cant': {
     lesson: 7,
@@ -198,12 +245,16 @@ const rules = {
   'must': {
     lesson: 7,
     name: 'must ต้องทำ must not ห้ามทำ',
-    detail: 'You must lock your phone. คือต้องล็อก You must not share your password. คือห้ามแชร์ ส่วน can คือทำได้แต่ไม่บังคับ'
+    detail: 'You must lock your phone. คือต้องล็อก You must not share your password. คือห้ามแชร์ ส่วน can คือทำได้แต่ไม่บังคับ',
+        wrong: 'You must not to share your password.',
+    right: 'You must not share your password.'
   },
   'can-ask': {
     lesson: 7,
     name: 'ถามว่าทำได้ไหม ขึ้นต้นด้วย Can',
-    detail: 'ย้าย can มาไว้หน้าประโยค ไม่ต้องใช้ Do หรือ Does เช่น You can see my photos. เป็น Can you see my photos?'
+    detail: 'ย้าย can มาไว้หน้าประโยค ไม่ต้องใช้ Do หรือ Does เช่น You can see my photos. เป็น Can you see my photos?',
+    wrong: 'Do you can see my photos?',
+    right: 'Can you see my photos?'
   },
   'listen-can': {
     lesson: 7,
@@ -220,12 +271,16 @@ const rules = {
   'place-in-on': {
     lesson: 8,
     name: 'in อยู่ข้างใน on อยู่บนผิว',
-    detail: 'เช่น in the bag (ในกระเป๋า), on the box (บนกล่อง) เมืองและประเทศใช้ in เช่น in Bangkok'
+    detail: 'เช่น in the bag (ในกระเป๋า), on the box (บนกล่อง) เมืองและประเทศใช้ in เช่น in Bangkok',
+    wrong: 'I work at Thailand.',
+    right: 'I work in Thailand.'
   },
   'place-at': {
     lesson: 8,
     name: 'at บอกจุดหรือสถานที่',
-    detail: 'เช่น at the station (ที่สถานี), at the airport (ที่สนามบิน) ส่วน "ที่บ้าน" ใช้ at home เสมอ'
+    detail: 'เช่น at the station (ที่สถานี), at the airport (ที่สนามบิน) ส่วน "ที่บ้าน" ใช้ at home เสมอ',
+    wrong: 'I am in home.',
+    right: 'I am at home.'
   },
   'place-ride': {
     lesson: 8,
@@ -235,7 +290,9 @@ const rules = {
   'time-prep': {
     lesson: 8,
     name: 'เวลาใช้ at วันใช้ on เดือนและปีใช้ in',
-    detail: "เช่น at 8 o'clock, on Monday, in July, in 2027 ส่วนตอนเช้าใช้ in the morning แต่ตอนกลางคืนใช้ at night"
+    detail: "เช่น at 8 o'clock, on Monday, in July, in 2027 ส่วนตอนเช้าใช้ in the morning แต่ตอนกลางคืนใช้ at night",
+    wrong: 'We leave in Monday.',
+    right: 'We leave on Monday.'
   },
   'listen-time': {
     lesson: 8,
@@ -257,22 +314,30 @@ const rules = {
   'there-start': {
     lesson: 9,
     name: 'บอกว่า "มี" ขึ้นต้นด้วย There ไม่ใช่ Have',
-    detail: 'เช่น มีต้นไม้ในสวน พูดว่า There are trees in the park. จะแปล "มี" เป็น Have ตรงตัวไม่ได้'
+    detail: 'เช่น มีต้นไม้ในสวน พูดว่า There are trees in the park. จะแปล "มี" เป็น Have ตรงตัวไม่ได้',
+    wrong: 'Have trees in the park.',
+    right: 'There are trees in the park.'
   },
   'count-or-not': {
     lesson: 9,
     name: 'เช็กว่านับได้ไหม ลองใส่ตัวเลขข้างหน้า',
-    detail: '2 cars พูดได้ จึงนับได้ ส่วน 2 rices พูดไม่ได้ จึงนับไม่ได้ กลุ่มที่มักนับไม่ได้ เช่น water, rice, dust, money, news'
+    detail: '2 cars พูดได้ จึงนับได้ ส่วน 2 rices พูดไม่ได้ จึงนับไม่ได้ กลุ่มที่มักนับไม่ได้ เช่น water, rice, dust, money, news',
+    wrong: 'I see 20 money.',
+    right: 'I see 20 baht.'
   },
   'there-uncount': {
     lesson: 9,
     name: 'คำที่นับไม่ได้ใช้ There is',
-    detail: 'เช่น There is dust in the air. ไม่เติม s และไม่ใช้ a'
+    detail: 'เช่น There is dust in the air. ไม่เติม s และไม่ใช้ a',
+    wrong: 'There are dusts in the air.',
+    right: 'There is dust in the air.'
   },
   'there-people': {
     lesson: 9,
     name: 'people คือหลายคน ใช้ are',
-    detail: 'แม้ไม่มี s ท้ายคำ เช่น There are people in the park. ถ้ามีคนเดียวใช้ There is a man.'
+    detail: 'แม้ไม่มี s ท้ายคำ เช่น There are people in the park. ถ้ามีคนเดียวใช้ There is a man.',
+    wrong: 'There is many people here.',
+    right: 'There are many people here.'
   },
   'there-not': {
     lesson: 9,
@@ -282,7 +347,9 @@ const rules = {
   'there-ask': {
     lesson: 9,
     name: 'ถามว่ามีไหม ขึ้นต้นด้วย Is there หรือ Are there',
-    detail: 'เช่น Is there a park here? ถามถึงสิ่งเดียว ส่วน Are there trees here? ถามถึงหลายสิ่ง'
+    detail: 'เช่น Is there a park here? ถามถึงสิ่งเดียว ส่วน Are there trees here? ถามถึงหลายสิ่ง',
+    wrong: 'Have a park here?',
+    right: 'Is there a park here?'
   },
   'listen-there': {
     lesson: 9,
@@ -294,17 +361,23 @@ const rules = {
   'ing-be': {
     lesson: 10,
     name: 'กำลังทำ ต้องมี am, is, are',
-    detail: 'เช่น He is waiting. จะพูดว่า He waiting ไม่ได้ เลือก am, is, are ตามประธาน'
+    detail: 'เช่น He is waiting. จะพูดว่า He waiting ไม่ได้ เลือก am, is, are ตามประธาน',
+    wrong: 'I working now.',
+    right: 'I am working now.'
   },
   'ing-form': {
     lesson: 10,
     name: 'กำลังทำ กริยาต้องเติม ing',
-    detail: 'หลัง am, is, are ให้เติม ing ที่กริยา เช่น She is talking to her team.'
+    detail: 'หลัง am, is, are ให้เติม ing ที่กริยา เช่น She is talking to her team.',
+    wrong: 'She is talk now.',
+    right: 'She is talking now.'
   },
   'ing-spell': {
     lesson: 10,
     name: 'เติม ing แล้วบางคำเปลี่ยนตัวสะกด',
-    detail: 'ลงท้ายด้วย e ให้ตัด e เช่น write เป็น writing คำสั้นบางคำเพิ่มตัวท้าย เช่น run เป็น running, sit เป็น sitting'
+    detail: 'ลงท้ายด้วย e ให้ตัด e เช่น write เป็น writing คำสั้นบางคำเพิ่มตัวท้าย เช่น run เป็น running, sit เป็น sitting',
+    wrong: 'He is writeing.',
+    right: 'He is writing.'
   },
   'now-or-every': {
     lesson: 10,
@@ -314,12 +387,16 @@ const rules = {
   'ing-not': {
     lesson: 10,
     name: "กริยาเติม ing ใช้ isn't ไม่ใช้ doesn't",
-    detail: "เช่น He isn't calling now. ส่วนกริยารูปเดิมใช้ doesn't เช่น He doesn't call."
+    detail: "เช่น He isn't calling now. ส่วนกริยารูปเดิมใช้ doesn't เช่น He doesn't call.",
+    wrong: "He doesn't working now.",
+    right: "He isn't working now."
   },
   'ing-ask': {
     lesson: 10,
     name: 'กริยาเติม ing ถามด้วย Is หรือ Are',
-    detail: 'เช่น Is she talking now? ส่วนกริยารูปเดิมถามด้วย Does เช่น Does she talk to her team?'
+    detail: 'เช่น Is she talking now? ส่วนกริยารูปเดิมถามด้วย Does เช่น Does she talk to her team?',
+    wrong: 'Does she talking now?',
+    right: 'Is she talking now?'
   },
   'listen-action': {
     lesson: 10,

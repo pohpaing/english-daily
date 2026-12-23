@@ -321,3 +321,42 @@ button.after {
 #translation {
   white-space: pre-line;
 }
+
+/* ปุ่มลัดในหน้าแรก วางข้างกัน 2 ปุ่ม */
+#shortcuts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+#shortcuts a {
+  margin: 0;
+  padding: 10px 6px;
+  border: 2px solid var(--accent);
+}
+
+a.second {
+  color: var(--accent);
+  background: var(--base);
+}
+
+/* หน้าเคล็ดลับ */
+.tips summary {
+  font-weight: bold;
+}
+
+.tips div {
+  padding: 12px 0;
+  border-top: 2px solid var(--base);
+}
+
+.tips p {
+  margin: 4px 0 0;
+}
+
+.tips a {
+  display: inline-block;
+  padding: 8px 0;
+  color: var(--accent);
+}
