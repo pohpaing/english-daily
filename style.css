@@ -382,3 +382,37 @@ a.second {
 .stage a > span {
   display: block;
 }
+
+/* หน้ากริยา 3 ช่อง: แต่ละคำเป็นปุ่ม แบ่ง 3 ช่องเท่ากัน */
+a.second {
+  border: 2px solid var(--accent);
+}
+
+.verbs summary strong {
+  display: inline;
+}
+
+.verbs summary > span {
+  display: block;
+  padding-left: 20px;
+}
+
+.verbs button {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2px 8px;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.verbs button span {
+  grid-column: 1 / -1;
+}
+
+/* ลิงก์ในจอเรียน */
+a.more {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 8px 0;
+  color: var(--accent);
+}

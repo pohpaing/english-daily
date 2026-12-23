@@ -51,7 +51,9 @@ function startLesson() {
     find('title').textContent = 'ยังไม่มีเรื่องที่ต้องทบทวน';
     return;
   }
-  openPart(0);
+  // ลิงก์ที่มี part เช่น lesson.html?id=13&part=1 เปิดตอนนั้นเลย ไม่มีหรือผิดให้เริ่มตอนแรก
+  const part = Number(new URLSearchParams(location.search).get('part'));
+  openPart(lesson.parts[part] ? part : 0);
 }
 
 // ---------- ทบทวน: หยิบโจทย์จากกฎที่เคยพลาด ----------
@@ -180,6 +182,11 @@ function showTeach(box) {
       for (const point of section.points) {
         addText(list, 'li', point);
       }
+    }
+    if (section.verbs) {
+      const link = addText(box, 'a', 'ดูสรุปกริยา 3 ช่อง');
+      link.className = 'more';
+      link.href = 'verbs.html?id=' + lessonId + '&part=' + partIndex;
     }
   }
 
@@ -452,28 +459,7 @@ function goNext() {
   }
 }
 
-// ---------- เสียงอ่าน ใช้เสียงที่มีในเครื่องของคนเรียน ----------
-
-function stopSpeaking() {
-  if ('speechSynthesis' in window) {
-    speechSynthesis.cancel();
-  }
-}
-
-function speak(text) {
-  if (!('speechSynthesis' in window)) {
-    return;
-  }
-  stopSpeaking();
-  const speech = new SpeechSynthesisUtterance(text);
-  speech.lang = 'en-US';
-  speech.rate = 0.8; // 1 คือความเร็วปกติ
-  const voice = speechSynthesis.getVoices().find(item => item.lang.startsWith('en'));
-  if (voice) {
-    speech.voice = voice;
-  }
-  speechSynthesis.speak(speech);
-}
+// ---------- โจทย์ฟัง (คำสั่งอ่านเสียงอยู่ใน speak.js) ----------
 
 function playQuestion() {
   speak(getQuestion().say);
