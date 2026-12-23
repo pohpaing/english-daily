@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ฝึกจำกริยา 3 ช่อง</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="inner">
+      <a id="back" href="verbs.html">← กริยา 3 ช่อง</a>
+    </div>
+    <div id="progress"><div></div></div>
+  </header>
+
+  <main>
+    <!-- จอโจทย์ -->
+    <div id="quiz">
+      <div class="count"><span id="count"></span></div>
+      <p id="verb"></p>
+      <h2 id="question" lang="en"></h2>
+      <div id="choices" lang="en"></div>
+      <div aria-live="polite">
+        <div id="result" class="block" hidden></div>
+        <p id="translation"></p>
+      </div>
+      <button id="sound" onclick="playVerb()" hidden>ฟังเสียงทั้ง 3 ช่อง</button>
+    </div>
+
+    <!-- จบรอบ -->
+    <div id="end" hidden>
+      <h1 id="summary"></h1>
+      <p id="advice"></p>
+      <div id="missed" class="block verbs" hidden></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <button id="next" class="main" onclick="goNext()" hidden></button>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="speak.js"></script>
+  <script src="lessons/verbs.js"></script>
+  <script src="lessons/verb-drill.js"></script>
+  <script src="verb-drill.js"></script>
+</body>
+
+</html>

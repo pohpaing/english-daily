@@ -31,16 +31,6 @@ function showGroups() {
   });
 }
 
-// 1 คำเป็น 1 ปุ่ม: 3 ช่องเรียงกัน ความหมายอยู่ข้างล่าง
-function showVerb(box, verb) {
-  const button = addText(box, 'button', '');
-  for (const form of verb.forms) {
-    addText(button, 'strong', form).lang = 'en';
-  }
-  addText(button, 'span', verb.meaning);
-  button.onclick = () => speak(verb.say || verb.forms.join(', '));
-}
-
 // มาจากบทเรียน เช่น verbs.html?id=13&part=1 ให้กลับไปตอนเดิม
 function showBack() {
   const params = new URLSearchParams(location.search);
@@ -51,6 +41,8 @@ function showBack() {
   }
 }
 
+// ส่งเลขบทต่อไปให้แบบฝึก จะได้กลับมาถูกที่
+find('drill').href = 'verb-drill.html' + location.search;
 showBack();
 showUses();
 showGroups();
