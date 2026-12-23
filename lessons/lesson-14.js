@@ -38,6 +38,9 @@ lessonData[14] = {
             'กฎเดิมจากบทที่ 6: มีกริยาช่วยแล้ว กริยาหลักใช้รูปเดิม ไม่เปลี่ยนตามเวลาด้วย',
             "We *went* to the river. เป็น We *didn't go* to the river.",
             "He *helped* my mother. เป็น He *didn't help* my mother."
+          ],
+          form: [
+            "ไม่ได้ทำ: ประธาน + didn't + V1"
           ]
         }
       ],
@@ -108,6 +111,10 @@ lessonData[14] = {
           points: [
             "มีกริยาหลัก ใช้ didn't เช่น She *didn't call*.",
             "ไม่มีกริยาหลัก แค่บอกว่าเป็นอย่างไรหรืออยู่ที่ไหน ใช้ wasn't หรือ weren't เช่น She *wasn't* busy."
+          ],
+          form: [
+            "มีกริยาหลัก: ประธาน + didn't + V1",
+            "ไม่มีกริยาหลัก: ประธาน + wasn't, weren't + คำบอกลักษณะหรือสถานที่"
           ]
         }
       ],
@@ -160,6 +167,9 @@ lessonData[14] = {
           points: [
             'They *moved*. เป็น *Did* they *move*?',
             "ตอบสั้น ๆ ว่า Yes, they *did*. หรือ No, they *didn't*."
+          ],
+          form: [
+            'ถาม: Did + ประธาน + V1?'
           ]
         }
       ],
@@ -230,6 +240,9 @@ lessonData[14] = {
           points: [
             '*What did* you *see*? (คุณเห็นอะไร)',
             '*Why did* they *move*? (ทำไมพวกเขาจึงย้าย)'
+          ],
+          form: [
+            'ถามรายละเอียด: Wh + did + ประธาน + V1?'
           ]
         },
         {

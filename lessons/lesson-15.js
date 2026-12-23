@@ -38,6 +38,10 @@ lessonData[15] = {
             'He *will call* tomorrow. (พรุ่งนี้เขาจะโทรมา)',
             'ไม่มีกริยาหลัก ให้ใส่ be เช่น I *will be* late. (ฉันจะไปสาย)',
             `"จะไม่" ใช้ *won't* ย่อมาจาก will not เช่น We *won't go*.`
+          ],
+          form: [
+            'จะ: ประธาน + will + V1',
+            "จะไม่: ประธาน + won't + V1"
           ]
         }
       ],
@@ -109,6 +113,9 @@ lessonData[15] = {
             'He *is going to buy* a car. (เขาวางแผนจะซื้อรถ)',
             'We *are going to stay* at home. (พวกเราตั้งใจจะอยู่บ้าน)',
             'will กับ be going to มักใช้แทนกันได้ เว็บนี้จึงไม่ให้เลือกระหว่างสองคำนี้'
+          ],
+          form: [
+            'วางแผนไว้: ประธาน + am, is, are + going to + V1'
           ]
         }
       ],
@@ -232,6 +239,10 @@ lessonData[15] = {
           points: [
             "He *will* call. เป็น *Will* he call? ตอบ Yes, he *will*. หรือ No, he *won't*.",
             "She *is* going to move. เป็น *Is* she going to move? ตอบ Yes, she *is*. หรือ No, she *isn't*."
+          ],
+          form: [
+            'Will + ประธาน + V1?',
+            'Is, Are + ประธาน + going to + V1?'
           ]
         }
       ],

@@ -37,6 +37,9 @@ lessonData[11] = {
           points: [
             'am และ is เปลี่ยนเป็น *was* ใช้กับ I, he, she, it และคนเดียว สิ่งเดียว เช่น She *was* busy yesterday.',
             'are เปลี่ยนเป็น *were* ใช้กับ you, we, they และหลายคน หลายสิ่ง เช่น We *were* busy yesterday.'
+          ],
+          form: [
+            'ประธาน + was, were + คำบอกลักษณะหรือสถานที่'
           ]
         }
       ],
@@ -159,6 +162,9 @@ lessonData[11] = {
           points: [
             "was not ย่อเป็น *wasn't* เช่น It *wasn't* hot yesterday. (เมื่อวานไม่ร้อน)",
             "were not ย่อเป็น *weren't* เช่น We *weren't* late. (พวกเราไม่ได้มาสาย)"
+          ],
+          form: [
+            "ประธาน + wasn't, weren't + คำบอกลักษณะหรือสถานที่"
           ]
         }
       ],
@@ -212,6 +218,10 @@ lessonData[11] = {
             'ถาม ย้ายมาไว้ข้างหน้า เช่น *Was* he busy? *Were* we late?',
             "ตอบด้วยคำเดิม เช่น Yes, he *was*. หรือ No, we *weren't*.",
             'มีสิ่งเดียวหรือนับไม่ได้: There *was* a park here. หลายสิ่ง: There *were* trees here.'
+          ],
+          form: [
+            'ถาม: Was, Were + ประธาน ...?',
+            'เคยมี: There + was, were + สิ่งของ'
           ]
         }
       ],

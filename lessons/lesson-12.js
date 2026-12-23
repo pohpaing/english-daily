@@ -38,6 +38,9 @@ lessonData[12] = {
             'I jump*ed*. / She jump*ed*. / They jump*ed*. ใช้รูปเดียวกันหมด',
             'มี ed แล้ว ไม่ต้องเติม s แม้ประธานเป็นคนเดียว',
             'มักมีคำบอกเวลา เช่น yesterday, last night, last week'
+          ],
+          form: [
+            'ทำไปแล้ว: ประธาน + V2 (เติม ed)'
           ]
         }
       ],
@@ -180,6 +183,11 @@ lessonData[12] = {
             'ทำเป็นประจำ: He *jumps* every day.',
             'กำลังทำตอนนี้: He *is jumping* now.',
             'ทำไปแล้ว: He *jumped* yesterday.'
+          ],
+          form: [
+            'ทุกวัน: ประธาน + V1 (he, she, it เติม s/es)',
+            'กำลังทำ: ประธาน + am, is, are + Ving',
+            'ทำไปแล้ว: ประธาน + V2'
           ]
         }
       ],

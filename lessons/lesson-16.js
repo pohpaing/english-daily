@@ -38,6 +38,9 @@ lessonData[16] = {
             'My phone is old*er than* your phone. (โทรศัพท์ของฉันเก่ากว่าของคุณ)',
             'คำสั้นบางคำเพิ่มตัวท้าย เช่น hot เป็น hot*ter*',
             'ลงท้ายด้วย y เปลี่ยนเป็น ier เช่น busy เป็น bus*ier*'
+          ],
+          form: [
+            'A + is, are + คำสั้นเติม er + than + B'
           ]
         }
       ],
@@ -109,6 +112,9 @@ lessonData[16] = {
             'This photo is *more beautiful than* that photo. (beautiful แปลว่า สวย)',
             'เลือกอย่างเดียว ใช้ er แล้วไม่ใส่ more อีก',
             'good กับ bad เป็นคำพิเศษ ต้องจำ กดที่คำเพื่อฟังทั้งคู่'
+          ],
+          form: [
+            'A + is, are + more + คำยาว + than + B'
           ]
         }
       ],
@@ -166,6 +172,10 @@ lessonData[16] = {
             'คำสั้นเติม est เช่น *the* old*est* car (รถที่เก่าที่สุด)',
             'คำยาวใส่ most เช่น *the most beautiful* beach (ชายหาดที่สวยที่สุด)',
             'คำพิเศษ: good เป็น *the best* (ดีที่สุด), bad เป็น *the worst* (แย่ที่สุด)'
+          ],
+          form: [
+            'คำสั้น: the + คำเติม est',
+            'คำยาว: the most + คำยาว'
           ]
         }
       ],
@@ -219,6 +229,10 @@ lessonData[16] = {
             'นับได้ ใช้ many กับคำที่เป็นหลายอย่าง: How *many cars* are there? (มีรถกี่คัน)',
             'นับไม่ได้ ใช้ much: How *much rice* is there? (มีข้าวเท่าไร)',
             'ถามราคา ใช้ How *much* เสมอ: How *much* is this bag? (ถุงใบนี้ราคาเท่าไร)'
+          ],
+          form: [
+            'นับได้: How many + คำนามหลายสิ่ง',
+            'นับไม่ได้: How much + คำนาม'
           ]
         }
       ],

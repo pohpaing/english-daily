@@ -192,6 +192,9 @@ lessonData[13] = {
           points: [
             'I *saw* the map. / He *saw* the map. ใช้รูปเดียวกัน',
             'ทำเป็นประจำ: He *sees* tourists every day. ทำไปแล้ว: He *saw* tourists yesterday.'
+          ],
+          form: [
+            'ทำไปแล้ว: ประธาน + V2 (ใช้เหมือนกันทุกประธาน)'
           ]
         }
       ],
