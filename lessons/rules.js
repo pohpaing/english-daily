@@ -512,6 +512,161 @@ const rules = {
     detail: 'ใช้เล่าเรื่องตามลำดับ เช่น First, we ate. Then we went to the beach. After that, we came home.'
   },
 
+  // บทที่ 14
+  'did-base': {
+    lesson: 14,
+    name: "หลัง did, didn't กริยาหลักเป็นรูปเดิม",
+    detail: "did บอกอดีตไปแล้ว กริยาหลักจึงไม่เปลี่ยนตามเวลา เช่น We went. เป็น We didn't go. และ Did you go?",
+    wrong: "She didn't went.",
+    right: "She didn't go."
+  },
+  'didnt': {
+    lesson: 14,
+    name: "ไม่ได้ทำในอดีต ใช้ didn't ทุกประธาน",
+    detail: "เช่น He didn't call yesterday. ถ้าไม่ทำเป็นประจำใช้ don't หรือ doesn't เช่น He doesn't call on Sunday.",
+    wrong: "He doesn't call yesterday.",
+    right: "He didn't call yesterday."
+  },
+  'didnt-or-wasnt': {
+    lesson: 14,
+    name: "มีกริยาหลักใช้ didn't ไม่มีใช้ wasn't",
+    detail: "เช่น She didn't call. มีกริยาหลักคือ call ส่วน She wasn't busy. ไม่มีกริยาหลัก",
+    wrong: "She didn't busy yesterday.",
+    right: "She wasn't busy yesterday."
+  },
+  'did-ask': {
+    lesson: 14,
+    name: 'ถามเรื่องที่ผ่านไปแล้ว ขึ้นต้นด้วย Did',
+    detail: "ใช้กับทุกประธาน เช่น Did they move? ตอบ Yes, they did. หรือ No, they didn't.",
+    wrong: 'You moved yesterday?',
+    right: 'Did you move yesterday?'
+  },
+  'ask-subject': {
+    lesson: 14,
+    name: 'What, Who เป็นประธานเอง ไม่ใส่ did',
+    detail: 'What happened? เกิดอะไรขึ้น ไม่มีประธานอื่น ส่วน What did you see? มีประธานคือ you จึงต้องใส่ did',
+    wrong: 'What did happened?',
+    right: 'What happened?'
+  },
+  'listen-didnt': {
+    lesson: 14,
+    name: "ฟังว่ามี didn't ไหม",
+    detail: "ถ้าได้ยิน didn't คือไม่ได้ทำ เช่น The bus didn't arrive. รถเมล์ไม่ได้มาถึง"
+  },
+
+  // บทที่ 15
+  'will-base': {
+    lesson: 15,
+    name: 'หลัง will กริยาหลักเป็นรูปเดิม',
+    detail: 'ใช้เหมือนกันทุกประธาน เช่น He will call tomorrow. ไม่เติม s และไม่มี to',
+    wrong: 'He will calls tomorrow.',
+    right: 'He will call tomorrow.'
+  },
+  'will-be': {
+    lesson: 15,
+    name: 'ไม่มีกริยาหลัก ใช้ will be',
+    detail: 'เช่น It is hot today. พรุ่งนี้เป็น It will be hot tomorrow.',
+    wrong: 'It will hot tomorrow.',
+    right: 'It will be hot tomorrow.'
+  },
+  'will-wont': {
+    lesson: 15,
+    name: "will จะทำ won't จะไม่ทำ",
+    detail: "won't ย่อมาจาก will not เช่น The shop won't open tomorrow. พรุ่งนี้ร้านจะไม่เปิด"
+  },
+  'going-be': {
+    lesson: 15,
+    name: 'หน้า going to ต้องมี am, is, are',
+    detail: 'เช่น I am going to learn English. ถ้าใช้ will ไม่ต้องมี going to',
+    wrong: 'I going to learn English.',
+    right: 'I am going to learn English.'
+  },
+  'going-base': {
+    lesson: 15,
+    name: 'หลัง going to กริยาเป็นรูปเดิม',
+    detail: 'เช่น She is going to start a new job.',
+    wrong: 'She is going to starting a new job.',
+    right: 'She is going to start a new job.'
+  },
+  'three-times': {
+    lesson: 15,
+    name: 'เมื่อวาน ตอนนี้ หรือพรุ่งนี้',
+    detail: 'They waited yesterday. ผ่านไปแล้ว, They are waiting now. กำลังทำ, They will wait tomorrow. ยังไม่เกิด',
+    wrong: 'I went to the doctor tomorrow.',
+    right: 'I will go to the doctor tomorrow.'
+  },
+  'will-ask': {
+    lesson: 15,
+    name: 'ถามเรื่องอนาคต ขึ้นต้นด้วย Will หรือ Are, Is',
+    detail: 'Will you learn AI? หรือ Are you going to learn AI? ถ้ามี going to ให้ใช้ Are หรือ Is',
+    wrong: 'Will you going to come?',
+    right: 'Are you going to come?'
+  },
+  'listen-when': {
+    lesson: 15,
+    name: 'ฟังว่าผ่านไปแล้วหรือยังไม่เกิด',
+    detail: 'ฟังคำบอกเวลา เช่น yesterday คือผ่านไปแล้ว ส่วน will กับ tomorrow คือยังไม่เกิด'
+  },
+  'listen-wont': {
+    lesson: 15,
+    name: "ฟังว่า will หรือ won't",
+    detail: "won't แปลว่าจะไม่ เช่น He won't use this app. เขาจะไม่ใช้แอปนี้"
+  },
+
+  // บทที่ 16
+  'er-than': {
+    lesson: 16,
+    name: 'เทียบ 2 สิ่ง ใช้ er แล้วตามด้วย than',
+    detail: 'เช่น My phone is older than your phone. ใช้ er แล้วไม่ใส่ more และ than ไม่ใช่ then',
+    wrong: 'It is more cheaper then that shop.',
+    right: 'It is cheaper than that shop.'
+  },
+  'er-spell': {
+    lesson: 16,
+    name: 'เติม er แล้วบางคำเปลี่ยนตัวสะกด',
+    detail: 'คำสั้นบางคำเพิ่มตัวท้าย เช่น big เป็น bigger ลงท้ายด้วย y เปลี่ยนเป็น ier เช่น easy เป็น easier',
+    wrong: 'This car is biger than that car.',
+    right: 'This car is bigger than that car.'
+  },
+  'more-long': {
+    lesson: 16,
+    name: 'คำยาวใช้ more ไม่เติม er',
+    detail: 'เช่น more expensive than, more difficult than',
+    wrong: 'This hotel is expensiver than that hotel.',
+    right: 'This hotel is more expensive than that hotel.'
+  },
+  'er-special': {
+    lesson: 16,
+    name: 'good เป็น better ส่วน bad เป็น worse',
+    detail: 'ถ้าดีที่สุดใช้ the best แย่ที่สุดใช้ the worst',
+    wrong: 'My new phone is gooder.',
+    right: 'My new phone is better.'
+  },
+  'est-most': {
+    lesson: 16,
+    name: 'ที่สุด ใช้ the กับ est หรือ most',
+    detail: 'คำสั้น เช่น the cheapest คำยาว เช่น the most expensive ใช้เมื่อเทียบตั้งแต่ 3 สิ่ง',
+    wrong: 'This is most cheap shop.',
+    right: 'This is the cheapest shop.'
+  },
+  'much-many': {
+    lesson: 16,
+    name: 'นับได้ใช้ many นับไม่ได้ใช้ much',
+    detail: 'How many cars are there? นับได้ ส่วน How much rice is there? นับไม่ได้ ถามราคาใช้ How much เสมอ',
+    wrong: 'How many money is there?',
+    right: 'How much money is there?'
+  },
+  'listen-compare': {
+    lesson: 16,
+    name: 'ฟังว่าอะไรมากกว่า',
+    detail: 'สิ่งที่พูดก่อนคือสิ่งที่แพงกว่า ถูกกว่า หรือใหญ่กว่า เช่น The train is more expensive than the bus. รถไฟแพงกว่า'
+  },
+  'listen-number': {
+    lesson: 16,
+    name: 'ฟังตัวเลข teen กับ ty',
+    detail: 'fifteen (15) ลงเสียงหนักท้ายคำ ส่วน fifty (50) ลงเสียงหนักต้นคำ'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,
