@@ -409,6 +409,109 @@ const rules = {
     detail: 'ถ้าได้ยิน is กับ ing คือกำลังทำ เช่น He is reading. ถ้าได้ยิน every day คือทำเป็นประจำ'
   },
 
+  // บทที่ 11
+  'was-were': {
+    lesson: 11,
+    name: 'อดีตของ am, is คือ was ส่วน are คือ were',
+    detail: 'I, he, she, it และคนเดียวใช้ was เช่น She was busy yesterday. ส่วน you, we, they และหลายคนใช้ were เช่น We were busy yesterday.',
+    wrong: 'They was at home yesterday.',
+    right: 'They were at home yesterday.'
+  },
+  'now-or-past': {
+    lesson: 11,
+    name: 'now ใช้ is, are ส่วน yesterday ใช้ was, were',
+    detail: 'ดูคำบอกเวลา เช่น The shop is closed now. คือตอนนี้ ส่วน The shop was closed yesterday. คือผ่านไปแล้ว',
+    wrong: 'The shop is closed yesterday.',
+    right: 'The shop was closed yesterday.'
+  },
+  'was-not': {
+    lesson: 11,
+    name: "บอกว่าไม่ในอดีต ใช้ wasn't หรือ weren't",
+    detail: "เช่น It wasn't hot yesterday. ใช้กับสิ่งเดียว ส่วน We weren't late. ใช้กับหลายคน",
+    wrong: 'I am not at home last night.',
+    right: "I wasn't at home last night."
+  },
+  'was-ask': {
+    lesson: 11,
+    name: 'ถามถึงอดีต ขึ้นต้นด้วย Was หรือ Were',
+    detail: 'ย้าย was หรือ were มาไว้หน้าประโยค เช่น Was he busy? และ Were they late?',
+    wrong: 'Are you at school yesterday?',
+    right: 'Were you at school yesterday?'
+  },
+  'there-was': {
+    lesson: 11,
+    name: 'เคยมี ใช้ There was หรือ There were',
+    detail: 'สิ่งเดียวหรือนับไม่ได้ เช่น There was a storm. หลายสิ่ง เช่น There were many people.',
+    wrong: 'Have a storm last night.',
+    right: 'There was a storm last night.'
+  },
+  'listen-past': {
+    lesson: 11,
+    name: 'ฟังว่าผ่านไปแล้วหรือไม่',
+    detail: 'ฟังกริยาและคำบอกเวลา เช่น was, played, yesterday คือผ่านไปแล้ว ส่วน every day คือทำทุกวัน'
+  },
+  'listen-wasnt': {
+    lesson: 11,
+    name: "ฟังว่า was หรือ wasn't",
+    detail: "ถ้าได้ยิน wasn't หรือ weren't คือไม่ เช่น He wasn't at the concert. เขาไม่ได้อยู่ที่คอนเสิร์ต"
+  },
+
+  // บทที่ 12
+  'past-ed': {
+    lesson: 12,
+    name: 'ทำไปแล้ว กริยาทั่วไปเติม ed',
+    detail: 'มักมีคำว่า yesterday, last night, last week เช่น We played football yesterday.',
+    wrong: 'We play football yesterday.',
+    right: 'We played football yesterday.'
+  },
+  'past-same': {
+    lesson: 12,
+    name: 'รูปอดีตใช้เหมือนกันทุกประธาน ไม่เติม s',
+    detail: 'เช่น I kicked, She kicked, They kicked หรือ I went, He went',
+    wrong: 'He kickeds the ball yesterday.',
+    right: 'He kicked the ball yesterday.'
+  },
+  'ed-spell': {
+    lesson: 12,
+    name: 'เติม ed แล้วบางคำเปลี่ยนตัวสะกด',
+    detail: 'ลงท้ายด้วย e เติมแค่ d เช่น shared ตัว y บางคำเปลี่ยนเป็น ied เช่น study เป็น studied คำสั้นบางคำเพิ่มตัวท้าย เช่น stop เป็น stopped',
+    wrong: 'I studyed English last night.',
+    right: 'I studied English last night.'
+  },
+  'which-time': {
+    lesson: 12,
+    name: 'ทำทุกวัน กำลังทำ หรือทำไปแล้ว',
+    detail: 'He jumps every day. ทำเป็นประจำ, He is jumping now. กำลังทำ, He jumped yesterday. ทำไปแล้ว',
+    wrong: 'I am watched TV last night.',
+    right: 'I watched TV last night.'
+  },
+  'ed-sound': {
+    lesson: 12,
+    name: 'ed อ่านเพิ่มอีกพยางค์ เมื่อกริยาลงท้ายด้วยเสียง t หรือ d',
+    detail: 'เช่น started, waited, visited อ่านเพิ่มอีกพยางค์ ส่วน played, watched, jumped ไม่เพิ่มพยางค์'
+  },
+
+  // บทที่ 13
+  'past-irregular': {
+    lesson: 13,
+    name: 'กริยาพิเศษ ไม่เติม ed ต้องจำเป็นคู่',
+    detail: 'go went, come came, see saw, eat ate, buy bought, take took, leave left, send sent, write wrote',
+    wrong: 'We goed to the beach yesterday.',
+    right: 'We went to the beach yesterday.'
+  },
+  'past-read': {
+    lesson: 13,
+    name: 'read ในอดีตเขียนเหมือนเดิม แต่อ่านว่า เร้ด',
+    detail: 'I read the news every day. อ่านว่า "รีด" ส่วน I read the news yesterday. อ่านว่า "เร้ด"',
+    wrong: 'I readed the news yesterday.',
+    right: 'I read the news yesterday.'
+  },
+  'first-then': {
+    lesson: 13,
+    name: 'First ก่อน Then ทีหลัง',
+    detail: 'ใช้เล่าเรื่องตามลำดับ เช่น First, we ate. Then we went to the beach. After that, we came home.'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,
