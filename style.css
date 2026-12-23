@@ -314,3 +314,10 @@ form .link {
 button.after {
   margin: 10px 0 0;
 }
+
+/* เรื่องอ่านและคำแปลขึ้นบรรทัดใหม่ตามที่เขียนไว้ในไฟล์บทเรียน */
+#learn .block,
+#reviewBox,
+#translation {
+  white-space: pre-line;
+}
