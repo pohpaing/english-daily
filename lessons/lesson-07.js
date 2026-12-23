@@ -38,6 +38,9 @@ lessonData[7] = {
             'หลัง can กริยาเป็นรูปเดิม ไม่เติม s เช่น She *can use* this app.',
             "ทำไม่ได้ ใช้ can't เช่น He *can't* use this app.",
             'เป็นกฎเดียวกับ do และ does ในบทที่ 6 คือมีกริยาช่วยแล้ว กริยาหลักใช้รูปเดิม ส่วน must ในตอนที่ 2 ก็เหมือนกัน'
+          ],
+          form: [
+            "ประธาน + can, can't + V1"
           ]
         }
       ],
@@ -109,6 +112,9 @@ lessonData[7] = {
             'จำเป็นต้องทำ ใช้ must เช่น You *must* lock your phone.',
             'ห้ามทำ ใช้ must not เช่น You *must not* share your password.',
             'ระวัง: must not แปลว่า "ห้าม" ไม่ได้แปลว่า "ไม่ต้อง"'
+          ],
+          form: [
+            'ประธาน + must, must not + V1'
           ]
         }
       ],
@@ -179,6 +185,9 @@ lessonData[7] = {
           points: [
             'You *can* see my photos. เป็น *Can* you see my photos?',
             "ตอบ Yes, I *can*. หรือ No, I *can't*."
+          ],
+          form: [
+            'Can + ประธาน + V1?'
           ]
         }
       ],

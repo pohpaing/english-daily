@@ -33,6 +33,9 @@ lessonData[2] = {
             'I ใช้ *am*',
             'he, she, it หรือคนเดียว สิ่งเดียว ใช้ *is*',
             'you, we, they หรือหลายคน หลายสิ่ง ใช้ *are*'
+          ],
+          form: [
+            'ประธาน + am, is, are + คำบอกลักษณะหรือสถานที่'
           ]
         }
       ],
@@ -158,6 +161,9 @@ lessonData[2] = {
             'I am *not* hot.',
             'The air is *not* good.',
             'They are *not* busy.'
+          ],
+          form: [
+            'ประธาน + am, is, are + not + คำบอกลักษณะหรือสถานที่'
           ]
         }
       ],

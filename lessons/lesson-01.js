@@ -14,6 +14,10 @@ lessonData[1] = {
           points: [
             'I, you, we, they: กริยาไม่เติม s เช่น I *run*.',
             'he, she, it หรือคนเดียว สิ่งเดียว: กริยาเติม s เช่น She *runs*.'
+          ],
+          form: [
+            'I, you, we, they + V1',
+            'he, she, it + V1 เติม s หรือ es'
           ]
         },
         {

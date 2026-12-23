@@ -38,6 +38,9 @@ lessonData[10] = {
             'I *am* read*ing* now. (ตอนนี้ฉันกำลังอ่าน)',
             'She *is* call*ing* the bank. (เธอกำลังโทรหาธนาคาร)',
             'They *are* buy*ing* tickets. (พวกเขากำลังซื้อตั๋ว)'
+          ],
+          form: [
+            'ประธาน + am, is, are + Ving'
           ]
         }
       ],
@@ -161,6 +164,10 @@ lessonData[10] = {
           points: [
             'กำลังทำตอนนี้ (now) ใช้ am, is, are กับ ing เช่น He *is calling* the shop now.',
             'ทำเป็นประจำ เช่น ทุกวัน (every day) ใช้แบบบทที่ 1 เช่น He *calls* the shop every day.'
+          ],
+          form: [
+            'ตอนนี้: ประธาน + am, is, are + Ving',
+            'ทุกวัน: ประธาน + V1 (he, she, it เติม s)'
           ]
         }
       ],
@@ -214,6 +221,10 @@ lessonData[10] = {
             "ไม่ได้กำลังทำ ใส่ not เช่น She *isn't* read*ing*. (เธอไม่ได้กำลังอ่าน)",
             'ถาม ย้าย is หรือ are มาข้างหน้า เช่น *Is* he read*ing*?',
             "กริยารูปเดิม ใช้ do, does ส่วนกริยาเติม ing ใช้ am, is, are: He *doesn't* call. กับ He *isn't* call*ing* now."
+          ],
+          form: [
+            'ไม่ได้กำลังทำ: ประธาน + am, is, are + not + Ving',
+            'ถาม: Is, Are + ประธาน + Ving?'
           ]
         }
       ],

@@ -38,6 +38,10 @@ lessonData[5] = {
             "I, you, we, they และหลายคน ใช้ *don't* เช่น I *don't* send money.",
             "he, she, it และคนเดียว สิ่งเดียว ใช้ *doesn't* เช่น She *doesn't* send money.",
             "don't ย่อมาจาก do not ส่วน doesn't ย่อมาจาก does not"
+          ],
+          form: [
+            "I, you, we, they + don't + V1",
+            "he, she, it + doesn't + V1"
           ]
         }
       ],
@@ -160,6 +164,10 @@ lessonData[5] = {
           points: [
             "มีกริยาหลัก ใช้ don't หรือ doesn't เช่น He *doesn't* call.",
             'ไม่มีกริยาหลัก แค่บอกว่าเป็นอย่างไรหรืออยู่ที่ไหน ใช้ am, is, are แล้วตามด้วย not เช่น He *is not* busy.'
+          ],
+          form: [
+            "มีกริยาหลัก: ประธาน + don't, doesn't + V1",
+            'ไม่มีกริยาหลัก: ประธาน + am, is, are + not + คำบอกลักษณะหรือสถานที่'
           ]
         }
       ],
@@ -213,6 +221,9 @@ lessonData[5] = {
             'ประโยคแบบนี้ละประธานไว้ ประธานคือ *You* เพราะเรากำลังพูดกับคนฟัง',
             "You ใช้ don't จึงเป็น *Don't* เสมอ ไม่ใช้ Doesn't แม้พูดกับคนเดียว",
             'ถ้าบอกให้ทำ ก็ละ You เหมือนกัน และขึ้นต้นด้วยกริยาได้เลย เช่น *Call* the bank. (โทรหาธนาคารสิ)'
+          ],
+          form: [
+            "Don't + V1"
           ]
         }
       ],

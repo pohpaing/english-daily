@@ -170,11 +170,17 @@ function toggleMenu() {
 
 // คำอธิบายตัวย่อท้ายกรอบโครงสร้าง แสดงเฉพาะตัวที่ใช้ในกรอบนั้น
 function verbNote(text) {
-  const names = { V1: 'กริยาช่อง 1 (รูปเดิม)', V2: 'กริยาช่อง 2 (อดีต)', V3: 'กริยาช่อง 3' };
+  const names = {
+    Wh: 'คำถาม เช่น What, Where, When, Why',
+    V1: 'กริยาช่อง 1 (รูปเดิม)',
+    V2: 'กริยาช่อง 2 (อดีต)',
+    V3: 'กริยาช่อง 3',
+    Ving: 'กริยาเติม ing'
+  };
   return Object.keys(names)
-    .filter(key => text.includes(key))
+    .filter(key => text.split(/[^A-Za-z0-9]+/).includes(key)) // เทียบทั้งคำ จะได้ไม่นับ What เป็น Wh
     .map(key => key + ' = ' + names[key])
-    .join(', ');
+    .join('\n');
 }
 
 function showTeach(box) {

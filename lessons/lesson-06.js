@@ -37,6 +37,10 @@ lessonData[6] = {
           points: [
             'I, you, we, they และหลายคน ใช้ *Do* เช่น *Do* you read the news?',
             'he, she, it และคนเดียว สิ่งเดียว ใช้ *Does* เช่น *Does* she read the news?'
+          ],
+          form: [
+            'Do + I, you, we, they + V1?',
+            'Does + he, she, it + V1?'
           ]
         },
         {
@@ -116,6 +120,9 @@ lessonData[6] = {
           points: [
             'The story *is* true. เป็น *Is* the story true?',
             'The posts *are* fake. เป็น *Are* the posts fake?'
+          ],
+          form: [
+            'Is, Are + ประธาน + คำบอกลักษณะหรือสถานที่?'
           ]
         }
       ],
@@ -168,6 +175,10 @@ lessonData[6] = {
           points: [
             '*Where* do you work? (คุณทำงานที่ไหน)',
             '*What* is the source? (แหล่งที่มาคืออะไร)'
+          ],
+          form: [
+            'มีกริยาหลัก: Wh + do, does + ประธาน + V1?',
+            'ไม่มีกริยาหลัก: Wh + is, are + ประธาน ...?'
           ]
         }
       ],

@@ -38,6 +38,10 @@ lessonData[9] = {
             'สิ่งเดียว ใช้ *There is* เช่น *There is* a park in the city. (มีสวนในเมือง)',
             'หลายสิ่ง ใช้ *There are* เช่น *There are* 2 parks in the city.',
             'อย่าขึ้นต้นด้วย Have เพราะ Have ไม่ได้ใช้บอกว่ามีอะไรอยู่ที่ไหน'
+          ],
+          form: [
+            'There is + สิ่งเดียว',
+            'There are + หลายสิ่ง'
           ]
         }
       ],
@@ -187,6 +191,10 @@ lessonData[9] = {
             "สิ่งเดียว: There *isn't a* park here. (ที่นี่ไม่มีสวน)",
             "หลายสิ่ง: There *aren't any* cars here. (ที่นี่ไม่มีรถเลย)",
             'any ใช้กับหลายสิ่งในประโยคที่บอกว่าไม่มี ส่วน a ใช้กับสิ่งเดียว'
+          ],
+          form: [
+            "There isn't + a, an + สิ่งเดียว",
+            "There aren't + any + หลายสิ่ง"
           ]
         }
       ],
@@ -240,6 +248,10 @@ lessonData[9] = {
             'There *is* a park here. เป็น *Is* there a park here?',
             'There *are* trees here. เป็น *Are* there trees here?',
             "ตอบ Yes, there *is*. หรือ No, there *aren't*. ถามด้วยคำไหน ตอบด้วยคำนั้น"
+          ],
+          form: [
+            'Is there + a, an + สิ่งเดียว?',
+            'Are there + หลายสิ่ง?'
           ]
         }
       ],
