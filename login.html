@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>เข้าสู่ระบบ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="inner">
+      <a href="index.html">← หน้าแรก</a>
+    </div>
+  </header>
+
+  <main>
+    <h1>เข้าสู่ระบบ</h1>
+
+    <!-- ขั้นที่ 1: กรอกอีเมล -->
+    <form id="emailBox" hidden>
+      <p>กรอกอีเมล แล้วเราจะส่งรหัสไปให้ ไม่ต้องตั้งรหัสผ่าน</p>
+      <label for="email">อีเมล</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <button class="main">ส่งรหัสให้ฉัน</button>
+      <p class="note">เราใช้อีเมลเพื่อเข้าสู่ระบบเท่านั้น ไม่ล็อกอินก็เรียนได้</p>
+    </form>
+
+    <!-- ขั้นที่ 2: กรอกรหัส -->
+    <form id="codeBox" hidden>
+      <p id="sentTo"></p>
+      <label for="code">รหัสในอีเมล</label>
+      <input id="code" inputmode="numeric" autocomplete="one-time-code" required>
+      <button class="main">ยืนยันรหัส</button>
+      <button type="button" class="link" id="resend">ส่งรหัสใหม่</button>
+      <button type="button" class="link" id="changeEmail">เปลี่ยนอีเมล</button>
+    </form>
+
+    <!-- เข้าสู่ระบบแล้ว -->
+    <div id="memberBox" hidden>
+      <p id="member"></p>
+
+      <!-- ถามเมื่อเครื่องนี้มีประวัติที่ทำก่อนเข้าสู่ระบบ -->
+      <div id="guestBox" class="block" hidden>
+        <p id="guest"></p>
+        <button class="main" id="takeGuest">ใช่ เก็บเข้าบัญชี</button>
+        <button class="after" id="leaveGuest">ไม่ใช่ของฉัน</button>
+      </div>
+
+      <a class="main" href="stats.html">การเรียนของฉัน</a>
+      <button id="logout">ออกจากระบบ</button>
+      <button class="link" id="deleteAccount">ลบบัญชีของฉัน</button>
+
+      <div id="deleteBox" class="block" hidden>
+        <p><strong>ลบบัญชีใช่ไหม</strong> อีเมลและประวัติทั้งหมดจะหายไป เอากลับมาไม่ได้</p>
+        <button class="main" id="keepAccount">ไม่ลบ</button>
+        <button class="after" id="confirmDelete">ลบเลย</button>
+      </div>
+    </div>
+
+    <p id="message" role="status"></p>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="history.js"></script>
+  <script src="online.js"></script>
+  <script src="sync.js"></script>
+  <script src="login.js"></script>
+</body>
+
+</html>

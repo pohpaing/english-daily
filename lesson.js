@@ -331,6 +331,9 @@ function check(number) {
     kind = 'retry';
   }
   saveAnswer(q, q.choices[number], kind);
+  if (historyUser()) {
+    sendHistory();
+  }
 
   // พักปุ่มล่างครู่หนึ่ง กันกดเบิ้ลแล้วข้ามคำอธิบาย
   find('next').disabled = true;
@@ -392,6 +395,9 @@ function finishPart() {
   message = message + score + ' จาก ' + total + ' ข้อ';
   if (part.isTest) {
     saveTest(lessonId, score, total);
+    if (historyUser()) {
+      sendHistory();
+    }
   }
   if (part.isTest && isPassed) {
     message = message + ' ผ่านแล้ว เก่งมาก';

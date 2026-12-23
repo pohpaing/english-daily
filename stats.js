@@ -228,7 +228,9 @@ function showDays() {
     }
   }
 
-  addText(box, 'p', 'ประวัตินี้อยู่ในเครื่องนี้เท่านั้น ถ้าล้างข้อมูลเบราว์เซอร์ ประวัติจะหาย');
+  if (!historyUser()) {
+    addText(box, 'p', 'ประวัตินี้อยู่ในเครื่องนี้เท่านั้น ถ้าล้างข้อมูลเบราว์เซอร์ ประวัติจะหาย');
+  }
   if (data.answers.length > 0 || data.tests.length > 0) {
     showDelete(box);
   }
@@ -249,8 +251,22 @@ function showDelete(box) {
     };
     const remove = addText(area, 'button', 'ลบเลย');
     remove.className = 'delete';
-    remove.onclick = () => {
-      deleteHistory();
+    remove.onclick = async () => {
+      // ล็อกอินอยู่: ต้องลบของออนไลน์ให้ได้ก่อน ไม่อย่างนั้นประวัติจะกลับมา
+      if (historyUser()) {
+        remove.disabled = true;
+        remove.textContent = 'กำลังลบ';
+        const status = await deleteAllHistory();
+        if (status !== 'ok') {
+          remove.disabled = false;
+          remove.textContent = 'ลบเลย';
+          showAccount(status);
+          window.scrollTo(0, 0);
+          return;
+        }
+      } else {
+        deleteHistory();
+      }
       data = loadHistory();
       showAll();
       openTab('overview');
@@ -259,10 +275,45 @@ function showDelete(box) {
   };
 }
 
+// ---------- บัญชี ----------
+
+const accountTexts = {
+  guest: ['ประวัติอยู่ในเครื่องนี้เท่านั้น ', 'เข้าสู่ระบบเพื่อใช้หลายเครื่อง'],
+  wait: ['กำลังอัปเดตประวัติ ', 'บัญชีของฉัน'],
+  ok: ['✓ ประวัติเก็บไว้ในบัญชีแล้ว ', 'บัญชีของฉัน'],
+  offline: ['✗ ต่ออินเทอร์เน็ตไม่ได้ เรียนต่อได้ แล้วจะส่งให้ภายหลัง ', 'บัญชีของฉัน'],
+  login: ['✗ ต้องเข้าสู่ระบบใหม่ ประวัติจึงจะตามไปเครื่องอื่น ', 'เข้าสู่ระบบ']
+};
+
+function showAccount(status) {
+  const box = find('account');
+  box.textContent = accountTexts[status][0];
+  const link = addText(box, 'a', accountTexts[status][1]);
+  link.href = 'login.html';
+  link.className = 'mark';
+}
+
+// แสดงของในเครื่องก่อน แล้วค่อยเติมของออนไลน์
+async function updateHistory() {
+  if (!historyUser()) {
+    showAccount('guest');
+    return;
+  }
+  showAccount('wait');
+  const before = JSON.stringify(data);
+  const status = await syncHistory();
+  showAccount(status);
+  data = loadHistory();
+  if (JSON.stringify(data) !== before) {
+    showAll();
+  }
+}
+
 function start() {
   readLessons();
   showAll();
   openTab('overview');
+  updateHistory();
 }
 
 // ถ้าเปิดบทเรียนไม่ได้ ก็ยังแสดงสถิติเท่าที่มี

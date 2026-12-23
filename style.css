@@ -277,3 +277,40 @@ summary {
 button.delete {
   margin-top: 16px;
 }
+
+/* ช่องกรอกในหน้าเข้าสู่ระบบ */
+input {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  margin: 4px 0 12px;
+  padding: 10px 14px;
+  border: 2px solid var(--text);
+  border-radius: 12px;
+  font: inherit;
+  color: var(--text);
+  background: var(--base);
+}
+
+input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+form button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+form .note {
+  margin-top: 12px;
+}
+
+form .link {
+  display: block;
+  margin-top: 8px;
+}
+
+button.after {
+  margin: 10px 0 0;
+}

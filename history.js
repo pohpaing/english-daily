@@ -2,12 +2,39 @@
 // answers: ทุกครั้งที่กดยืนยันคำตอบ, tests: คะแนนเมื่อทำแบบทดสอบจบ
 
 const historyKey = 'english-daily-history';
+const userKey = 'english-daily-user';
 const daysToPass = 2; // ต้องตอบถูกกี่วัน (คนละวัน) จึงถือว่าเข้าใจแล้ว
 const reviewSize = 5; // ทบทวนครั้งละไม่เกินกี่ข้อ
 
-function loadHistory() {
+// รหัสของคนที่ล็อกอินในเครื่องนี้ ว่างคือไม่ได้ล็อกอิน
+function historyUser() {
   try {
-    const saved = JSON.parse(localStorage.getItem(historyKey));
+    return localStorage.getItem(userKey) || '';
+  } catch (error) {
+    return '';
+  }
+}
+
+function setHistoryUser(user) {
+  try {
+    if (user) {
+      localStorage.setItem(userKey, user);
+    } else {
+      localStorage.removeItem(userKey);
+    }
+  } catch (error) {
+    // เครื่องนี้เก็บข้อมูลไม่ได้
+  }
+}
+
+// แต่ละบัญชีมีประวัติแยกกัน คนที่ไม่ล็อกอินใช้ชื่อเดิม
+function keyOf(user) {
+  return user ? historyKey + '-' + user : historyKey;
+}
+
+function loadHistory(user = historyUser()) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(keyOf(user)));
     if (saved && Array.isArray(saved.answers) && Array.isArray(saved.tests)) {
       return saved;
     }
@@ -18,12 +45,33 @@ function loadHistory() {
 }
 
 // คืนค่า true ถ้าเก็บสำเร็จ
-function saveHistory(data) {
+function saveHistory(data, user = historyUser()) {
   try {
-    localStorage.setItem(historyKey, JSON.stringify(data));
+    localStorage.setItem(keyOf(user), JSON.stringify(data));
     return true;
   } catch (error) {
     return false;
+  }
+}
+
+function deleteHistory(user = historyUser()) {
+  try {
+    localStorage.removeItem(keyOf(user));
+    return true;
+  } catch (error) {
+    return false;
+  }
+}
+
+// ย้ายประวัติที่ทำก่อนล็อกอินเข้าบัญชี
+function moveGuestHistory(user) {
+  const guest = loadHistory('');
+  const mine = loadHistory(user);
+  const byTime = (a, b) => a.time.localeCompare(b.time);
+  mine.answers = mine.answers.concat(guest.answers).sort(byTime);
+  mine.tests = mine.tests.concat(guest.tests).sort(byTime);
+  if (saveHistory(mine, user)) {
+    deleteHistory('');
   }
 }
 
@@ -54,15 +102,6 @@ function saveTest(lessonNumber, score, total) {
     time: new Date().toISOString()
   });
   return saveHistory(data);
-}
-
-function deleteHistory() {
-  try {
-    localStorage.removeItem(historyKey);
-    return true;
-  } catch (error) {
-    return false;
-  }
 }
 
 // วันที่ตามเวลาของเครื่อง เช่น '2026-12-23'
