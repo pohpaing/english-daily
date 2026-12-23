@@ -216,6 +216,122 @@ const rules = {
     detail: 'ถ้ามี not คือห้ามทำ เช่น You must not share this photo. ถ้าไม่มี not คือต้องทำ'
   },
 
+  // บทที่ 8
+  'place-in-on': {
+    lesson: 8,
+    name: 'in อยู่ข้างใน on อยู่บนผิว',
+    detail: 'เช่น in the bag (ในกระเป๋า), on the box (บนกล่อง) เมืองและประเทศใช้ in เช่น in Bangkok'
+  },
+  'place-at': {
+    lesson: 8,
+    name: 'at บอกจุดหรือสถานที่',
+    detail: 'เช่น at the station (ที่สถานี), at the airport (ที่สนามบิน) ส่วน "ที่บ้าน" ใช้ at home เสมอ'
+  },
+  'place-ride': {
+    lesson: 8,
+    name: 'on the bus แต่ in the car',
+    detail: 'รถใหญ่ที่เดินขึ้นไปได้ใช้ on เช่น on the train ส่วนรถเล็กที่ต้องก้มเข้าไปนั่งใช้ in เช่น in the car'
+  },
+  'time-prep': {
+    lesson: 8,
+    name: 'เวลาใช้ at วันใช้ on เดือนและปีใช้ in',
+    detail: "เช่น at 8 o'clock, on Monday, in July, in 2027 ส่วนตอนเช้าใช้ in the morning แต่ตอนกลางคืนใช้ at night"
+  },
+  'listen-time': {
+    lesson: 8,
+    name: 'ฟังวันและเวลา',
+    detail: 'ฟังเสียงต้นคำ เช่น seven (7) กับ eleven (11), Tuesday (วันอังคาร) กับ Thursday (วันพฤหัสบดี)'
+  },
+  'listen-place': {
+    lesson: 8,
+    name: 'ฟังว่าอยู่ที่ไหน',
+    detail: 'ฟังคำที่อยู่หลัง in, on, at เช่น at the airport คือที่สนามบิน, on the seat คือบนที่นั่ง'
+  },
+
+  // บทที่ 9
+  'there-is-are': {
+    lesson: 9,
+    name: 'สิ่งเดียวใช้ There is หลายสิ่งใช้ There are',
+    detail: 'เช่น There is a park. มีสวนแห่งเดียว ส่วน There are 2 parks. มีสวน 2 แห่ง'
+  },
+  'there-start': {
+    lesson: 9,
+    name: 'บอกว่า "มี" ขึ้นต้นด้วย There ไม่ใช่ Have',
+    detail: 'เช่น มีต้นไม้ในสวน พูดว่า There are trees in the park. จะแปล "มี" เป็น Have ตรงตัวไม่ได้'
+  },
+  'count-or-not': {
+    lesson: 9,
+    name: 'เช็กว่านับได้ไหม ลองใส่ตัวเลขข้างหน้า',
+    detail: '2 cars พูดได้ จึงนับได้ ส่วน 2 rices พูดไม่ได้ จึงนับไม่ได้ กลุ่มที่มักนับไม่ได้ เช่น water, rice, dust, money, news'
+  },
+  'there-uncount': {
+    lesson: 9,
+    name: 'คำที่นับไม่ได้ใช้ There is',
+    detail: 'เช่น There is dust in the air. ไม่เติม s และไม่ใช้ a'
+  },
+  'there-people': {
+    lesson: 9,
+    name: 'people คือหลายคน ใช้ are',
+    detail: 'แม้ไม่มี s ท้ายคำ เช่น There are people in the park. ถ้ามีคนเดียวใช้ There is a man.'
+  },
+  'there-not': {
+    lesson: 9,
+    name: "บอกว่าไม่มี ใช้ isn't a หรือ aren't any",
+    detail: "สิ่งเดียว เช่น There isn't a bank here. หลายสิ่ง เช่น There aren't any trees here."
+  },
+  'there-ask': {
+    lesson: 9,
+    name: 'ถามว่ามีไหม ขึ้นต้นด้วย Is there หรือ Are there',
+    detail: 'เช่น Is there a park here? ถามถึงสิ่งเดียว ส่วน Are there trees here? ถามถึงหลายสิ่ง'
+  },
+  'listen-there': {
+    lesson: 9,
+    name: 'ฟังว่ามีอะไร และมีหรือไม่มี',
+    detail: "ถ้าได้ยิน isn't หรือ aren't คือไม่มี เช่น There isn't a hotel here. แล้วฟังต่อว่าพูดถึงอะไร"
+  },
+
+  // บทที่ 10
+  'ing-be': {
+    lesson: 10,
+    name: 'กำลังทำ ต้องมี am, is, are',
+    detail: 'เช่น He is waiting. จะพูดว่า He waiting ไม่ได้ เลือก am, is, are ตามประธาน'
+  },
+  'ing-form': {
+    lesson: 10,
+    name: 'กำลังทำ กริยาต้องเติม ing',
+    detail: 'หลัง am, is, are ให้เติม ing ที่กริยา เช่น She is talking to her team.'
+  },
+  'ing-spell': {
+    lesson: 10,
+    name: 'เติม ing แล้วบางคำเปลี่ยนตัวสะกด',
+    detail: 'ลงท้ายด้วย e ให้ตัด e เช่น write เป็น writing คำสั้นบางคำเพิ่มตัวท้าย เช่น run เป็น running, sit เป็น sitting'
+  },
+  'now-or-every': {
+    lesson: 10,
+    name: 'now ใช้ ing ส่วน every day ไม่ใช้',
+    detail: 'He is working now. คือกำลังทำตอนนี้ ส่วน He works every day. คือทำทุกวัน'
+  },
+  'ing-not': {
+    lesson: 10,
+    name: "กริยาเติม ing ใช้ isn't ไม่ใช้ doesn't",
+    detail: "เช่น He isn't calling now. ส่วนกริยารูปเดิมใช้ doesn't เช่น He doesn't call."
+  },
+  'ing-ask': {
+    lesson: 10,
+    name: 'กริยาเติม ing ถามด้วย Is หรือ Are',
+    detail: 'เช่น Is she talking now? ส่วนกริยารูปเดิมถามด้วย Does เช่น Does she talk to her team?'
+  },
+  'listen-action': {
+    lesson: 10,
+    name: 'ฟังว่ากำลังทำอะไร',
+    detail: 'ฟังกริยาที่เติม ing เช่น writing คือกำลังเขียน, reading คือกำลังอ่าน'
+  },
+  'listen-now': {
+    lesson: 10,
+    name: 'ฟังว่าทำตอนนี้หรือทำทุกวัน',
+    detail: 'ถ้าได้ยิน is กับ ing คือกำลังทำ เช่น He is reading. ถ้าได้ยิน every day คือทำเป็นประจำ'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,
