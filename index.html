@@ -9,27 +9,32 @@
 </head>
 
 <body>
-  <h1>เรียนรู้ภาษาอังกฤษ</h1>
-  <h2>เลือกบทเรียน</h2>
-  <div id="lessons"></div>
+  <main id="lessons">
+    <h1>เรียนรู้ภาษาอังกฤษ</h1>
+  </main>
 
   <script src="lessons/list.js"></script>
   <script>
-    function addLine(link, tag, text) {
-      const line = document.createElement(tag);
-      line.textContent = text;
-      link.append(line);
+    function addText(parent, tag, text) {
+      const element = document.createElement(tag);
+      element.textContent = text;
+      parent.append(element);
+      return element;
     }
 
-    // สร้างลิงก์ให้ทุกบทในรายการ
+    // สร้างลิงก์ให้ทุกบทในรายการ ขึ้นหัวข้อใหม่เมื่อเปลี่ยนช่วง
+    const box = document.getElementById('lessons');
+    let stage = '';
     for (const item of lessonList) {
-      const link = document.createElement('a');
-      link.className = 'big-link';
+      if (item.stage !== stage) {
+        stage = item.stage;
+        addText(box, 'h2', stage);
+      }
+      const link = addText(box, 'a', '');
+      link.className = 'block';
       link.href = 'lesson.html?id=' + item.id;
-      addLine(link, 'strong', 'บทที่ ' + item.id + ': ' + item.title);
-      addLine(link, 'span', item.about);
-      addLine(link, 'span', item.time);
-      document.getElementById('lessons').append(link);
+      addText(link, 'strong', item.id + '. ' + item.title);
+      addText(link, 'span', item.time);
     }
   </script>
 </body>

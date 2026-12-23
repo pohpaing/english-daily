@@ -1,54 +1,217 @@
-/* หน้าตาของทุกหน้า */
+/* หน้าตาของทุกหน้า เปลี่ยนสีทั้งเว็บได้ที่ 4 บรรทัดนี้ */
+:root {
+  --base: #F3F6EF; /* 50 พื้นเว็บ */
+  --block: #D9E6D2; /* 30 หัวข้อและก้อนข้อความ */
+  --text: #22332B; /* 10 ตัวหนังสือ */
+  --accent: #7A3B69; /* 10 จุดเน้น */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh; /* ความสูงจอจริงบนมือถือ */
+  margin: 0;
   font-family: sans-serif;
   font-size: 20px;
-  max-width: 600px;
-  margin: 40px auto;
-  padding: 0 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--base);
 }
 
-button {
-  font-size: 20px;
-  padding: 12px 24px;
-  margin-right: 8px;
+h1,
+h2 {
+  margin: 0 0 8px;
+  line-height: 1.35;
 }
 
-/* ลิงก์ที่กดง่ายเหมือนปุ่ม: รายชื่อบท และกลับหน้าแรก */
-.big-link {
-  display: block;
-  padding: 16px;
-  margin-bottom: 12px;
-  border: 2px solid #767676;
-  border-radius: 8px;
+h1 {
+  font-size: 28px;
 }
 
-.big-link strong,
-.big-link span {
-  display: block;
+h2 {
+  font-size: 24px;
 }
 
-/* เว้นระยะเมื่อปุ่มขึ้นหลายแถว */
-#parts button,
-#choices button,
-#listen button {
+p {
+  margin: 0 0 12px;
+}
+
+ul {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+
+li {
   margin-bottom: 8px;
 }
 
-/* ตอนที่กำลังเรียน */
-.now {
-  font-weight: bold;
-  border: 3px solid black;
-}
-
-.passage {
+/* เนื้อหาตรงกลาง ไม่กว้างเกินไปบนจอคอม */
+main,
+.inner {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
   padding: 16px;
-  border: 2px solid #767676;
-  border-radius: 8px;
-  line-height: 1.6;
 }
 
-/* คำแปลหลังตอบ */
-#translation:not(:empty) {
-  padding-left: 12px;
-  border-left: 4px solid #767676;
+main {
+  flex: 1;
+}
+
+/* ก้อนข้อความ */
+.block {
+  display: block;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  color: var(--text);
+  background: var(--block);
+  text-decoration: none;
+}
+
+.block strong {
+  display: block;
+}
+
+/* คำที่เน้น */
+.mark {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* ปุ่ม */
+button {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  margin-bottom: 10px;
+  padding: 10px 16px;
+  border: 2px solid var(--text);
+  border-radius: 12px;
+  font: inherit;
+  color: var(--text);
+  background: var(--base);
+  cursor: pointer;
+}
+
+/* ขอบเมื่อเลือกด้วยแป้นพิมพ์ */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+button.main {
+  margin: 0;
+  border-color: var(--accent);
+  font-weight: bold;
+  color: var(--base);
+  background: var(--accent);
+}
+
+/* ปุ่มที่หน้าตาเหมือนลิงก์ */
+button.link {
+  width: auto;
+  min-height: 44px;
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  color: var(--accent);
+  background: none;
+  text-decoration: underline;
+}
+
+/* แถบบนของหน้าบทเรียน */
+header {
+  position: sticky;
+  top: 0;
+  background: var(--block);
+}
+
+header .inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+header a,
+header #menu {
+  width: auto;
+  min-height: 48px;
+  margin: 0;
+  padding: 8px 0;
+  border: 0;
+  font-weight: bold;
+  color: var(--text);
+  background: none;
+  text-decoration: none;
+}
+
+/* แถบความคืบหน้า */
+#progress {
+  height: 8px;
+  border-top: 2px solid var(--base);
+}
+
+#progress div {
+  width: 0;
+  height: 100%;
+  background: var(--accent);
+}
+
+/* ตอนที่กำลังเรียน ในรายการเลือกตอน */
+.now {
+  border: 4px solid var(--accent);
+  font-weight: bold;
+}
+
+/* ปุ่มหลักอยู่ล่างจอเสมอ */
+footer {
+  position: sticky;
+  bottom: 0;
+  background: var(--base);
+}
+
+.count {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* คำศัพท์: คำอยู่ซ้าย ความหมายอยู่ขวา */
+.word {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.word button {
+  flex: 0 0 140px;
+  margin: 0;
+  padding: 8px;
+}
+
+/* รายการเลือกตอน แบ่ง 2 คอลัมน์จะได้ไม่ยาวเกินจอ */
+#parts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+#parts button {
+  margin: 0;
 }

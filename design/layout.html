@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ตัวอย่างการจัดหน้า</title>
+  <style>
+    :root {
+      --base: #F3F6EF;
+      --block: #D9E6D2;
+      --text: #22332B;
+      --accent: #7A3B69;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: sans-serif;
+      font-size: 20px;
+      line-height: 1.5;
+      color: var(--text);
+      background: white;
+    }
+
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    .group { margin-bottom: 48px; }
+    .row { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 16px; }
+    figure { margin: 0; }
+    figcaption { font-weight: bold; margin-bottom: 8px; }
+
+    /* จอมือถือขนาดเล็ก 360 x 640 */
+    .phone {
+      display: flex;
+      flex-direction: column;
+      width: 360px;
+      height: 640px;
+      border: 2px solid var(--text);
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--base);
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      background: var(--block);
+      font-weight: bold;
+    }
+
+    .bar { height: 8px; background: var(--block); border-top: 2px solid var(--base); }
+    .bar div { height: 100%; background: var(--accent); }
+    .screen { flex: 1; padding: 16px; overflow-y: auto; }
+    .screen h2 { font-size: 24px; line-height: 1.35; margin: 0 0 8px; }
+    .screen p { margin: 0 0 12px; }
+    .screen ul { margin: 0; padding-left: 22px; }
+    .screen li { margin-bottom: 8px; }
+    .bottom { padding: 12px 16px; }
+    .block { background: var(--block); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; }
+    .block strong { display: block; }
+    .mark { color: var(--accent); font-weight: bold; }
+    .link { color: var(--accent); text-decoration: underline; }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 10px 16px;
+      margin-bottom: 10px;
+      border: 2px solid var(--text);
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .btn.picked { border: 4px solid var(--accent); font-weight: bold; }
+    .btn.main { background: var(--accent); border-color: var(--accent); color: var(--base); font-weight: bold; margin: 0; }
+  </style>
+</head>
+
+<body>
+  <section class="group">
+    <h1>แบบ ก: ทีละหน้าจอ</h1>
+    เรียนก่อน แล้วกดเข้าโจทย์ แต่ละจอมีเรื่องเดียว ปุ่มหลักอยู่ล่างสุดเสมอ
+    <div class="row">
+      <figure>
+        <figcaption>1. หน้าแรก</figcaption>
+        <div class="phone">
+          <div class="screen">
+            <h2>เรียนรู้ภาษาอังกฤษ</h2>
+            <p>ช่วงที่ 1: ประโยคแรก</p>
+            <div class="block"><strong>1. กริยาเติม s เมื่อไร</strong>ประมาณ 5 นาที</div>
+            <div class="block"><strong>2. am / is / are</strong>ประมาณ 10-15 นาที</div>
+            <div class="block"><strong>3. my / your, this / that</strong>ประมาณ 10-15 นาที</div>
+            <div class="block"><strong>4. a / an / the และของหลายอย่าง</strong>ประมาณ 15 นาที</div>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>2. จอเรียน</figcaption>
+        <div class="phone">
+          <div class="top"><span>← บทที่ 4</span><span>ตอนที่ 3 ▾</span></div>
+          <div class="bar"><div style="width: 44%"></div></div>
+          <div class="screen">
+            <h2>the</h2>
+            <p>the แปลว่า อันที่เรารู้กันอยู่แล้ว ภาษาไทยมักไม่พูดคำนี้ออกมา</p>
+            <ul>
+              <li>พูดถึงครั้งแรก ใช้ a หรือ an เช่น I buy <span class="mark">a</span> bag.</li>
+              <li>พูดถึงอันเดิมอีกครั้ง ใช้ the เช่น <span class="mark">The</span> bag is cheap.</li>
+              <li>that ต่างจาก the ตรงที่ that ใช้ชี้ของที่อยู่ไกล ส่วน the ไม่ได้ชี้</li>
+            </ul>
+          </div>
+          <div class="bottom"><div class="btn main">เริ่มทำโจทย์ 2 ข้อ</div></div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>3. จอโจทย์</figcaption>
+        <div class="phone">
+          <div class="top"><span>← บทที่ 4</span><span>ตอนที่ 3 ▾</span></div>
+          <div class="bar"><div style="width: 47%"></div></div>
+          <div class="screen">
+            <p>ข้อ 1 จาก 2 &nbsp; <span class="link">ดูกฎอีกครั้ง</span></p>
+            <h2>I buy a bag. The bag is cheap. ถุงใบไหนราคาถูก</h2>
+            <div class="btn">ใบที่ฉันซื้อ</div>
+            <div class="btn">ถุงทุกใบ</div>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>4. หลังตอบ</figcaption>
+        <div class="phone">
+          <div class="top"><span>← บทที่ 4</span><span>ตอนที่ 3 ▾</span></div>
+          <div class="bar"><div style="width: 50%"></div></div>
+          <div class="screen">
+            <h2>I buy a bag. The bag is cheap. ถุงใบไหนราคาถูก</h2>
+            <div class="block">
+              <strong class="mark">✓ ถูกต้อง: ใบที่ฉันซื้อ</strong>
+              เพราะ The bag คือถุงใบเดิมที่เพิ่งพูดถึง ถ้าหมายถึงถุงทั่วไปหลายใบ จะพูดว่า Bags are cheap.
+            </div>
+            <p>แปล: ฉันซื้อถุงหนึ่งใบ ถุงใบที่ซื้อราคาถูก</p>
+          </div>
+          <div class="bottom"><div class="btn main">ข้อต่อไป</div></div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="group">
+    <h1>แบบ ข: หน้าเดียว พับคำสอนได้</h1>
+    คำสอนกับโจทย์อยู่หน้าเดียวกัน พอตอบข้อแรกแล้วคำสอนพับเก็บเอง
+    <div class="row">
+      <figure>
+        <figcaption>1. เปิดตอนใหม่ (ต้องเลื่อนลงไปหาคำตอบ)</figcaption>
+        <div class="phone">
+          <div class="top"><span>← บทที่ 4</span><span>ตอนที่ 3 ▾</span></div>
+          <div class="bar"><div style="width: 44%"></div></div>
+          <div class="screen">
+            <div class="block">
+              <h2>the ▴</h2>
+              <p>the แปลว่า อันที่เรารู้กันอยู่แล้ว ภาษาไทยมักไม่พูดคำนี้ออกมา</p>
+              <ul>
+                <li>พูดถึงครั้งแรก ใช้ a หรือ an เช่น I buy <span class="mark">a</span> bag.</li>
+                <li>พูดถึงอันเดิมอีกครั้ง ใช้ the เช่น <span class="mark">The</span> bag is cheap.</li>
+                <li>that ต่างจาก the ตรงที่ that ใช้ชี้ของที่อยู่ไกล ส่วน the ไม่ได้ชี้</li>
+              </ul>
+            </div>
+            <p>ข้อ 1 จาก 2</p>
+            <h2>I buy a bag. The bag is cheap. ถุงใบไหนราคาถูก</h2>
+            <div class="btn">ใบที่ฉันซื้อ</div>
+            <div class="btn">ถุงทุกใบ</div>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>2. ข้อต่อไป คำสอนพับแล้ว</figcaption>
+        <div class="phone">
+          <div class="top"><span>← บทที่ 4</span><span>ตอนที่ 3 ▾</span></div>
+          <div class="bar"><div style="width: 50%"></div></div>
+          <div class="screen">
+            <div class="block"><strong>the ▾ (กดเพื่อดูกฎ)</strong></div>
+            <p>ข้อ 2 จาก 2</p>
+            <h2>ประโยคไหนพูดถึงกล่องเป็นครั้งแรก</h2>
+            <div class="btn">I see a box.</div>
+            <div class="btn">The box is new.</div>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+</body>
+
+</html>

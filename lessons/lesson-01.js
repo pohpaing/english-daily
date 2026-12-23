@@ -12,16 +12,16 @@ const lesson = {
           heading: '',
           text: 'ประธาน คือผู้ที่ทำกริยานั้นๆ ส่วนกริยา คือสิ่งที่ทำ',
           points: [
-            'I, you, we, they: กริยาไม่เติม s เช่น I run.',
-            'he, she, it หรือคนเดียว สิ่งเดียว: กริยาเติม s เช่น She runs.'
+            'I, you, we, they: กริยาไม่เติม s เช่น I *run*.',
+            'he, she, it หรือคนเดียว สิ่งเดียว: กริยาเติม s เช่น She *runs*.'
           ]
         },
         {
           heading: 'เมื่อไรเติม es',
           text: 'ถ้ากริยาลงท้ายด้วย s, sh, ch, x, o ให้เติม es แทน s',
           points: [
-            'wash เป็น washes เช่น She washes the car.',
-            'fix เป็น fixes เช่น He fixes the car.'
+            'wash เป็น *washes* เช่น She *washes* the car.',
+            'fix เป็น *fixes* เช่น He *fixes* the car.'
           ]
         }
       ],

@@ -28,11 +28,11 @@ const lesson = {
       teach: [
         {
           heading: 'เลือก am, is, are',
-          text: 'am, is, are แปลว่า เป็น อยู่ หรือคือ ภาษาไทยพูดว่า "ฉันยุ่ง" ได้เลย แต่ภาษาอังกฤษต้องมีคำนี้: I am busy.',
+          text: 'am, is, are แปลว่า เป็น อยู่ หรือคือ ภาษาไทยพูดว่า "ฉันยุ่ง" ได้เลย แต่ภาษาอังกฤษต้องมีคำนี้: I *am* busy.',
           points: [
-            'I ใช้ am',
-            'he, she, it หรือคนเดียว สิ่งเดียว ใช้ is',
-            'you, we, they หรือหลายคน หลายสิ่ง ใช้ are'
+            'I ใช้ *am*',
+            'he, she, it หรือคนเดียว สิ่งเดียว ใช้ *is*',
+            'you, we, they หรือหลายคน หลายสิ่ง ใช้ *are*'
           ]
         }
       ],
@@ -89,10 +89,10 @@ const lesson = {
           heading: 'หนึ่งหรือหลาย',
           text: 'ก่อนเลือก ให้ดูว่าประธานมีหนึ่งหรือหลาย',
           points: [
-            'The phone is new. มีเครื่องเดียว',
-            'The phones are new. มีหลายเครื่อง',
-            'My sister and I are busy. สองคนรวมกัน เท่ากับ we',
-            'The news is good. คำว่า news มี s แต่ใช้ is เสมอ'
+            'The phone *is* new. มีเครื่องเดียว',
+            'The phones *are* new. มีหลายเครื่อง',
+            'My sister and I *are* busy. สองคนรวมกัน เท่ากับ we',
+            'The news *is* good. คำว่า news มี s แต่ใช้ is เสมอ'
           ]
         }
       ],
@@ -135,9 +135,9 @@ const lesson = {
           heading: 'บอกว่า "ไม่"',
           text: 'วาง not ไว้หลัง am, is, are',
           points: [
-            'I am not hot.',
-            'The air is not good.',
-            'They are not busy.'
+            'I am *not* hot.',
+            'The air is *not* good.',
+            'They are *not* busy.'
           ]
         }
       ],

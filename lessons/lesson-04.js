@@ -30,9 +30,9 @@ const lesson = {
           heading: 'a กับ an',
           text: 'ใช้กับของหนึ่งอย่าง ที่ยังไม่เจาะจงว่าอันไหน',
           points: [
-            'a ใช้ทั่วไป เช่น a bag',
-            'an ใช้หน้าเสียงสระ ส่วนใหญ่คือคำที่ขึ้นต้นด้วย a, e, i, o, u เช่น an egg',
-            'ดูคำที่อยู่ติดกัน เช่น a bag แต่ an old bag'
+            '*a* ใช้ทั่วไป เช่น *a* bag',
+            '*an* ใช้หน้าเสียงสระ ส่วนใหญ่คือคำที่ขึ้นต้นด้วย a, e, i, o, u เช่น *an* egg',
+            'ดูคำที่อยู่ติดกัน เช่น *a* bag แต่ *an* old bag'
           ]
         }
       ],
@@ -89,9 +89,9 @@ const lesson = {
           heading: 'ของหลายอย่าง',
           text: 'เมื่อมีหลายอย่าง คำเรียกของจะเปลี่ยนรูป และไม่ใช้ a หรือ an',
           points: [
-            'ส่วนใหญ่เติม s เช่น egg เป็น eggs',
-            'ลงท้ายด้วย s, sh, ch, x เติม es เช่น box เป็น boxes',
-            'บางคำต้องจำ เช่น child เป็น children (เด็ก), ox เป็น oxen (วัว)'
+            'ส่วนใหญ่เติม s เช่น egg เป็น *eggs*',
+            'ลงท้ายด้วย s, sh, ch, x เติม es เช่น box เป็น *boxes*',
+            'บางคำต้องจำ เช่น child เป็น *children* (เด็ก), ox เป็น *oxen* (วัว)'
           ]
         }
       ],
@@ -144,8 +144,8 @@ const lesson = {
           heading: 'the',
           text: 'the แปลว่า อันที่เรารู้กันอยู่แล้ว ภาษาไทยมักไม่พูดคำนี้ออกมา',
           points: [
-            'พูดถึงครั้งแรก ใช้ a หรือ an เช่น I buy a bag.',
-            'พูดถึงอันเดิมอีกครั้ง ใช้ the เช่น The bag is cheap.',
+            'พูดถึงครั้งแรก ใช้ a หรือ an เช่น I buy *a* bag.',
+            'พูดถึงอันเดิมอีกครั้ง ใช้ the เช่น *The* bag is cheap.',
             'that ต่างจาก the ตรงที่ that ใช้ชี้ของที่อยู่ไกล ส่วน the ไม่ได้ชี้'
           ]
         }
@@ -189,9 +189,9 @@ const lesson = {
           heading: 'these กับ those',
           text: 'ใช้แทน this และ that เมื่อมีหลายสิ่ง และใช้กับ are',
           points: [
-            'ใกล้ตัว: this egg เป็น these eggs',
-            'ไกลตัว: that box เป็น those boxes',
-            'These eggs are cheap.'
+            'ใกล้ตัว: this egg เป็น *these* eggs',
+            'ไกลตัว: that box เป็น *those* boxes',
+            '*These* eggs *are* cheap.'
           ]
         }
       ],
