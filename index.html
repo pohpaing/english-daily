@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>อังกฤษวันละนิด</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      font-size: 20px;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 12px 24px;
+      margin-right: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>สวัสดีค่ะแม่</h1>
+  <p>เติมคำให้ถูก: I ___ water.</p>
+  <button onclick="answer('drink')">drink</button>
+  <button onclick="answer('drinks')">drinks</button>
+  <p id="result"></p>
+  <div id="again" hidden>
+    <p>ลองอีกข้อ: She ___ rice.</p>
+    <button onclick="answerAgain('eat')">eat</button>
+    <button onclick="answerAgain('eats')">eats</button>
+    <p id="resultAgain"></p>
+  </div>
+
+  <script>
+    function answer(word) {
+      const box = document.getElementById('result');
+      if (word === 'drink') {
+        box.textContent = 'ถูกต้อง! I ใช้ drink ไม่ต้องเติม s';
+      } else {
+        box.textContent = 'ยังไม่ใช่ คำตอบที่ถูกคือ drink เพราะ I เป็นประธานพิเศษ กริยาไม่เติม s เหมือน you, we, they ส่วน he, she, it จึงเติม s เช่น She drinks water.';
+        document.getElementById('again').hidden = false;
+      }
+    }
+    function answerAgain(word) {
+      const box = document.getElementById('resultAgain');
+      if (word === 'eats') {
+        box.textContent = 'ถูกต้อง! She ใช้ eats ต้องเติม s';
+      } else {
+        box.textContent = 'ยังไม่ใช่ คำตอบที่ถูกคือ eats เพราะ She คือคนเดียว กริยาต้องเติม s เหมือน he, it ส่วน I, you, we, they ไม่เติม s เช่น I eat rice.';
+      }
+    }
+  </script>
+</body>
+
+</html>
