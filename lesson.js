@@ -7,6 +7,7 @@ let partIndex = 0; // ตอนที่กำลังเรียน เริ
 let current = 0; // ข้อที่กำลังทำ เริ่มนับจาก 0
 let score = 0;
 let retrying = false; // ตอนนี้กำลังทำข้อสำรองอยู่ไหม
+let picked = -1; // ตัวเลือกที่แตะไว้ ยังไม่ยืนยัน (-1 คือยังไม่เลือก)
 let nextAction = ''; // กดปุ่มล่างแล้วไปไหน ดูใน goNext
 
 // อ่านเลขบทจากลิงก์ เช่น lesson.html?id=1
@@ -169,6 +170,7 @@ function getQuestion() {
 function showQuestion() {
   const part = lesson.parts[partIndex];
   const q = getQuestion();
+  picked = -1;
   stopSpeaking();
 
   find('title').hidden = true;
@@ -197,7 +199,8 @@ function showQuestion() {
   choices.replaceChildren();
   q.choices.forEach((choice, number) => {
     const button = addText(choices, 'button', choice);
-    button.onclick = () => check(number);
+    button.onclick = () => pick(number);
+    button.setAttribute('aria-pressed', 'false');
   });
 
   showProgress(1 + current);
@@ -231,11 +234,29 @@ function toggleReview() {
   openReview(find('reviewBox').hidden);
 }
 
+// แตะตัวเลือก: แค่เลือกไว้ เปลี่ยนใจได้จนกว่าจะกดยืนยัน
+function pick(number) {
+  picked = number;
+  [...find('choices').children].forEach((button, index) => {
+    const isPicked = index === picked;
+    button.className = isPicked ? 'now' : '';
+    button.setAttribute('aria-pressed', String(isPicked));
+  });
+  showNext('check', 'ยืนยันคำตอบ');
+}
+
+// ตรวจคำตอบหลังกดยืนยันแล้วเท่านั้น
 function check(number) {
   const part = lesson.parts[partIndex];
   const q = getQuestion();
   const isCorrect = q.choices[number] === q.correct;
   const isWrong = !isCorrect;
+
+  // พักปุ่มล่างครู่หนึ่ง กันกดเบิ้ลแล้วข้ามคำอธิบาย
+  find('next').disabled = true;
+  setTimeout(() => {
+    find('next').disabled = false;
+  }, 600);
 
   // ตอบได้ครั้งเดียว ซ่อนตัวเลือกแล้วแสดงคำอธิบายแทน
   find('choices').hidden = true;
@@ -318,7 +339,9 @@ function showNext(action, label) {
 }
 
 function goNext() {
-  if (nextAction === 'home') {
+  if (nextAction === 'check') {
+    check(picked);
+  } else if (nextAction === 'home') {
     location.href = 'index.html';
   } else if (nextAction === 'part') {
     openPart(partIndex + 1);

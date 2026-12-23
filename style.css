@@ -170,7 +170,7 @@ header #menu {
   background: var(--accent);
 }
 
-/* ตอนที่กำลังเรียน ในรายการเลือกตอน */
+/* ตอนที่กำลังเรียน และคำตอบที่เลือกไว้ */
 .now {
   border: 4px solid var(--accent);
   font-weight: bold;
