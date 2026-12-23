@@ -1,8 +1,6 @@
 // การทำงานของหน้าบทเรียน ใช้ร่วมกันทุกบท
 // เนื้อหาของแต่ละบทอยู่ในโฟลเดอร์ lessons
 
-const passPercent = 70; // ได้กี่เปอร์เซ็นต์ขึ้นไปจึงถือว่าผ่านแบบทดสอบ
-
 let partIndex = 0; // ตอนที่กำลังเรียน เริ่มนับจาก 0
 let current = 0; // ข้อที่กำลังทำ เริ่มนับจาก 0
 let score = 0;
@@ -384,7 +382,7 @@ function finishPart() {
   const part = lesson.parts[partIndex];
   const total = part.questions.length;
   const isLastPart = partIndex === lesson.parts.length - 1;
-  const isPassed = !part.isTest || score / total * 100 >= passPercent;
+  const isPassed = !part.isTest || isPassScore(score, total);
 
   let message = 'จบตอนนี้แล้ว ได้ ';
   if (isReview) {

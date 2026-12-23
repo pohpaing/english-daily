@@ -6,7 +6,7 @@ const lessonList = [
     stage: 'ช่วงที่ 1: ประโยคแรก',
     title: 'กริยาเติม s เมื่อไร',
     about: 'ทำไม I run แต่ She runs? มาหาคำตอบกัน', // ยังไม่แสดงบนเว็บ รอพิจารณา
-    time: 'ประมาณ 5 นาที',
+    time: 'ประมาณ 10 นาที',
     file: 'lessons/lesson-01.js'
   },
   {

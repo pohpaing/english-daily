@@ -137,6 +137,105 @@ lessonData[1] = {
           }
         }
       ]
+    },
+    {
+      name: 'ทดสอบ',
+      isTest: true, // แบบทดสอบไม่มีข้อสำรอง
+      teach: [
+        { heading: 'แบบทดสอบท้ายบท', text: 'มี 10 ข้อ ใช้กฎของบทนี้ทั้งหมด', points: [] }
+      ],
+      questions: [
+        {
+          id: '1-t01',
+          rule: 's-none',
+          text: 'I ___ a new phone.',
+          thai: 'ฉันอยากได้โทรศัพท์ใหม่',
+          choices: ['want', 'wants'],
+          correct: 'want',
+          why: 'เพราะ I กริยาไม่เติม s เหมือน you, we, they ส่วน he, she, it เติม s เช่น She wants a new phone.'
+        },
+        {
+          id: '1-t02',
+          rule: 's-add',
+          text: 'He ___ Thai food.',
+          thai: 'เขาทำอาหารไทย',
+          choices: ['cook', 'cooks'],
+          correct: 'cooks',
+          why: 'เพราะ He คือคนเดียว กริยาต้องเติม s เหมือน she, it ส่วน I, you, we, they ไม่เติม s เช่น I cook Thai food.'
+        },
+        {
+          id: '1-t03',
+          rule: 'es-add',
+          text: 'My sister ___ her hands.',
+          thai: 'พี่สาวของฉันล้างมือ',
+          choices: ['wash', 'washs', 'washes'],
+          correct: 'washes',
+          why: 'เพราะ My sister คือคนเดียว ใช้แทนด้วย she ได้ และ wash ลงท้ายด้วย sh จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I wash my hands.'
+        },
+        {
+          id: '1-t04',
+          rule: 's-none',
+          text: 'We ___ in Bangkok.',
+          thai: 'พวกเราอยู่ที่กรุงเทพฯ',
+          choices: ['lives', 'live'],
+          correct: 'live',
+          why: 'เพราะ We คือหลายคน กริยาไม่เติม s เหมือน I, you, they ส่วน he, she, it เติม s เช่น He lives in Bangkok.'
+        },
+        {
+          id: '1-t05',
+          rule: 's-add',
+          text: 'My dog ___ on the sofa.',
+          thai: 'สุนัขของฉันนอนบนโซฟา',
+          choices: ['sleeps', 'sleep'],
+          correct: 'sleeps',
+          why: 'เพราะ My dog คือสุนัขตัวเดียว ใช้แทนด้วย it ได้ กริยาจึงเติม s ส่วน I, you, we, they ไม่เติม s เช่น They sleep on the sofa.'
+        },
+        {
+          id: '1-t06',
+          rule: 'es-add',
+          text: 'She ___ to work by bus.',
+          thai: 'เธอไปทำงานด้วยรถเมล์',
+          choices: ['gos', 'goes', 'go'],
+          correct: 'goes',
+          why: 'เพราะ She คือคนเดียว และ go ลงท้ายด้วย o จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I go to work by bus.'
+        },
+        {
+          id: '1-t07',
+          rule: 's-none',
+          text: 'They ___ fruit.',
+          thai: 'พวกเขาซื้อผลไม้',
+          choices: ['buy', 'buys'],
+          correct: 'buy',
+          why: 'เพราะ They คือหลายคน กริยาไม่เติม s เหมือน I, you, we ส่วน he, she, it เติม s เช่น She buys fruit.'
+        },
+        {
+          id: '1-t08',
+          rule: 's-add',
+          text: 'The shop ___ at nine.',
+          thai: 'ร้านเปิดตอนเก้าโมง',
+          choices: ['open', 'opens'],
+          correct: 'opens',
+          why: 'เพราะ The shop คือสิ่งเดียว ใช้แทนด้วย it ได้ กริยาจึงเติม s ส่วน I, you, we, they ไม่เติม s เช่น We open at nine.'
+        },
+        {
+          id: '1-t09',
+          rule: 'es-add',
+          text: 'My brother ___ computers.',
+          thai: 'พี่ชายของฉันซ่อมคอมพิวเตอร์',
+          choices: ['fixes', 'fix', 'fixs'],
+          correct: 'fixes',
+          why: 'เพราะ My brother คือคนเดียว ใช้แทนด้วย he ได้ และ fix ลงท้ายด้วย x จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I fix computers.'
+        },
+        {
+          id: '1-t10',
+          rule: 's-add',
+          text: 'My friend ___ an electric car.',
+          thai: 'เพื่อนของฉันขับรถไฟฟ้า',
+          choices: ['drives', 'drive'],
+          correct: 'drives',
+          why: 'เพราะ My friend คือเพื่อนคนเดียว กริยาจึงเติม s ส่วน I, you, we, they ไม่เติม s เช่น I drive an electric car.'
+        }
+      ]
     }
   ]
 };

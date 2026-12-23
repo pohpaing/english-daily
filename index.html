@@ -9,32 +9,23 @@
 </head>
 
 <body>
-  <main id="lessons">
+  <main>
     <h1>เรียนรู้ภาษาอังกฤษ</h1>
     <div id="shortcuts">
-      <a class="main" href="stats.html">การเรียนของฉัน</a>
+      <a class="main second" href="stats.html">การเรียนของฉัน</a>
       <a class="main second" href="tips.html">เคล็ดลับ</a>
     </div>
+    <a id="continue" class="main" href="lesson.html?id=1">เริ่มเรียน: บทที่ 1</a>
+    <p id="allDone" hidden>✓ ผ่านครบทุกบทแล้ว เก่งมาก เลือกบทไหนมาทวนก็ได้</p>
+    <div id="lessons"></div>
   </main>
 
   <script src="common.js"></script>
   <script src="lessons/list.js"></script>
-  <script>
-    // สร้างลิงก์ให้ทุกบทในรายการ ขึ้นหัวข้อใหม่เมื่อเปลี่ยนช่วง
-    const box = find('lessons');
-    let stage = '';
-    for (const item of lessonList) {
-      if (item.stage !== stage) {
-        stage = item.stage;
-        addText(box, 'h2', stage);
-      }
-      const link = addText(box, 'a', '');
-      link.className = 'block';
-      link.href = 'lesson.html?id=' + item.id;
-      addText(link, 'strong', item.id + '. ' + item.title);
-      addText(link, 'span', item.time);
-    }
-  </script>
+  <script src="history.js"></script>
+  <script src="online.js"></script>
+  <script src="sync.js"></script>
+  <script src="home.js"></script>
 </body>
 
 </html>

@@ -43,7 +43,7 @@
 - ใช้ 4 สีใน style.css (พื้น 50, ก้อนข้อความ 30, ตัวหนังสือ 10, จุดเน้น 10) บอกถูกผิดด้วย ✓ ✗ ไม่เพิ่มสี
 
 ## ไฟล์หลัก
-- index.html หน้าแรก, lesson.html + lesson.js หน้าบทเรียนและโหมดทบทวน (`?review=1`), stats.html + stats.js หน้าการเรียนของฉัน
+- index.html + home.js หน้าแรก (บทที่ผ่าน และปุ่มเรียนต่อ), lesson.html + lesson.js หน้าบทเรียนและโหมดทบทวน (`?review=1`), stats.html + stats.js หน้าการเรียนของฉัน
 - tips.html + tips.js หน้าเคล็ดลับ ดึงกฎจาก lessons/rules.js มาแสดงตามบท ตัวอย่าง ✗ ✓ มาจาก wrong และ right
 - common.js ฟังก์ชันที่ใช้หลายหน้า, history.js บันทึกและสรุปประวัติในเบราว์เซอร์ (localStorage)
 - login.html + login.js หน้าเข้าสู่ระบบ, online.js ต่อกับ Supabase, sync.js ส่งและรับประวัติ

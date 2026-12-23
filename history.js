@@ -5,6 +5,7 @@ const historyKey = 'english-daily-history';
 const userKey = 'english-daily-user';
 const daysToPass = 2; // ต้องตอบถูกกี่วัน (คนละวัน) จึงถือว่าเข้าใจแล้ว
 const reviewSize = 5; // ทบทวนครั้งละไม่เกินกี่ข้อ
+const passPercent = 70; // แบบทดสอบต้องได้กี่เปอร์เซ็นต์ขึ้นไปจึงถือว่าผ่าน
 
 // รหัสของคนที่ล็อกอินในเครื่องนี้ ว่างคือไม่ได้ล็อกอิน
 function historyUser() {
@@ -102,6 +103,15 @@ function saveTest(lessonNumber, score, total) {
     time: new Date().toISOString()
   });
   return saveHistory(data);
+}
+
+function isPassScore(score, total) {
+  return score / total * 100 >= passPercent;
+}
+
+// เลขบทที่เคยผ่านแบบทดสอบอย่างน้อย 1 ครั้ง
+function passedLessons(tests) {
+  return new Set(tests.filter(test => isPassScore(test.score, test.total)).map(test => test.lesson));
 }
 
 // วันที่ตามเวลาของเครื่อง เช่น '2026-12-23'

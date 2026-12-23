@@ -360,3 +360,25 @@ a.second {
   padding: 8px 0;
   color: var(--accent);
 }
+
+/* หน้าแรก: กดชื่อช่วงเพื่อดูบทข้างใน */
+.stage summary strong {
+  display: inline;
+}
+
+.stage summary > span {
+  display: block;
+  padding-left: 20px;
+}
+
+.stage a {
+  display: block;
+  padding: 12px 0;
+  border-top: 2px solid var(--base);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.stage a > span {
+  display: block;
+}
