@@ -1,0 +1,310 @@
+// เนื้อหาบทที่ 3 ประโยคทั้งหมดแต่งขึ้น
+const lesson = {
+  title: 'my / your, this / that',
+
+  parts: [
+    {
+      name: 'คำศัพท์',
+      teach: [
+        { heading: 'คำศัพท์ 10 คำ', text: 'กดที่คำเพื่อฟังเสียง', points: [] }
+      ],
+      vocab: [
+        { word: 'app', meaning: 'แอป' },
+        { word: 'account', meaning: 'บัญชีผู้ใช้' },
+        { word: 'password', meaning: 'รหัสผ่าน' },
+        { word: 'link', meaning: 'ลิงก์' },
+        { word: 'screen', meaning: 'หน้าจอ' },
+        { word: 'battery', meaning: 'แบตเตอรี่' },
+        { word: 'photo', meaning: 'รูปถ่าย' },
+        { word: 'new', meaning: 'ใหม่' },
+        { word: 'old', meaning: 'เก่า' },
+        { word: 'low', meaning: 'ต่ำ เหลือน้อย' }
+      ],
+      questions: []
+    },
+
+    {
+      name: 'ตอนที่ 1',
+      teach: [
+        {
+          heading: 'ของฉัน ของคุณ',
+          text: 'ภาษาไทยพูด "โทรศัพท์ของฉัน" แต่ภาษาอังกฤษเอาเจ้าของไว้หน้า: my phone',
+          points: [
+            'I เปลี่ยนเป็น my (ของฉัน)',
+            'you เปลี่ยนเป็น your (ของคุณ)',
+            'he เปลี่ยนเป็น his (ของเขา ผู้ชาย)',
+            'she เปลี่ยนเป็น her (ของเธอ ผู้หญิง)'
+          ]
+        }
+      ],
+      questions: [
+        {
+          text: 'โทรศัพท์ของฉันใหม่: ___ phone is new.',
+          choices: ['I', 'My'],
+          correct: 'My',
+          why: 'เพราะ "ของฉัน" ใช้ my วางหน้าสิ่งของ ส่วน I ใช้เป็นประธาน เช่น I am new here.',
+          retry: {
+            text: 'แบตเตอรี่ของคุณเหลือน้อย: ___ battery is low.',
+            choices: ['Your', 'You'],
+            correct: 'Your',
+            why: 'เพราะ "ของคุณ" ใช้ your วางหน้าสิ่งของ ส่วน You ใช้เป็นประธาน เช่น You are busy.'
+          }
+        },
+        {
+          text: 'หน้าจอของเขา (ผู้ชาย) เก่า: ___ screen is old.',
+          choices: ['His', 'Her'],
+          correct: 'His',
+          why: 'เพราะเจ้าของเป็นผู้ชาย ใช้ his ส่วนผู้หญิงใช้ her เช่น Her screen is old.',
+          retry: {
+            text: 'โทรศัพท์ของเธอ (ผู้หญิง) ใหม่: ___ phone is new.',
+            choices: ['His', 'Her'],
+            correct: 'Her',
+            why: 'เพราะเจ้าของเป็นผู้หญิง ใช้ her ส่วนผู้ชายใช้ his เช่น His phone is new.'
+          }
+        },
+        {
+          text: '"โทรศัพท์ของฉัน" พูดว่าอย่างไร',
+          choices: ['phone my', 'my phone'],
+          correct: 'my phone',
+          why: 'เพราะภาษาอังกฤษเอาเจ้าของไว้หน้าสิ่งของ กลับกับภาษาไทย เช่น your phone คือโทรศัพท์ของคุณ',
+          retry: {
+            text: '"รหัสผ่านของคุณ" พูดว่าอย่างไร',
+            choices: ['your password', 'password your'],
+            correct: 'your password',
+            why: 'เพราะเจ้าของต้องอยู่หน้าสิ่งของ กลับกับภาษาไทย เช่น my password คือรหัสผ่านของฉัน'
+          }
+        }
+      ]
+    },
+
+    {
+      name: 'ตอนที่ 2',
+      teach: [
+        {
+          heading: 'ของเรา ของพวกเขา',
+          text: 'ยังมีอีก 2 คำ',
+          points: [
+            'we เปลี่ยนเป็น our (ของเรา)',
+            'they เปลี่ยนเป็น their (ของพวกเขา)'
+          ]
+        },
+        {
+          heading: 'เลือก is หรือ are',
+          text: 'ให้ดูที่สิ่งของ ไม่ใช่ดูที่เจ้าของ',
+          points: [
+            'Their app is new. เจ้าของหลายคน แต่แอปมีอันเดียว',
+            'My photos are new. เจ้าของคนเดียว แต่มีหลายรูป'
+          ]
+        }
+      ],
+      questions: [
+        {
+          text: 'รูปของเราอยู่ในโทรศัพท์ฉัน: ___ photos are on my phone.',
+          choices: ['Our', 'Their'],
+          correct: 'Our',
+          why: 'เพราะ "ของเรา" ใช้ our ส่วน "ของพวกเขา" ใช้ their เช่น Their photos are on my phone.',
+          retry: {
+            text: 'แอปของพวกเขาเก่า: ___ app is old.',
+            choices: ['Our', 'Their'],
+            correct: 'Their',
+            why: 'เพราะ "ของพวกเขา" ใช้ their ส่วน "ของเรา" ใช้ our เช่น Our app is old.'
+          }
+        },
+        {
+          text: 'Their account ___ safe.',
+          choices: ['are', 'is'],
+          correct: 'is',
+          why: 'เพราะ account มีบัญชีเดียว จึงใช้ is แม้เจ้าของมีหลายคน ถ้ามีหลายบัญชีใช้ are เช่น Their accounts are safe.',
+          retry: {
+            text: 'Their phones ___ old.',
+            choices: ['is', 'are'],
+            correct: 'are',
+            why: 'เพราะ phones คือหลายเครื่อง จึงใช้ are ถ้ามีเครื่องเดียวใช้ is เช่น Their phone is old.'
+          }
+        }
+      ]
+    },
+
+    {
+      name: 'ตอนที่ 3',
+      teach: [
+        {
+          heading: 'นี่ กับ นั่น',
+          text: 'ใช้กับสิ่งเดียว ถ้ามีหลายสิ่งจะเรียนในบทที่ 4',
+          points: [
+            'ใกล้ตัว ใช้ this เช่น This is my phone.',
+            'ไกลตัว ใช้ that เช่น That is your phone.',
+            'วางหน้าสิ่งของได้ด้วย เช่น This app is new.'
+          ]
+        }
+      ],
+      questions: [
+        {
+          text: 'โทรศัพท์อยู่ในมือฉัน: ___ is my phone.',
+          choices: ['This', 'That'],
+          correct: 'This',
+          why: 'เพราะอยู่ใกล้ตัวใช้ this ถ้าอยู่ไกลใช้ that เช่น That is my phone.',
+          retry: {
+            text: 'ลิงก์อยู่บนหน้าจอตรงหน้าเรา: ___ link is safe.',
+            choices: ['That', 'This'],
+            correct: 'This',
+            why: 'เพราะอยู่ใกล้ตัวใช้ this ถ้าอยู่ไกลใช้ that เช่น That link is safe.'
+          }
+        },
+        {
+          text: 'โทรศัพท์อยู่อีกฝั่งของห้อง: ___ is your phone.',
+          choices: ['This', 'That'],
+          correct: 'That',
+          why: 'เพราะอยู่ไกลตัวใช้ that ถ้าอยู่ใกล้ใช้ this เช่น This is your phone.',
+          retry: {
+            text: 'รูปอยู่บนผนังอีกฝั่ง: ___ photo is old.',
+            choices: ['That', 'This'],
+            correct: 'That',
+            why: 'เพราะอยู่ไกลตัวใช้ that ถ้าอยู่ใกล้ใช้ this เช่น This photo is old.'
+          }
+        }
+      ]
+    },
+
+    {
+      name: 'อ่าน',
+      teach: [
+        { heading: 'อ่านเรื่องสั้น', text: 'อ่านแล้วตอบคำถามด้านล่าง ไม่ต้องแปลทุกคำ', points: [] }
+      ],
+      passage: 'My brother is at home. His phone is old and the battery is low. He sees a message: "Your account is not safe." He reads the message and calls his bank. His account is safe. That message is not safe.',
+      questions: [
+        {
+          text: 'โทรศัพท์ของพี่ชายหรือน้องชายเป็นอย่างไร',
+          choices: ['ใหม่', 'เก่า'],
+          correct: 'เก่า',
+          why: 'เพราะในเรื่องบอกว่า His phone is old ถ้าใหม่จะเป็น His phone is new.',
+          retry: {
+            text: 'แบตเตอรี่เป็นอย่างไร',
+            choices: ['เหลือน้อย', 'เหลือมาก'],
+            correct: 'เหลือน้อย',
+            why: 'เพราะในเรื่องบอกว่า the battery is low คำว่า low แปลว่าเหลือน้อย ถ้าไม่น้อยจะเป็น the battery is not low'
+          }
+        },
+        {
+          text: 'จริง ๆ แล้วบัญชีของเขาเป็นอย่างไร',
+          choices: ['ปลอดภัย', 'ไม่ปลอดภัย'],
+          correct: 'ปลอดภัย',
+          why: 'เพราะหลังโทรหาธนาคาร เรื่องบอกว่า His account is safe. ส่วน Your account is not safe. เป็นแค่คำในข้อความที่ส่งมา',
+          retry: {
+            text: 'ข้อความที่ได้รับเป็นอย่างไร',
+            choices: ['ปลอดภัย', 'ไม่ปลอดภัย'],
+            correct: 'ไม่ปลอดภัย',
+            why: 'เพราะประโยคสุดท้ายบอกว่า That message is not safe. ส่วนที่ปลอดภัยคือบัญชี: His account is safe.'
+          }
+        }
+      ]
+    },
+
+    {
+      name: 'ฟัง',
+      teach: [
+        { heading: 'ฟังแล้วตอบ', text: 'กดฟังกี่ครั้งก็ได้ ตั้งใจฟังว่าเป็นของใคร', points: [] }
+      ],
+      questions: [
+        {
+          text: 'รหัสผ่านของใคร',
+          say: 'Her password is not safe.',
+          choices: ['ของผู้ชาย', 'ของผู้หญิง'],
+          correct: 'ของผู้หญิง',
+          why: 'เพราะประโยคคือ Her password is not safe. คำว่า her คือของผู้หญิง ถ้าของผู้ชายจะเป็น His password is not safe.',
+          retry: {
+            text: 'แบตเตอรี่ของใคร',
+            say: 'His battery is low.',
+            choices: ['ของผู้ชาย', 'ของผู้หญิง'],
+            correct: 'ของผู้ชาย',
+            why: 'เพราะประโยคคือ His battery is low. คำว่า his คือของผู้ชาย ถ้าของผู้หญิงจะเป็น Her battery is low.'
+          }
+        },
+        {
+          text: 'รูปของใคร',
+          say: 'That is our photo.',
+          choices: ['ของเรา', 'ของพวกเขา'],
+          correct: 'ของเรา',
+          why: 'เพราะประโยคคือ That is our photo. คำว่า our คือของเรา ถ้าของพวกเขาจะเป็น That is their photo.',
+          retry: {
+            text: 'แอปของใคร',
+            say: 'This is their app.',
+            choices: ['ของเรา', 'ของพวกเขา'],
+            correct: 'ของพวกเขา',
+            why: 'เพราะประโยคคือ This is their app. คำว่า their คือของพวกเขา ถ้าของเราจะเป็น This is our app.'
+          }
+        }
+      ]
+    },
+
+    {
+      name: 'ทดสอบ',
+      isTest: true, // แบบทดสอบไม่มีข้อสำรอง
+      teach: [
+        { heading: 'แบบทดสอบท้ายบท', text: 'มี 10 ข้อ 3 ข้อสุดท้ายทบทวนบทที่ 1 และ 2', points: [] }
+      ],
+      questions: [
+        {
+          text: 'โทรศัพท์ของฉันอยู่ที่บ้าน: ___ phone is at home.',
+          choices: ['I', 'My', 'Your'],
+          correct: 'My',
+          why: 'เพราะ "ของฉัน" ใช้ my ส่วน I ใช้เป็นประธาน เช่น I am at home.'
+        },
+        {
+          text: 'แบตเตอรี่ของเธอ (ผู้หญิง) เหลือน้อย: ___ battery is low.',
+          choices: ['She', 'His', 'Her'],
+          correct: 'Her',
+          why: 'เพราะ "ของเธอ" ใช้ her ส่วน she ใช้เป็นประธาน และ his คือของผู้ชาย เช่น His battery is low.'
+        },
+        {
+          text: 'บัญชีของพวกเขาปลอดภัย: ___ account is safe.',
+          choices: ['They', 'Our', 'Their'],
+          correct: 'Their',
+          why: 'เพราะ "ของพวกเขา" ใช้ their ส่วน our แปลว่าของเรา เช่น Our account is safe.'
+        },
+        {
+          text: '"รหัสผ่านของเรา" พูดว่าอย่างไร',
+          choices: ['password our', 'our password', 'we password'],
+          correct: 'our password',
+          why: 'เพราะ we เปลี่ยนเป็น our และเจ้าของอยู่หน้าสิ่งของ เช่น their password คือรหัสผ่านของพวกเขา'
+        },
+        {
+          text: 'Our phones ___ new.',
+          choices: ['am', 'is', 'are'],
+          correct: 'are',
+          why: 'เพราะ phones คือหลายเครื่อง ให้ดูที่สิ่งของ ไม่ใช่เจ้าของ ถ้ามีเครื่องเดียวใช้ is เช่น Our phone is new.'
+        },
+        {
+          text: 'ชี้คนที่ยืนอยู่ไกล ๆ: ___ is my mother.',
+          choices: ['This', 'That', 'Her'],
+          correct: 'That',
+          why: 'เพราะอยู่ไกลตัวใช้ that ส่วน her แปลว่าของเธอ ถ้าอยู่ใกล้ใช้ this เช่น This is my mother.'
+        },
+        {
+          text: 'ประโยคไหนถูก',
+          choices: ['This is his phone.', 'This is he phone.', 'This is phone his.'],
+          correct: 'This is his phone.',
+          why: 'เพราะ he เปลี่ยนเป็น his และเจ้าของอยู่หน้าสิ่งของ ส่วน he ใช้เป็นประธาน เช่น He is busy.'
+        },
+        {
+          text: 'The news ___ on my screen.',
+          choices: ['am', 'is', 'are'],
+          correct: 'is',
+          why: 'เพราะ news มี s แต่ใช้ is เสมอ ต่างจาก photos ที่ใช้ are เช่น The photos are on my screen.'
+        },
+        {
+          text: 'Your photos ___ old.',
+          choices: ['is not', 'are not', 'not are'],
+          correct: 'are not',
+          why: 'เพราะ photos คือหลายรูป จึงใช้ are และ not อยู่หลัง are ถ้ามีรูปเดียวใช้ is not เช่น Your photo is not old.'
+        },
+        {
+          text: 'My sister ___ her phone.',
+          choices: ['fix', 'fixs', 'fixes'],
+          correct: 'fixes',
+          why: 'เพราะ My sister คือคนเดียว และ fix ลงท้ายด้วย x จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I fix my phone.'
+        }
+      ]
+    }
+  ]
+};
