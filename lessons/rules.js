@@ -667,6 +667,197 @@ const rules = {
     detail: 'fifteen (15) ลงเสียงหนักท้ายคำ ส่วน fifty (50) ลงเสียงหนักต้นคำ'
   },
 
+  // บทที่ 17
+  'adj-first': {
+    lesson: 17,
+    name: 'คำบอกลักษณะอยู่หน้าสิ่งของ',
+    detail: 'ภาษาไทยไว้ข้างหลัง อังกฤษไว้ข้างหน้า เช่น โรงพยาบาลใหม่ คือ a new hospital',
+    wrong: 'I have a car old.',
+    right: 'I have an old car.'
+  },
+  'adj-no-s': {
+    lesson: 17,
+    name: 'คำบอกลักษณะไม่เติม s',
+    detail: 'แม้มีหลายสิ่งก็ไม่เติม s คำที่เติมคือสิ่งของ เช่น 2 old cars',
+    wrong: 'They are healthys children.',
+    right: 'They are healthy children.'
+  },
+  'adv-ly': {
+    lesson: 17,
+    name: 'บอกว่าทำอย่างไร เติม ly',
+    detail: 'ดูว่าบอกวิธีทำของกริยาหลักไหม เช่น She drives carefully. เธอขับอย่างระมัดระวัง',
+    wrong: 'She drives careful.',
+    right: 'She drives carefully.'
+  },
+  'adj-after-be': {
+    lesson: 17,
+    name: 'บอกว่าเป็นอย่างไร หลัง am, is, are ไม่ใช้ ly',
+    detail: 'เช่น The message is clear. ข้อความชัดเจน ไม่มีกริยาหลัก จึงไม่เติม ly',
+    wrong: 'The message is clearly.',
+    right: 'The message is clear.'
+  },
+  'adv-spell': {
+    lesson: 17,
+    name: 'ลงท้ายด้วย y เปลี่ยนเป็น ily',
+    detail: 'เช่น easy เป็น easily, busy เป็น busily, healthy เป็น healthily',
+    wrong: 'He finished easyly.',
+    right: 'He finished easily.'
+  },
+  'adv-special': {
+    lesson: 17,
+    name: 'good เป็น well ส่วน fast, hard ใช้รูปเดิม',
+    detail: 'เช่น She cooks well. He runs fast. They work hard. ไม่มีคำว่า fastly',
+    wrong: 'She cooks good.',
+    right: 'She cooks well.'
+  },
+  'freq-place': {
+    lesson: 17,
+    name: 'always, usually, sometimes, never อยู่หน้ากริยาหลัก',
+    detail: 'เช่น I always walk. แต่อยู่หลัง am, is, are เช่น She is always busy.',
+    wrong: 'I walk always to work.',
+    right: 'I always walk to work.'
+  },
+  'freq-never': {
+    lesson: 17,
+    name: 'never แปลว่าไม่เคยแล้ว ไม่ใส่ not อีก',
+    detail: "เลือกอย่างเดียว เช่น I never take medicine. หรือ I don't take medicine.",
+    wrong: "I don't never take medicine.",
+    right: 'I never take medicine.'
+  },
+  'listen-freq': {
+    lesson: 17,
+    name: 'ฟังว่าทำบ่อยแค่ไหน',
+    detail: 'ฟังคำก่อนกริยา always เสมอ, usually ปกติ, sometimes บางครั้ง, never ไม่เคย'
+  },
+  'listen-how': {
+    lesson: 17,
+    name: 'ฟังว่าทำอย่างไร',
+    detail: 'ฟังคำท้ายประโยค เช่น carefully ระมัดระวัง, clearly ชัดเจน, fast เร็ว'
+  },
+
+  // บทที่ 18
+  'conj-and-but': {
+    lesson: 18,
+    name: 'and ไปทางเดียวกัน but ขัดกัน',
+    detail: 'เช่น The car is small and quiet. ส่วน The car is small, but it is fast.'
+  },
+  'conj-or': {
+    lesson: 18,
+    name: 'or ใช้ให้เลือก',
+    detail: 'แปลว่า หรือ เช่น Do you go by train or by bus?'
+  },
+  'conj-because': {
+    lesson: 18,
+    name: 'because ตามด้วยเหตุ',
+    detail: 'เช่น I stayed home because it rained. ฝนตกเป็นเหตุ',
+    wrong: 'It rained because I stayed home.',
+    right: 'I stayed home because it rained.'
+  },
+  'conj-so': {
+    lesson: 18,
+    name: 'so ตามด้วยผล',
+    detail: 'เช่น It rained, so I stayed home. การอยู่บ้านเป็นผล',
+    wrong: 'I stayed home, so it rained.',
+    right: 'It rained, so I stayed home.'
+  },
+  'conj-although': {
+    lesson: 18,
+    name: 'although ใช้เมื่อผลไม่เป็นอย่างที่คิด',
+    detail: 'แปลว่า ถึงแม้ เช่น Although he was sick, he went to work.'
+  },
+  'conj-one': {
+    lesson: 18,
+    name: 'ใช้คำเชื่อมคำเดียว ไม่ใช้เป็นคู่',
+    detail: 'มี although แล้วไม่ใส่ but มี because แล้วไม่ใส่ so ต่างจากภาษาไทยที่พูด ถึงแม้...แต่',
+    wrong: 'Although it is old, but it is fast.',
+    right: 'Although it is old, it is fast.'
+  },
+  'if-when': {
+    lesson: 18,
+    name: 'if ยังไม่แน่ when เกิดแน่หรือเกิดแล้ว',
+    detail: 'ถามตัวเองว่า ไม่เกิดได้ไหม ไม่เกิดก็ได้ใช้ if ส่วนเกิดแน่หรือเกิดแล้วใช้ when ถ้าเป็นแบบนั้นทุกครั้งใช้ได้ทั้งคู่',
+    wrong: 'If I was a child, I walked to school.',
+    right: 'When I was a child, I walked to school.'
+  },
+  'if-present': {
+    lesson: 18,
+    name: 'หลัง if และ when ไม่ใส่ will',
+    detail: 'will อยู่ในส่วนที่บอกผล เช่น When she comes, we will go. ยกเว้น when ที่เป็นคำถาม เช่น When will she come?',
+    wrong: 'If it will rain, we will stay home.',
+    right: 'If it rains, we will stay home.'
+  },
+  'listen-reason': {
+    lesson: 18,
+    name: 'ฟังเหตุผลหลัง because',
+    detail: 'เช่น I stayed home because I was sick. เหตุผลคือป่วย'
+  },
+  'listen-but': {
+    lesson: 18,
+    name: 'ฟังให้จบหลัง but',
+    detail: "หลัง but มักเป็นสิ่งที่คนพูดอยากบอกจริง ๆ เช่น The car is good, but I won't buy it. คือไม่ซื้อ"
+  },
+
+  // บทที่ 19
+  'perf-have': {
+    lesson: 19,
+    name: 'ทำแล้ว ใช้ have หรือ has ตามประธาน',
+    detail: 'I, you, we, they และหลายสิ่งใช้ have ส่วน he, she, it และสิ่งเดียวใช้ has',
+    wrong: 'She have finished.',
+    right: 'She has finished.'
+  },
+  'perf-form': {
+    lesson: 19,
+    name: 'หลัง have, has ใช้กริยาช่อง 3',
+    detail: 'คำทั่วไปเติม ed เหมือนอดีต เช่น The rain has stopped.',
+    wrong: 'We have clean the beach.',
+    right: 'We have cleaned the beach.'
+  },
+  'perf-special': {
+    lesson: 19,
+    name: 'กริยาช่อง 3 แบบพิเศษ ต้องจำเป็นชุด',
+    detail: 'เช่น go, went, gone และ see, saw, seen ช่อง 2 ใช้กับอดีต ช่อง 3 ใช้หลัง have, has',
+    wrong: 'I have saw this photo.',
+    right: 'I have seen this photo.'
+  },
+  'perf-or-past': {
+    lesson: 19,
+    name: 'บอกเวลาที่จบไปแล้ว ไม่ใช้ have',
+    detail: 'มี yesterday, last week, last year ใช้อดีตธรรมดา เช่น I saw it yesterday.',
+    wrong: 'I have seen him yesterday.',
+    right: 'I saw him yesterday.'
+  },
+  'since-for': {
+    lesson: 19,
+    name: 'for นับว่านานเท่าไร since บอกจุดเริ่ม',
+    detail: 'เช่น for 2 months เป็นเวลา 2 เดือน, since Monday ตั้งแต่วันจันทร์',
+    wrong: 'I have worked here since 2 months.',
+    right: 'I have worked here for 2 months.'
+  },
+  'perf-not': {
+    lesson: 19,
+    name: "ยังไม่ได้ทำ ใช้ haven't, hasn't กับช่อง 3",
+    detail: "เช่น He hasn't finished. ส่วน didn't ใช้กับรูปเดิม เช่น He didn't finish.",
+    wrong: "I didn't seen it.",
+    right: "I haven't seen it."
+  },
+  'perf-ask': {
+    lesson: 19,
+    name: 'ถามว่าเคยไหม ใช้ Have you ever กับช่อง 3',
+    detail: 'เช่น Have you ever eaten this food? ส่วน Did ใช้กับรูปเดิม เช่น Did you eat?',
+    wrong: 'Did you ever seen the sea?',
+    right: 'Have you ever seen the sea?'
+  },
+  'listen-perf': {
+    lesson: 19,
+    name: "ฟังว่ามี n't หลัง have, has ไหม",
+    detail: "has arrived คือมาถึงแล้ว hasn't arrived คือยังมาไม่ถึง"
+  },
+  'listen-long': {
+    lesson: 19,
+    name: 'ฟังว่านานเท่าไร หรือตั้งแต่เมื่อไร',
+    detail: 'หลัง for คือความนาน เช่น for five years หลัง since คือจุดเริ่ม เช่น since May'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,
