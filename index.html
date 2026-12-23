@@ -44,46 +44,93 @@
   <p id="summary"></p>
 
   <script>
+    // retry คือข้อสำรอง ใช้กฎเดียวกับข้อหลัก แสดงเมื่อตอบข้อหลักผิด
     const questions = [
       {
         text: 'I ___ water.',
         choices: ['drink', 'drinks'],
         correct: 'drink',
-        why: 'เพราะ I เป็นประธานพิเศษ กริยาไม่เติม s เหมือน you, we, they ส่วน he, she, it เติม s เช่น She drinks water.'
+        why: 'เพราะ I เป็นประธานพิเศษ กริยาไม่เติม s เหมือน you, we, they ส่วน he, she, it เติม s เช่น She drinks water.',
+        retry: {
+          text: 'You ___ English.',
+          choices: ['speak', 'speaks'],
+          correct: 'speak',
+          why: 'เพราะ You กริยาไม่เติม s เหมือน I, we, they แม้พูดกับคนเดียว ส่วน he, she, it เติม s เช่น He speaks English.'
+        }
       },
       {
         text: 'She ___ rice.',
         choices: ['eat', 'eats'],
         correct: 'eats',
-        why: 'เพราะ She คือคนเดียว กริยาต้องเติม s เหมือน he, it ส่วน I, you, we, they ไม่เติม s เช่น I eat rice.'
+        why: 'เพราะ She คือคนเดียว กริยาต้องเติม s เหมือน he, it ส่วน I, you, we, they ไม่เติม s เช่น I eat rice.',
+        retry: {
+          text: 'He ___ milk.',
+          choices: ['like', 'likes'],
+          correct: 'likes',
+          why: 'เพราะ He คือคนเดียว กริยาต้องเติม s เหมือน she, it ส่วน I, you, we, they ไม่เติม s เช่น I like milk.'
+        }
       },
       {
         text: 'They ___ football.',
         choices: ['play', 'plays'],
         correct: 'play',
-        why: 'เพราะ They คือหลายคน กริยาไม่เติม s เหมือน I, you, we ส่วน he, she, it เติม s เช่น He plays football.'
+        why: 'เพราะ They คือหลายคน กริยาไม่เติม s เหมือน I, you, we ส่วน he, she, it เติม s เช่น He plays football.',
+        retry: {
+          text: 'We ___ rice.',
+          choices: ['cook', 'cooks'],
+          correct: 'cook',
+          why: 'เพราะ We คือหลายคน กริยาไม่เติม s เหมือน I, you, they ส่วน he, she, it เติม s เช่น She cooks rice.'
+        }
       },
       {
         text: 'My father ___ books.',
         choices: ['read', 'reads'],
         correct: 'reads',
-        why: 'เพราะ My father คือคนเดียว ใช้แทนด้วย he ได้ กริยาจึงต้องเติม s ส่วน I, you, we, they ไม่เติม s เช่น I read books.'
+        why: 'เพราะ My father คือคนเดียว ใช้แทนด้วย he ได้ กริยาจึงต้องเติม s ส่วน I, you, we, they ไม่เติม s เช่น I read books.',
+        retry: {
+          // จุดเติมที่ 1: แต่งโจทย์เอง ประธานเป็นคนเดียวหรือสิ่งเดียว
+          text: 'My mom ___ cookies.',
+          choices: ['bake', 'bakes'],
+          correct: 'bakes',
+          why: 'เพราะ My mom คือคนเดียว ใช้แทนด้วย she ได้ กริยาจึงต้องเติม s ส่วน I, you, we, they ไม่เติม s เช่น I bake cookies.'
+        }
       },
       {
         text: 'The bus ___ to Chiang Mai.',
         choices: ['go', 'goes'],
         correct: 'goes',
-        why: 'เพราะ The bus คือสิ่งเดียว ใช้แทนด้วย it ได้ และ go ลงท้ายด้วย o จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I go to Chiang Mai.'
+        why: 'เพราะ The bus คือสิ่งเดียว ใช้แทนด้วย it ได้ และ go ลงท้ายด้วย o จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I go to Chiang Mai.',
+        retry: {
+          text: 'She ___ her homework.',
+          choices: ['do', 'does'],
+          correct: 'does',
+          why: 'เพราะ She คือคนเดียว และ do ลงท้ายด้วย o จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I do my homework.'
+        }
       },
       {
         text: 'My mother ___ TV.',
         choices: ['watches', 'watchs'],
         correct: 'watches',
-        why: 'เพราะ My mother คือคนเดียว ใช้แทนด้วย she ได้ และ watch ลงท้ายด้วย ch จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I watch TV.'
+        why: 'เพราะ My mother คือคนเดียว ใช้แทนด้วย she ได้ และ watch ลงท้ายด้วย ch จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I watch TV.',
+        retry: {
+          text: 'He ___ his teeth.',
+          choices: ['brushs', 'brushes'],
+          correct: 'brushes',
+          why: 'เพราะ He คือคนเดียว และ brush ลงท้ายด้วย sh จึงเติม es ส่วน I, you, we, they ไม่เติม เช่น I brush my teeth.'
+        }
       }
     ];
     let current = 0;
     let score = 0;
+    let retrying = false; // ตอนนี้กำลังทำข้อสำรองอยู่ไหม
+    let nextIsRetry = false; // กดปุ่มแล้วต้องไปข้อสำรองไหม
+
+    function getQuestion() {
+      if (retrying) {
+        return questions[current].retry;
+      }
+      return questions[current];
+    }
 
     function lockChoices(locked) {
       document.getElementById('choice0').disabled = locked;
@@ -91,32 +138,53 @@
     }
 
     function showQuestion() {
-      const q = questions[current];
-      document.getElementById('question').textContent = 'เติมคำให้ถูก: ' + q.text;
+      const q = getQuestion();
+      const label = retrying ? 'ลองอีกข้อ: ' : 'เติมคำให้ถูก: ';
+      document.getElementById('question').textContent = label + q.text;
       document.getElementById('choice0').textContent = q.choices[0];
       document.getElementById('choice1').textContent = q.choices[1];
       lockChoices(false);
     }
 
     function check(number) {
-      const q = questions[current];
+      const q = getQuestion();
       const box = document.getElementById('result');
+      const next = document.getElementById('next');
+      const isCorrect = q.choices[number] === q.correct;
+            const isWrong = !isCorrect;
+
       lockChoices(true);
-      if (q.choices[number] === q.correct) {
-        score = score + 1;
+      if (isCorrect) {
         box.textContent = 'ถูกต้อง! ' + q.why;
       } else {
         box.textContent = 'ยังไม่ใช่ คำตอบที่ถูกคือ ' + q.correct + ' ' + q.why;
       }
-      if (current < questions.length - 1) {
-        document.getElementById('next').hidden = false;
+
+      // นับคะแนนเฉพาะข้อหลัก
+      if (isCorrect && !retrying) {
+        score = score + 1;
+      }
+
+      // ตอบข้อหลักผิดไปข้อสำรอง นอกนั้นไปข้อถัดไปหรือจบบท
+      nextIsRetry = isWrong && !retrying;
+      if (nextIsRetry) {
+        next.textContent = 'ลองอีกข้อ';
+        next.hidden = false;
+      } else if (current < questions.length - 1) {
+        next.textContent = 'ข้อต่อไป';
+        next.hidden = false;
       } else {
         document.getElementById('summary').textContent = 'จบบทที่ 1 แล้ว ได้ ' + score + ' จาก ' + questions.length + ' ข้อ';
       }
     }
 
     function nextQuestion() {
-      current = current + 1;
+      if (nextIsRetry) {
+        retrying = true;
+      } else {
+        retrying = false;
+        current = current + 1;
+      }
       showQuestion();
       document.getElementById('result').textContent = '';
       document.getElementById('next').hidden = true;
