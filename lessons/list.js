@@ -34,3 +34,6 @@ const lessonList = [
     file: 'lessons/lesson-04.js'
   }
 ];
+
+// เนื้อหาของแต่ละบทจะมาอยู่ในนี้ เมื่อเปิดไฟล์บทนั้น เช่น lessonData[2]
+const lessonData = {};

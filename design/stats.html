@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ตัวอย่างหน้าสถิติ</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    /* เฉพาะหน้าตัวอย่าง */
+    body { display: block; padding: 24px; background: white; }
+    .row { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 16px; }
+    figure { margin: 0; }
+    figcaption { font-weight: bold; margin-bottom: 8px; }
+
+    .phone {
+      width: 360px;
+      height: 640px;
+      padding: 16px;
+      overflow-y: auto;
+      border: 2px solid var(--text);
+      border-radius: 16px;
+      background: var(--base);
+    }
+
+    .big { font-size: 28px; font-weight: bold; line-height: 1.35; }
+    .pair { display: flex; justify-content: space-between; gap: 12px; }
+
+    /* จุด 7 วัน: ทึบคือวันที่เรียน */
+    .days { display: flex; justify-content: space-between; text-align: center; }
+    .days i { display: block; width: 28px; height: 28px; border: 2px solid var(--text); border-radius: 50%; }
+    .days .on { border-color: var(--accent); background: var(--accent); }
+  </style>
+</head>
+
+<body>
+  <h1>ตัวอย่างหน้าสถิติ</h1>
+  ตัวเลขทั้งหมดเป็นข้อมูลสมมติ และปุ่มยังกดไม่ได้
+
+  <div class="row">
+    <figure>
+      <figcaption>1. ภาพรวม</figcaption>
+      <div class="phone">
+        <h1>การเรียนของฉัน</h1>
+        <div class="block">
+          <strong>วันนี้</strong>
+          <span class="big">ทำ 21 ข้อ ถูก 17 ข้อ</span>
+        </div>
+        <div class="block">
+          <strong>7 วันนี้ เรียนแล้ว 4 วัน</strong>
+          <div class="days">
+            <span><i class="on"></i>พฤ</span><span><i></i>ศ</span><span><i class="on"></i>ส</span><span><i></i>อา</span><span><i class="on"></i>จ</span><span><i></i>อ</span><span><i class="on"></i>พ</span>
+          </div>
+        </div>
+        <div class="block">
+          <strong>ควรทบทวน 3 เรื่อง</strong>
+          เรื่องที่พลาดบ่อยสุด: news ใช้ is เสมอ
+        </div>
+        <button class="main">ทบทวน 5 ข้อ</button>
+      </div>
+    </figure>
+
+    <figure>
+      <figcaption>2. พลาดตรงไหน</figcaption>
+      <div class="phone">
+        <h1>พลาดตรงไหน</h1>
+        <div class="block">
+          <strong>news ใช้ is เสมอ</strong>
+          พลาด 3 ครั้ง (บทที่ 2)<br>
+          ล่าสุดตอบ: The news <span class="mark">are</span> good today.<br>
+          ที่ถูกคือ: The news <span class="mark">is</span> good today.
+        </div>
+        <div class="block">
+          <strong>เติม es เมื่อลงท้ายด้วย ch</strong>
+          พลาด 2 ครั้ง (บทที่ 1)
+        </div>
+        <div class="block">
+          <strong>these กับ those</strong>
+          พลาด 1 ครั้ง (บทที่ 4)
+        </div>
+        <h2>เข้าใจแล้ว</h2>
+        <p>✓ I ใช้ am<br>✓ เจ้าของอยู่หน้าสิ่งของ</p>
+      </div>
+    </figure>
+
+    <figure>
+      <figcaption>3. ประวัติรายวัน</figcaption>
+      <div class="phone">
+        <h1>ประวัติการเรียน</h1>
+        <div class="block">
+          <strong>พุธ 23 ธ.ค.</strong>
+          บทที่ 4: ตอนที่ 1-3<br>
+          ทำ 21 ข้อ ถูก 17 ข้อ<br>
+          ได้เรียน: a กับ an, ของหลายอย่าง, the
+        </div>
+        <div class="block">
+          <strong>จันทร์ 21 ธ.ค.</strong>
+          บทที่ 3: แบบทดสอบ 8 จาก 10<br>
+          ทำ 10 ข้อ ถูก 8 ข้อ
+        </div>
+        <div class="block">
+          <strong>เสาร์ 19 ธ.ค.</strong>
+          บทที่ 3: ตอนที่ 1-3<br>
+          ทำ 9 ข้อ ถูก 6 ข้อ
+        </div>
+      </div>
+    </figure>
+  </div>
+</body>
+
+</html>

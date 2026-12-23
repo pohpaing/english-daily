@@ -110,6 +110,19 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
+/* ลิงก์ที่หน้าตาเหมือนปุ่มหลัก */
+a.main {
+  display: block;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: var(--base);
+  background: var(--accent);
+}
+
 button.main {
   margin: 0;
   border-color: var(--accent);
@@ -214,4 +227,53 @@ footer {
 
 #parts button {
   margin: 0;
+}
+
+/* หน้าสถิติ */
+#tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#tabs button {
+  margin: 0;
+  padding: 8px 4px;
+}
+
+.big {
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 1.35;
+}
+
+/* จุด 7 วัน: ทึบคือวันที่เรียน */
+.days {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.days i {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--text);
+  border-radius: 50%;
+}
+
+.days .on {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+summary {
+  min-height: 44px;
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+button.delete {
+  margin-top: 16px;
 }

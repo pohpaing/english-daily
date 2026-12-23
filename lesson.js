@@ -14,49 +14,106 @@ let nextAction = ''; // กดปุ่มล่างแล้วไปไห�
 const lessonId = Number(new URLSearchParams(location.search).get('id'));
 const lessonInfo = lessonList.find(item => item.id === lessonId);
 
-function find(id) {
-  return document.getElementById(id);
-}
-
-// คำที่อยู่ระหว่าง * จะเป็นสีเน้น เช่น 'She *runs*.'
-function addText(parent, tag, text) {
-  const element = document.createElement(tag);
-  text.split('*').forEach((piece, index) => {
-    if (index % 2 === 1) {
-      const mark = document.createElement('span');
-      mark.className = 'mark';
-      mark.textContent = piece;
-      element.append(mark);
-    } else {
-      element.append(piece);
-    }
-  });
-  parent.append(element);
-  return element;
-}
+// lesson.html?review=1 คือทบทวนเรื่องที่พลาด
+const isReview = new URLSearchParams(location.search).has('review');
+let lesson = null; // เนื้อหาที่กำลังเรียน
 
 // ---------- เปิดบทเรียน ----------
 
 function loadLesson() {
-  if (!lessonInfo) {
+  if (!isReview && !lessonInfo) {
     find('title').textContent = 'ไม่พบบทเรียนนี้';
     return;
   }
-  const script = document.createElement('script');
-  script.src = lessonInfo.file;
-  script.onload = startLesson;
-  script.onerror = () => {
+  let files = lessonList.map(item => item.file); // ทบทวนใช้โจทย์จากทุกบท
+  if (!isReview) {
+    files = [lessonInfo.file];
+  }
+  loadFiles(files, startLesson, () => {
     find('title').textContent = 'เปิดบทเรียนไม่ได้ ลองโหลดหน้าใหม่';
-  };
-  document.body.append(script);
+  });
 }
 
 function startLesson() {
-  const title = 'บทที่ ' + lessonId + ': ' + lesson.title;
+  let title = '';
+  if (isReview) {
+    lesson = makeReview();
+    title = 'ทบทวนเรื่องที่พลาด';
+    find('home').textContent = '← การเรียนของฉัน';
+    find('home').href = 'stats.html';
+    find('home').removeAttribute('aria-label');
+  } else {
+    lesson = lessonData[lessonId];
+    title = 'บทที่ ' + lessonId + ': ' + lesson.title;
+    find('home').textContent = '← บทที่ ' + lessonId;
+  }
   document.title = title;
   find('title').textContent = title;
-  find('home').textContent = '← บทที่ ' + lessonId;
+  if (lesson.parts[0].questions.length === 0 && isReview) {
+    find('title').textContent = 'ยังไม่มีเรื่องที่ต้องทบทวน';
+    return;
+  }
   openPart(0);
+}
+
+// ---------- ทบทวน: หยิบโจทย์จากกฎที่เคยพลาด ----------
+
+function makeReview() {
+  const answers = loadHistory().answers;
+  const lastTime = {}; // รหัสข้อ -> เวลาที่ทำล่าสุด
+  for (const item of answers) {
+    lastTime[item.id] = item.time;
+  }
+
+  // รวมโจทย์ทุกบทแยกตามกฎ
+  const byRule = {};
+  for (const data of Object.values(lessonData)) {
+    for (const part of data.parts) {
+      for (const main of part.questions) {
+        for (const question of [main, main.retry]) {
+          if (question) {
+            byRule[question.rule] = byRule[question.rule] || [];
+            byRule[question.rule].push({ ...question, passage: part.passage, retry: null });
+          }
+        }
+      }
+    }
+  }
+
+  // ข้อที่ไม่ได้ทำนานสุดมาก่อน
+  for (const list of Object.values(byRule)) {
+    list.sort((a, b) => (lastTime[a.id] || '').localeCompare(lastTime[b.id] || ''));
+  }
+
+  // วนหยิบเรื่องละข้อจนครบ เหลือไว้เป็นข้อสำรองอย่างน้อยเรื่องละ 1 ข้อ
+  const due = rulesToReview(answers).filter(item => byRule[item.rule]).slice(0, reviewSize);
+  const questions = [];
+  let isAdding = true;
+  while (isAdding && questions.length < reviewSize) {
+    isAdding = false;
+    for (const item of due) {
+      const list = byRule[item.rule];
+      if (questions.length < reviewSize && list.length > 1) {
+        questions.push(list.shift());
+        isAdding = true;
+      }
+    }
+  }
+  for (const question of questions) {
+    question.retry = byRule[question.rule][0];
+  }
+
+  return {
+    parts: [{
+      name: 'ทบทวน',
+      teach: due.map(item => ({
+        heading: rules[item.rule].name,
+        text: rules[item.rule].detail,
+        points: []
+      })),
+      questions: questions
+    }]
+  };
 }
 
 // ---------- จอเรียน ----------
@@ -207,22 +264,34 @@ function showQuestion() {
   window.scrollTo(0, 0);
 }
 
+// เรื่องอ่านของข้อนี้ ตอนทบทวนจะติดมากับโจทย์
+function getPassage() {
+  return lesson.parts[partIndex].passage || getQuestion().passage;
+}
+
 // ปุ่มดูกฎหรือดูเรื่องอีกครั้ง แบบทดสอบไม่มีปุ่มนี้
 function showReview() {
   const part = lesson.parts[partIndex];
   const hasRule = part.teach.some(section => section.points.length > 0);
-  find('review').hidden = part.isTest || !(hasRule || part.passage);
-  if (part.passage) {
-    find('reviewBox').textContent = part.passage;
+  const passage = getPassage();
+  const box = find('reviewBox');
+  find('review').hidden = part.isTest || !(hasRule || passage || isReview);
+  if (passage) {
+    box.textContent = passage;
+  } else if (isReview) {
+    const rule = rules[getQuestion().rule];
+    box.replaceChildren();
+    addText(box, 'strong', rule.name);
+    addText(box, 'span', rule.detail);
   } else {
-    showTeach(find('reviewBox'));
+    showTeach(box);
   }
-  openReview(Boolean(part.passage)); // เรื่องอ่านเปิดไว้ให้เลย
+  openReview(Boolean(passage)); // เรื่องอ่านเปิดไว้ให้เลย
 }
 
 function openReview(isOpen) {
   let name = 'กฎ';
-  if (lesson.parts[partIndex].passage) {
+  if (getPassage()) {
     name = 'เรื่อง';
   }
   find('reviewBox').hidden = !isOpen;
@@ -251,6 +320,17 @@ function check(number) {
   const q = getQuestion();
   const isCorrect = q.choices[number] === q.correct;
   const isWrong = !isCorrect;
+
+  // เก็บลงประวัติ
+  let kind = 'main';
+  if (part.isTest) {
+    kind = 'test';
+  } else if (isReview) {
+    kind = 'review';
+  } else if (retrying) {
+    kind = 'retry';
+  }
+  saveAnswer(q, q.choices[number], kind);
 
   // พักปุ่มล่างครู่หนึ่ง กันกดเบิ้ลแล้วข้ามคำอธิบาย
   find('next').disabled = true;
@@ -304,10 +384,15 @@ function finishPart() {
   const isPassed = !part.isTest || score / total * 100 >= passPercent;
 
   let message = 'จบตอนนี้แล้ว ได้ ';
-  if (isLastPart) {
+  if (isReview) {
+    message = 'ทบทวนเสร็จแล้ว ได้ ';
+  } else if (isLastPart) {
     message = 'จบบทที่ ' + lessonId + ' แล้ว ได้ ';
   }
   message = message + score + ' จาก ' + total + ' ข้อ';
+  if (part.isTest) {
+    saveTest(lessonId, score, total);
+  }
   if (part.isTest && isPassed) {
     message = message + ' ผ่านแล้ว เก่งมาก';
   }
@@ -323,6 +408,8 @@ function finishPart() {
 
   if (!isPassed) {
     showNext('again', 'ทำแบบทดสอบอีกครั้ง');
+  } else if (isReview) {
+    showNext('stats', 'ดูการเรียนของฉัน');
   } else if (isLastPart) {
     showNext('home', 'กลับหน้าแรก');
   } else {
@@ -343,6 +430,8 @@ function goNext() {
     check(picked);
   } else if (nextAction === 'home') {
     location.href = 'index.html';
+  } else if (nextAction === 'stats') {
+    location.href = 'stats.html';
   } else if (nextAction === 'part') {
     openPart(partIndex + 1);
   } else if (nextAction === 'again') {

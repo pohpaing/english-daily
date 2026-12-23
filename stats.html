@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>การเรียนของฉัน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="inner">
+      <a href="index.html">← หน้าแรก</a>
+    </div>
+  </header>
+
+  <main>
+    <h1>การเรียนของฉัน</h1>
+    <div id="tabs">
+      <button onclick="openTab('overview')" data-tab="overview">ภาพรวม</button>
+      <button onclick="openTab('mistakes')" data-tab="mistakes">ที่พลาด</button>
+      <button onclick="openTab('days')" data-tab="days">ประวัติ</button>
+    </div>
+    <div id="overview" hidden></div>
+    <div id="mistakes" hidden></div>
+    <div id="days" hidden></div>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="lessons/list.js"></script>
+  <script src="lessons/rules.js"></script>
+  <script src="history.js"></script>
+  <script src="stats.js"></script>
+</body>
+
+</html>
