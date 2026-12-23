@@ -36,7 +36,10 @@
       <h2 id="question"></h2>
       <div id="listen" hidden>
         <button onclick="playQuestion()">ฟังเสียง</button>
-        <button class="link" onclick="showSentence()">ไม่ได้ยิน ดูประโยค</button>
+        <div class="count">
+          <button class="link" onclick="playQuestion(slowRate)">ฟังช้าลง</button>
+          <button class="link" onclick="showSentence()">ไม่ได้ยิน ดูประโยค</button>
+        </div>
         <p id="sentence" lang="en"></p>
       </div>
       <div id="choices"></div>

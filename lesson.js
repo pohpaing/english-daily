@@ -489,8 +489,8 @@ function goNext() {
 
 // ---------- โจทย์ฟัง (คำสั่งอ่านเสียงอยู่ใน speak.js) ----------
 
-function playQuestion() {
-  speak(getQuestion().say);
+function playQuestion(rate) {
+  speak(getQuestion().say, rate); // ไม่บอกความเร็ว = ความเร็วปกติของเว็บ
 }
 
 function showSentence() {
