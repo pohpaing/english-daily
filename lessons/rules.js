@@ -858,6 +858,184 @@ const rules = {
     detail: 'หลัง for คือความนาน เช่น for five years หลัง since คือจุดเริ่ม เช่น since May'
   },
 
+  // บทที่ 20
+  'pass-be': {
+    lesson: 20,
+    name: 'ถูกทำ ใช้ is, are แล้วตามด้วยกริยาช่อง 3',
+    detail: 'ภาษาไทยมักไม่พูดคำว่าถูก แต่อังกฤษต้องมี is หรือ are ตามประธาน เช่น This bag is made in Japan.',
+    wrong: 'This bag made in Japan.',
+    right: 'This bag is made in Japan.'
+  },
+  'pass-form': {
+    lesson: 20,
+    name: 'ถูกทำ หลัง is, are ใช้กริยาช่อง 3',
+    detail: 'เช่น Rice is exported. ข้าวถูกส่งออก ต่างจาก They export rice.',
+    wrong: 'Rice is export.',
+    right: 'Rice is exported.'
+  },
+  'pass-special': {
+    lesson: 20,
+    name: 'ถูกทำ กับกริยาช่อง 3 แบบพิเศษ',
+    detail: 'เช่น made, sold, grown, sent, written, taken ใช้ช่อง 3 ไม่ใช้ช่อง 2',
+    wrong: 'Coffee is grew here.',
+    right: 'Coffee is grown here.'
+  },
+  'pass-past': {
+    lesson: 20,
+    name: 'ถูกทำไปแล้ว ใช้ was, were',
+    detail: 'เปลี่ยนแค่ is, are เป็น was, were ส่วนกริยาช่อง 3 เหมือนเดิม',
+    wrong: 'The car is made here in 2020.',
+    right: 'The car was made here in 2020.'
+  },
+  'pass-by': {
+    lesson: 20,
+    name: 'บอกว่าใครทำ ใช้ by',
+    detail: 'by แปลว่า โดย เช่น This robot was made by my father.'
+  },
+  'act-or-pass': {
+    lesson: 20,
+    name: 'ถามว่า ประธานทำเองได้ไหม',
+    detail: 'ทำเองใช้กริยาธรรมดา เช่น I sent the email. ทำเองไม่ได้ใช้ is, was กับกริยาช่อง 3 เช่น The email was sent.',
+    wrong: 'The email sent last night.',
+    right: 'The email was sent last night.'
+  },
+  'pass-never': {
+    lesson: 20,
+    name: 'happen, arrive, come, go ไม่มีรูปถูกทำ',
+    detail: 'เกิดขึ้นเองหรือไปเอง จึงไม่ใส่ is, was ข้างหน้า',
+    wrong: 'The bus was arrived.',
+    right: 'The bus arrived.'
+  },
+  'listen-by': {
+    lesson: 20,
+    name: 'ฟังว่าใครเป็นคนทำ',
+    detail: 'คนที่อยู่หลัง by คือผู้ทำ เช่น The doctor was helped by a robot. หุ่นยนต์เป็นคนช่วย'
+  },
+
+  // บทที่ 21
+  'rel-who': {
+    lesson: 21,
+    name: 'ขยายคน ใช้ who',
+    detail: 'who กลางประโยคแปลว่า ที่ เช่น I know a woman who speaks Japanese.',
+    wrong: 'I know a woman which speaks Japanese.',
+    right: 'I know a woman who speaks Japanese.'
+  },
+  'rel-which': {
+    lesson: 21,
+    name: 'ขยายสิ่งของหรือสัตว์ ใช้ which',
+    detail: 'เช่น This is a bus which goes to the airport.',
+    wrong: 'This is a bus who goes to the airport.',
+    right: 'This is a bus which goes to the airport.'
+  },
+  'rel-that': {
+    lesson: 21,
+    name: 'มีคำนามข้างหน้า ใช้ that',
+    detail: 'that แปลว่า ที่ ใช้ขยายคำนามได้ทั้งคนและสิ่งของ เช่น the bag that I want',
+    wrong: 'This is the bag what I want.',
+    right: 'This is the bag that I want.'
+  },
+  'rel-what': {
+    lesson: 21,
+    name: 'ไม่มีคำนามข้างหน้า ใช้ what',
+    detail: 'what แปลว่า สิ่งที่ มีคำว่าสิ่งอยู่ในตัวแล้ว เช่น Tell me what you saw.',
+    wrong: 'This is that I want.',
+    right: 'This is what I want.'
+  },
+  'rel-no-repeat': {
+    lesson: 21,
+    name: 'มี who, which, that แล้ว ไม่พูดซ้ำด้วย it, he, she',
+    detail: 'who, which, that แทนคำนามข้างหน้าอยู่แล้ว เช่น This is the car that I want.',
+    wrong: 'This is the car that I want it.',
+    right: 'This is the car that I want.'
+  },
+  'rel-verb': {
+    lesson: 21,
+    name: 'หลัง who, that เป็นกริยาทันที ให้ดูคำข้างหน้า',
+    detail: 'ถามว่าใครทำ เช่น a man who lives here คนเดียวเติม s ส่วน people who live here ไม่เติม',
+    wrong: 'I know a man who live here.',
+    right: 'I know a man who lives here.'
+  },
+  'rel-verb-owner': {
+    lesson: 21,
+    name: 'หลัง that มีคนทำแล้ว ให้ดูคนนั้น',
+    detail: 'เช่น the photos that he takes คนถ่ายคือ he จึงเติม s ไม่ต้องดูว่ามีกี่รูป',
+    wrong: 'These are the photos that he take.',
+    right: 'These are the photos that he takes.'
+  },
+  'rel-main': {
+    lesson: 21,
+    name: 'ประโยคยาว ใส่วงเล็บส่วนขยายก่อน',
+    detail: 'The people (who use this app) are happy. ตัดวงเล็บออกแล้วเลือก is หรือ are ตามคำที่เหลือ',
+    wrong: 'The people who use this app is happy.',
+    right: 'The people who use this app are happy.'
+  },
+  'listen-rel': {
+    lesson: 21,
+    name: 'ฟังว่าคนไหนหรืออันไหน',
+    detail: 'ฟังส่วนหลัง who, that เช่น who called me คือคนที่โทรหาฉัน ส่วน that I called คือคนที่ฉันโทรหา'
+  },
+
+  // บทที่ 22
+  'if2-past': {
+    lesson: 22,
+    name: 'เรื่องสมมติ หลัง if ใช้กริยาช่อง 2',
+    detail: 'ไม่จริง ให้ถอยหนึ่งก้าว have เป็น had แต่ยังหมายถึงตอนนี้ เช่น If I had a car, I would go.',
+    wrong: 'If I have a car, I would go.',
+    right: 'If I had a car, I would go.'
+  },
+  'if2-would': {
+    lesson: 22,
+    name: 'เรื่องสมมติ ส่วนที่บอกผลใช้ would',
+    detail: "will ถอยเป็น would และ won't ถอยเป็น wouldn't",
+    wrong: 'If I had a car, I will go.',
+    right: 'If I had a car, I would go.'
+  },
+  'if2-base': {
+    lesson: 22,
+    name: 'หลัง would ใช้กริยาช่อง 1',
+    detail: 'ไม่ต้องถอยอีกและไม่เติม s เหมือนหลัง will',
+    wrong: 'He would helps us.',
+    right: 'He would help us.'
+  },
+  'if2-were': {
+    lesson: 22,
+    name: 'เรื่องสมมติ ใช้ were กับทุกประธาน',
+    detail: 'If I were you แปลว่า ถ้าฉันเป็นคุณ เห็น I were แล้วรู้ทันทีว่าไม่จริง',
+    wrong: 'If I am you, I would wait.',
+    right: 'If I were you, I would wait.'
+  },
+  'if-real': {
+    lesson: 22,
+    name: 'ถอยทั้งคู่ หรือไม่ถอยทั้งคู่',
+    detail: 'เป็นไปได้จริง If it rains, I will stay home. แค่สมมติ If it rained now, I would stay home.',
+    wrong: 'If it rained now, I will stay home.',
+    right: 'If it rained now, I would stay home.'
+  },
+  'borrow-lend': {
+    lesson: 22,
+    name: 'borrow ยืมมา lend ให้ยืม',
+    detail: 'เช่น I borrow money from the bank. ส่วน The bank lends me money.',
+    wrong: 'Can you borrow me your phone?',
+    right: 'Can you lend me your phone?'
+  },
+  'enough-place': {
+    lesson: 22,
+    name: 'enough อยู่หน้าสิ่งของ แต่อยู่หลังคำบอกลักษณะ',
+    detail: 'เช่น enough time เวลาพอ ส่วน big enough ใหญ่พอ',
+    wrong: 'I have time enough. It is enough big.',
+    right: 'I have enough time. It is big enough.'
+  },
+  'listen-would': {
+    lesson: 22,
+    name: 'ฟัง would แล้วรู้ว่าแค่สมมติ',
+    detail: 'ความจริงมักตรงข้าม เช่น If I were rich, I would buy it. จริง ๆ ไม่รวย'
+  },
+  'listen-lend': {
+    lesson: 22,
+    name: 'ฟังว่าใครยืมใคร',
+    detail: 'lent me คือให้ฉันยืม ส่วน I borrowed from คือฉันยืมมาจาก'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,

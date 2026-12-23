@@ -168,6 +168,15 @@ function toggleMenu() {
   window.scrollTo(0, 0);
 }
 
+// คำอธิบายตัวย่อท้ายกรอบโครงสร้าง แสดงเฉพาะตัวที่ใช้ในกรอบนั้น
+function verbNote(text) {
+  const names = { V1: 'กริยาช่อง 1 (รูปเดิม)', V2: 'กริยาช่อง 2 (อดีต)', V3: 'กริยาช่อง 3' };
+  return Object.keys(names)
+    .filter(key => text.includes(key))
+    .map(key => key + ' = ' + names[key])
+    .join(', ');
+}
+
 function showTeach(box) {
   const part = lesson.parts[partIndex];
   box.replaceChildren();
@@ -177,13 +186,26 @@ function showTeach(box) {
       addText(box, 'h2', section.heading);
     }
     addText(box, 'p', section.text);
+    if (section.form) {
+      const form = addText(box, 'div', '');
+      form.className = 'block form';
+      addText(form, 'strong', 'โครงสร้าง');
+      for (const line of section.form) {
+        addText(form, 'div', line);
+      }
+      const note = verbNote(section.form.join(' '));
+      if (note) {
+        addText(form, 'small', note);
+      }
+    }
     if (section.points.length > 0) {
       const list = addText(box, 'ul', '');
       for (const point of section.points) {
         addText(list, 'li', point);
       }
     }
-    if (section.verbs) {
+    // แสดงเฉพาะจอเรียน ถ้าอยู่ในกล่อง "ดูกฎ" กดแล้วคะแนนที่ทำค้างจะหาย
+    if (section.verbs && box.id === 'learn') {
       const link = addText(box, 'a', 'ดูสรุปกริยา 3 ช่อง');
       link.className = 'more';
       link.href = 'verbs.html?id=' + lessonId + '&part=' + partIndex;

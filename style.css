@@ -416,3 +416,14 @@ a.more {
   padding: 8px 0;
   color: var(--accent);
 }
+
+/* กรอบโครงสร้างประโยคในจอเรียน (form ใน teach) */
+.form {
+  border-left: 6px solid var(--accent);
+}
+
+.form small {
+  display: block;
+  margin-top: 6px;
+  font-size: 16px;
+}

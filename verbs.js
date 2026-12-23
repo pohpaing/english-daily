@@ -1,9 +1,9 @@
 // หน้ากริยา 3 ช่อง: รายชื่อคำอยู่ใน lessons/verbs.js
 
 const verbUses = [
-  { name: 'ช่อง 1 รูปเดิม', points: ['เรื่องที่ทำประจำ: I *go* to work every day.', 'หลัง do, did, can, will, would: Did you *go*?'] },
-  { name: 'ช่อง 2 อดีต', points: ['เรื่องที่ผ่านไปแล้ว: I *went* to work yesterday.', 'หลัง if เรื่องสมมติ: If I *had* a car, I would go.'] },
-  { name: 'ช่อง 3', points: ['หลัง have, has: She has *gone* home.', 'หลัง is, are, was, were แบบถูกกระทำ: The car was *sold*.'] }
+  { name: 'ช่อง 1 (V1) รูปเดิม', points: ['เรื่องที่ทำประจำ: I *go* to work every day.', 'หลัง do, did, can, will, would: Did you *go*?'] },
+  { name: 'ช่อง 2 (V2) อดีต', points: ['เรื่องที่ผ่านไปแล้ว: I *went* to work yesterday.', 'หลัง if เรื่องสมมติ: If I *had* a car, I would go.'] },
+  { name: 'ช่อง 3 (V3)', points: ['หลัง have, has: She has *gone* home.', 'หลัง is, are, was, were แบบถูกกระทำ: The car was *sold*.'] }
 ];
 
 function showUses() {
