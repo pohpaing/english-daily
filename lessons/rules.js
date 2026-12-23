@@ -1429,6 +1429,50 @@ const rules = {
     detail: 'คนพูดไม่บอกคำตอบตรง ๆ เช่น ได้ยิน passport กับ plane น่าจะอยู่ที่สนามบิน'
   },
 
+  // บทที่ 32
+  'dlg-who': {
+    lesson: 32,
+    name: 'จับคำใบ้ว่าใครคุยกันที่ไหน',
+    detail: 'ฟังประโยคแรกของพนักงานให้ดี เช่น Are you ready to order? คือร้านอาหาร'
+  },
+  'dlg-want': {
+    lesson: 32,
+    name: "หลัง I'd like และ I need คือสิ่งที่ต้องการ",
+    detail: "I'd like ตามด้วยสิ่งของ ส่วน I'd like to ตามด้วยกริยาช่อง 1 ระวังสิ่งที่อีกคนเสนอแต่เขาไม่เอา"
+  },
+  'dlg-next': {
+    lesson: 32,
+    name: 'จะทำอะไรต่อ ให้ฟัง 2 ประโยคสุดท้าย',
+    detail: "คำตอบมักอยู่หลัง I'll หรือ Let's ความคิดแรกมักถูกเปลี่ยน ให้รอฟัง Good idea หรือ OK"
+  },
+  'dlg-answer': {
+    lesson: 32,
+    name: 'ปฏิเสธแบบสุภาพ ไม่มีคำว่า no',
+    detail: "I'd love to, but... และ I'm afraid I can't แปลว่าไม่ได้ ส่วน Sure และ That sounds good คือตอบรับ"
+  },
+
+  // บทที่ 33
+  'talk-start': {
+    lesson: 33,
+    name: 'ฟัง 2 ประโยคแรกให้รู้ว่าเรื่องอะไร',
+    detail: 'Attention, please คือประกาศ ส่วน Hi, this is Ben คือข้อความเสียงทางโทรศัพท์'
+  },
+  'story-order': {
+    lesson: 33,
+    name: 'ได้ยิน before ให้คิดลำดับใหม่',
+    detail: 'Before A, B แปลว่า B เกิดก่อน เช่น Before he went to work, he ate. เขากินก่อนไปทำงาน'
+  },
+  'talk-change': {
+    lesson: 33,
+    name: 'อย่าเลือกตัวเลขแรกที่ได้ยิน',
+    detail: 'หลัง but, actually มักเป็นข้อมูลใหม่ ส่วนคำหลัง not คือข้อมูลที่ไม่ใช่'
+  },
+  'talk-why': {
+    lesson: 33,
+    name: 'หาเหตุผลจาก because และ so',
+    detail: 'หลัง because คือเหตุผล ส่วน so เหตุผลอยู่ข้างหน้า ถ้าไม่มีทั้งคู่ ให้ดูประโยคก่อนหน้า'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,

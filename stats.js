@@ -170,7 +170,10 @@ function showLastWrong(block, wrong) {
     addText(block, 'div', 'ล่าสุดตอบ: ' + question.text.replace('___', '*' + wrong.answer + '*'));
     addText(block, 'div', 'ที่ถูกคือ: ' + question.text.replace('___', '*' + question.correct + '*'));
   } else {
-    addText(block, 'div', 'โจทย์: ' + (question.say || question.text));
+    addText(block, 'div', 'โจทย์: ' + question.text);
+    if (question.say && question.say.length <= 120) {
+      addText(block, 'div', 'เสียง: ' + question.say); // บทพูดยาวไม่ต้องแสดง
+    }
     addText(block, 'div', 'ล่าสุดตอบ: *' + wrong.answer + '* ที่ถูกคือ: *' + question.correct + '*');
   }
 }
