@@ -1271,6 +1271,83 @@ const rules = {
     detail: 'either กับ or เลือกอย่างเดียว ส่วน not only กับ but also คือทั้งสองอย่าง'
   },
 
+  // บทที่ 27
+  'ctx-contrast': {
+    lesson: 27,
+    name: 'เจอ but, although, not ให้เดาว่าตรงข้าม',
+    detail: 'รู้ความหมายส่วนหนึ่งก็เดาอีกส่วนได้ เช่น The first test was difficult, but the second was simple. simple จึงแปลว่า ง่าย'
+  },
+  'ctx-explain': {
+    lesson: 27,
+    name: 'หาคำอธิบายหรือตัวอย่างใกล้ ๆ',
+    detail: 'which means, or, is called บอกความหมาย ส่วน such as, for example ยกตัวอย่างให้'
+  },
+  'ctx-cause': {
+    lesson: 27,
+    name: 'เดาคำจากเหตุและผล',
+    detail: "เจอ because หรือ so ให้ถามว่าอะไรทำให้เกิดอะไร เช่น I was starving because I didn't eat all day. starving จึงแปลว่า หิวมาก"
+  },
+  'ctx-tone': {
+    lesson: 27,
+    name: 'ดูว่าเป็นเรื่องดีหรือไม่ดี',
+    detail: 'เดาคำแปลไม่ออก แค่รู้ว่าไปทางดีหรือไม่ดี ก็ตัดตัวเลือกได้ เช่น No one ate it. อาหารจึงเป็นทางไม่ดี'
+  },
+  'word-pair': {
+    lesson: 27,
+    name: 'จำเป็นก้อน make, do, take',
+    detail: 'make a decision, a mistake ส่วน do research, an experiment และ take a photo, a test',
+    wrong: 'We must do a decision.',
+    right: 'We must make a decision.'
+  },
+  'listen-ctx': {
+    lesson: 27,
+    name: 'ได้ยินคำที่ไม่รู้จัก ให้ฟังต่อ',
+    detail: 'อย่าหยุดคิดที่คำเดียว ส่วนที่เหลือของประโยคมักมีคำใบ้'
+  },
+
+  // บทที่ 28
+  'fam-noun': {
+    lesson: 28,
+    name: 'เลือกให้ถูกว่ากริยาหรือคำนาม',
+    detail: 'หลังประธานหรือ must ใช้กริยา เช่น protect ส่วนหลัง the และหน้า of ใช้คำนาม เช่น protection',
+    wrong: 'The protect of the sea is our job.',
+    right: 'The protection of the sea is our job.'
+  },
+  'fam-adj': {
+    lesson: 28,
+    name: 'เติม al, ous ได้คำบอกลักษณะ',
+    detail: 'เช่น nature เป็น natural และ danger เป็น dangerous',
+    wrong: 'This road is danger.',
+    right: 'This road is dangerous.'
+  },
+  'fam-less': {
+    lesson: 28,
+    name: 'ful แปลว่ามี less แปลว่าไม่มี',
+    detail: 'เช่น careful ระวัง ส่วน careless ไม่ระวัง'
+  },
+  'prefix-not': {
+    lesson: 28,
+    name: 'un, in, im, dis แปลว่า ไม่',
+    detail: 'เจอคำยาว ให้ปิดคำนำหน้าก่อน เช่น unsafe ไม่ปลอดภัย, impossible เป็นไปไม่ได้, disagree ไม่เห็นด้วย'
+  },
+  'prefix-other': {
+    lesson: 28,
+    name: 're อีกครั้ง, over มากเกินไป, mis ผิด',
+    detail: 'เช่น reuse ใช้ซ้ำ, overuse ใช้มากเกินไป, misread อ่านผิด'
+  },
+  'fam-person': {
+    lesson: 28,
+    name: 'ท้ายคำ er, or, ist มักเป็นคน',
+    detail: 'เช่น farmer ชาวนา, visitor ผู้มาเยือน, scientist นักวิทยาศาสตร์',
+    wrong: 'My father is a farm.',
+    right: 'My father is a farmer.'
+  },
+  'listen-prefix': {
+    lesson: 28,
+    name: 'ตั้งใจฟังต้นคำและท้ายคำ',
+    detail: 'un, im, dis และ less สั้น ๆ แต่เปลี่ยนความหมายทั้งประโยค'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,
