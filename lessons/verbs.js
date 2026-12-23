@@ -25,6 +25,7 @@ const verbGroups = [
       { forms: ['lend', 'lent', 'lent'], meaning: 'ให้ยืม' },
       { forms: ['make', 'made', 'made'], meaning: 'ทำ ผลิต' },
       { forms: ['pay', 'paid', 'paid'], meaning: 'จ่าย' },
+      { forms: ['say', 'said', 'said'], meaning: 'พูด' },
       { forms: ['sell', 'sold', 'sold'], meaning: 'ขาย' },
       { forms: ['send', 'sent', 'sent'], meaning: 'ส่ง' },
       { forms: ['sleep', 'slept', 'slept'], meaning: 'นอนหลับ' },

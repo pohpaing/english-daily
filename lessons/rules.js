@@ -1036,6 +1036,121 @@ const rules = {
     detail: 'lent me คือให้ฉันยืม ส่วน I borrowed from คือฉันยืมมาจาก'
   },
 
+  // บทที่ 23
+  'verb-to': {
+    lesson: 23,
+    name: 'หลัง want, need, plan, decide, hope ใช้ to',
+    detail: 'to ชี้ไปข้างหน้า กริยากลุ่มนี้มักพูดถึงเรื่องที่ยังไม่ได้ทำ เช่น I want to help.',
+    wrong: 'I want helping.',
+    right: 'I want to help.'
+  },
+  'to-base': {
+    lesson: 23,
+    name: 'หลัง to ใช้กริยาช่อง 1 เสมอ',
+    detail: 'กริยาตัวแรกเปลี่ยนตามประธานและเวลาไปแล้ว หลัง to จึงไม่เติม s หรือ ed',
+    wrong: 'She wants to helps.',
+    right: 'She wants to help.'
+  },
+  'verb-ing': {
+    lesson: 23,
+    name: 'หลัง enjoy, finish, stop, avoid ใช้กริยาเติม ing',
+    detail: 'ing คือเรื่องที่ทำอยู่หรือทำแล้ว ส่วน avoid ต้องจำ เช่น I enjoy helping people.',
+    wrong: 'I enjoy to help people.',
+    right: 'I enjoy helping people.'
+  },
+  'prep-ing': {
+    lesson: 23,
+    name: 'หลัง for, at, about, without ใช้กริยาเติม ing',
+    detail: 'ing ทำให้กริยากลายเป็นคำนาม แปลว่า การ... เช่น Thank you for calling.',
+    wrong: 'Thank you for call.',
+    right: 'Thank you for calling.'
+  },
+  'to-purpose': {
+    lesson: 23,
+    name: 'บอกว่า "เพื่อ" ทำอะไร ใช้ to กับกริยาช่อง 1',
+    detail: 'ส่วน for ตามด้วยสิ่งของหรือคน เช่น I bought this for my mother.',
+    wrong: 'I went to the shop for buy rice.',
+    right: 'I went to the shop to buy rice.'
+  },
+  'ing-subject': {
+    lesson: 23,
+    name: 'ขึ้นต้นด้วยกริยาเติม ing ใช้ is',
+    detail: 'แปลว่า การ... นับเป็นเรื่องเดียว ไม่ต้องดูคำที่อยู่ติดกับ is เช่น Reading books is my hobby.',
+    wrong: 'Reading books are my hobby.',
+    right: 'Reading books is my hobby.'
+  },
+  'listen-plan': {
+    lesson: 23,
+    name: 'ฟังว่าทำแล้ว หรือยังไม่ได้ทำ',
+    detail: 'want to, plan to มักยังไม่ได้ทำ ส่วน finish, stop ตามด้วย ing คือทำมาแล้ว'
+  },
+
+  // บทที่ 24
+  'say-tell': {
+    lesson: 24,
+    name: 'told ต้องมีคนฟังตามหลังทันที',
+    detail: 'เช่น told me, told us ถ้าไม่มีคนฟังใช้ said',
+    wrong: 'She said me that it was hot.',
+    right: 'She told me that it was hot.'
+  },
+  'rep-back': {
+    lesson: 24,
+    name: 'เล่าคำพูด ให้ถอยหนึ่งก้าว',
+    detail: 'am, is เป็น was และ are เป็น were ส่วนกริยาหลักเป็นช่อง 2 เช่น "I have a car." เล่าว่า Ben said that he had a car.',
+    wrong: 'Ben said that he have a car.',
+    right: 'Ben said that he had a car.'
+  },
+  'rep-modal': {
+    lesson: 24,
+    name: 'เล่าคำพูด will เป็น would, can เป็น could',
+    detail: 'เช่น "I will wait." เล่าว่า Ben said that he would wait.',
+    wrong: 'Ben said that he will wait.',
+    right: 'Ben said that he would wait.'
+  },
+  'rep-person': {
+    lesson: 24,
+    name: 'เล่าคำพูด ต้องเปลี่ยน I เป็น he, she',
+    detail: 'ถามว่า I คนนั้นคือใคร และ my เปลี่ยนเป็น his, her เช่น "I love my city." เล่าว่า Ben said that he loved his city.'
+  },
+  'rep-if': {
+    lesson: 24,
+    name: 'เล่าคำถามที่ตอบว่าใช่หรือไม่ ใช้ if',
+    detail: 'if ตรงนี้แปลว่า ไหม เช่น "Is it hot?" เล่าว่า She asked if it was hot.',
+    wrong: 'She asked that it was hot.',
+    right: 'She asked if it was hot.'
+  },
+  'rep-ask-order': {
+    lesson: 24,
+    name: 'เล่าคำถาม ประธานอยู่หน้ากริยา',
+    detail: 'เล่าต่อแล้วไม่ใช่คำถาม จึงไม่มี do, does, did',
+    wrong: 'She asked where did I live.',
+    right: 'She asked where I lived.'
+  },
+  'rep-told-to': {
+    lesson: 24,
+    name: 'เล่าคำสั่ง ใช้ told ตามด้วยคนฟัง แล้ว to',
+    detail: 'หลัง to ใช้กริยาช่อง 1 เช่น "Wait here." เล่าว่า He told me to wait there.',
+    wrong: 'He told me wait there.',
+    right: 'He told me to wait there.'
+  },
+  'rep-not-to': {
+    lesson: 24,
+    name: "เล่าคำว่า Don't ใช้ not to",
+    detail: `Don't กลายเป็น not to ทั้งก้อน เช่น "Don't wait." เล่าว่า He told me not to wait.`,
+    wrong: "He told me don't wait.",
+    right: 'He told me not to wait.'
+  },
+  'listen-who-said': {
+    lesson: 24,
+    name: 'ฟังว่าใครพูด ใครฟัง',
+    detail: 'คนที่อยู่หน้า told คือคนพูด คนที่อยู่หลัง told คือคนฟัง'
+  },
+  'listen-told': {
+    lesson: 24,
+    name: 'ฟังว่าให้ทำ หรืออย่าทำ',
+    detail: 'told me to คือให้ทำ ส่วน told me not to คืออย่าทำ'
+  },
+
   // ใช้ทุกบท เริ่มสอนในบทที่ 2
   'read-detail': {
     lesson: 2,
