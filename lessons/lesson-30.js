@@ -50,7 +50,9 @@ lessonData[30] = {
       ],
       vocab: [
         { word: 'evening', meaning: 'ตอนเย็น' },
-        { word: 'adult', meaning: 'ผู้ใหญ่' }
+        { word: 'adult', meaning: 'ผู้ใหญ่' },
+        { word: 'enter', meaning: 'เข้า' },
+        { word: 'dinner', meaning: 'อาหารเย็น' }
       ],
       questions: [
         {
@@ -185,7 +187,8 @@ lessonData[30] = {
       vocab: [
         { word: 'kitchen', meaning: 'ครัว' },
         { word: 'village', meaning: 'หมู่บ้าน' },
-        { word: 'clothes', meaning: 'เสื้อผ้า' }
+        { word: 'clothes', meaning: 'เสื้อผ้า' },
+        { word: 'What does "it" mean?', meaning: 'it หมายถึงอะไร' }
       ],
       questions: [
         {
@@ -252,7 +255,8 @@ lessonData[30] = {
         { word: 'Which is NOT true?', meaning: 'ข้อไหนไม่จริง' },
         { word: 'museum', meaning: 'พิพิธภัณฑ์' },
         { word: 'garden', meaning: 'สวน' },
-        { word: 'centre', meaning: 'ศูนย์' }
+        { word: 'centre', meaning: 'ศูนย์' },
+        { word: 'half', meaning: 'ครึ่ง' }
       ],
       questions: [
         {
@@ -303,7 +307,7 @@ lessonData[30] = {
       teach: [
         {
           heading: 'ห้องสมุดที่ไม่ได้ให้ยืมหนังสือ',
-          text: 'เรื่องนี้ยาวราว 140 คำ และแต่งขึ้นทั้งหมด อ่านคำถามก่อน แล้วหาว่าคำตอบอยู่ย่อหน้าไหน (tool แปลว่า เครื่องมือ, neighbour แปลว่า เพื่อนบ้าน, return แปลว่า คืน, rice cooker แปลว่า หม้อหุงข้าว)',
+          text: 'เรื่องนี้ยาวราว 140 คำ และแต่งขึ้นทั้งหมด อ่านคำถามก่อน แล้วหาว่าคำตอบอยู่ย่อหน้าไหน (ago แปลว่า ที่แล้ว เช่น two years ago = 2 ปีที่แล้ว, once แปลว่า ครั้งเดียว, tool แปลว่า เครื่องมือ, neighbour แปลว่า เพื่อนบ้าน, return แปลว่า คืน, rice cooker แปลว่า หม้อหุงข้าว)',
           points: []
         }
       ],
@@ -410,7 +414,7 @@ Next year Mr Chai will open a second one near the train station.`,
             rule: 'listen-detail',
             text: 'When does the shop close on Sundays?',
             say: "The shop usually closes at 6 o'clock, but on Sundays it closes at 3 o'clock.",
-            thai: 'ถามว่า: วันอาทิตย์ร้านปิดกี่โมง เสียง: ร้านปิด 6 โมงเย็นทุกวัน แต่วันอาทิตย์ปิดบ่าย 3 โมง',
+            thai: 'ถามว่า: วันอาทิตย์ร้านปิดกี่โมง เสียง: ปกติร้านปิด 6 โมงเย็น แต่วันอาทิตย์ปิดบ่าย 3 โมง',
             choices: ["At 3 o'clock", "At 6 o'clock"],
             correct: "At 3 o'clock",
             why: "เพราะบทพูดคือ The shop usually closes at 6 o'clock, but on Sundays it closes at 3 o'clock. หลัง but คือเวลาของวันอาทิตย์"
@@ -504,7 +508,7 @@ Next year Mr Chai will open a second one near the train station.`,
           id: '30-t06',
           rule: 'detail-key',
           text: 'How many photos showed a tiger?',
-          passage: 'Scientists put small cameras in a forest for one year. They wanted to know which animals live there. The cameras took 20,000 photos. Most of them showed small animals, but five photos showed a tiger. People last saw a tiger there 30 years ago, so the scientists were very surprised. Now the village near the forest wants to protect it.',
+          passage: 'Scientists put small cameras in a forest for one year. They wanted to know which animals live there. The cameras took 20,000 photos. Most of them showed small animals, but five photos showed a tiger. People last saw a tiger there 30 years ago, so the scientists were very surprised. Now the village near the forest wants to protect the forest.',
           thai: 'มีรูปเสือกี่รูป: 5 รูป',
           choices: ['5', '30', '100', '20,000'],
           correct: '5',
@@ -514,7 +518,7 @@ Next year Mr Chai will open a second one near the train station.`,
           id: '30-t07',
           rule: 'detail-synonym',
           text: 'What does the village want to do now?',
-          passage: 'Scientists put small cameras in a forest for one year. They wanted to know which animals live there. The cameras took 20,000 photos. Most of them showed small animals, but five photos showed a tiger. People last saw a tiger there 30 years ago, so the scientists were very surprised. Now the village near the forest wants to protect it.',
+          passage: 'Scientists put small cameras in a forest for one year. They wanted to know which animals live there. The cameras took 20,000 photos. Most of them showed small animals, but five photos showed a tiger. People last saw a tiger there 30 years ago, so the scientists were very surprised. Now the village near the forest wants to protect the forest.',
           thai: 'ตอนนี้หมู่บ้านอยากทำอะไร: ดูแลป่า',
           choices: ['Sell the photos', 'Take care of the forest', 'Leave the forest', 'Buy more cameras'],
           correct: 'Take care of the forest',

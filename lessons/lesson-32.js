@@ -46,6 +46,11 @@ lessonData[32] = {
           points: []
         }
       ],
+      vocab: [
+        { word: 'Excuse me.', meaning: 'ขอโทษ ใช้ก่อนเรียกหรือถามคนอื่น' },
+        { word: "I'd like...", meaning: 'ฉันอยากได้... ฟังสุภาพกว่า I want' },
+        { word: 'Would you like...?', meaning: 'อยากได้...ไหม' }
+      ],
       questions: [
         {
           id: '32-01',
@@ -138,8 +143,9 @@ Man: Page twenty. We are reading the story about the sea.`,
         }
       ],
       vocab: [
-        { word: 'Would you like...?', meaning: 'อยากได้...ไหม' },
-        { word: 'No, thank you.', meaning: 'ไม่เป็นไร ขอบคุณ' }
+        { word: 'No, thank you.', meaning: 'ไม่เป็นไร ขอบคุณ' },
+        { word: 'broken', meaning: 'เสีย พัง' },
+        { word: "Don't worry.", meaning: 'ไม่ต้องกังวล' }
       ],
       questions: [
         {
@@ -233,7 +239,10 @@ Man: Don't worry. We'll wait for you.`,
       ],
       vocab: [
         { word: 'Good idea.', meaning: 'ความคิดดี' },
-        { word: 'chair', meaning: 'เก้าอี้' }
+        { word: 'chair', meaning: 'เก้าอี้' },
+        { word: 'Sure.', meaning: 'ได้เลย' },
+        { word: 'almost', meaning: 'เกือบ' },
+        { word: "doctor's office", meaning: 'คลินิก' }
       ],
       questions: [
         {

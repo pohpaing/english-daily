@@ -112,6 +112,9 @@ lessonData[33] = {
           points: []
         }
       ],
+      vocab: [
+        { word: 'together', meaning: 'ด้วยกัน' }
+      ],
       questions: [
         {
           id: '33-03',
@@ -236,7 +239,8 @@ lessonData[33] = {
         }
       ],
       vocab: [
-        { word: 'glass', meaning: 'แก้ว กระจก' }
+        { word: 'glass', meaning: 'แก้ว กระจก' },
+        { word: 'lost', meaning: 'ทำหาย เป็นช่อง 2 ของ lose' }
       ],
       questions: [
         {
@@ -292,7 +296,8 @@ lessonData[33] = {
         }
       ],
       vocab: [
-        { word: 'manager', meaning: 'ผู้จัดการ' }
+        { word: 'manager', meaning: 'ผู้จัดการ' },
+        { word: 'ran', meaning: 'วิ่ง เป็นช่อง 2 ของ run' }
       ],
       questions: [
         {
@@ -364,7 +369,7 @@ lessonData[33] = {
       teach: [
         {
           heading: 'แบบทดสอบท้ายบท',
-          text: 'มี 10 ข้อ 7 ข้อแรกฟังคนพูดคนเดียว 3 เรื่อง 3 ข้อสุดท้ายทบทวนบทที่ 32, 31 และ 30',
+          text: 'มี 10 ข้อ 7 ข้อแรกฟังคนพูดคนเดียว 3 เรื่อง 3 ข้อสุดท้ายทบทวนบทที่ 32, 31 และ 30 (guitar แปลว่า กีตาร์, doctor\'s office แปลว่า คลินิก)',
           points: []
         }
       ],

@@ -50,7 +50,8 @@ lessonData[31] = {
         { word: 'menu', meaning: 'รายการอาหาร' },
         { word: 'plane', meaning: 'เครื่องบิน' },
         { word: 'cloud', meaning: 'เมฆ' },
-        { word: 'screen', meaning: 'หน้าจอ' }
+        { word: 'screen', meaning: 'หน้าจอ' },
+        { word: 'turn off', meaning: 'ปิด เช่น ปิดไฟ ปิดโทรศัพท์' }
       ],
       questions: [
         {
@@ -114,6 +115,9 @@ lessonData[31] = {
           text: 'แล้วเช็กกับเหตุการณ์ในเรื่องอีกครั้งว่าเข้ากันไหม',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'already', meaning: 'แล้ว เช่น จบไปแล้ว' }
       ],
       questions: [
         {
@@ -247,7 +251,8 @@ lessonData[31] = {
         { word: 'warn', meaning: 'เตือน' },
         { word: 'thank', meaning: 'ขอบคุณ' },
         { word: 'invite', meaning: 'เชิญ' },
-        { word: 'electric fan', meaning: 'พัดลม' }
+        { word: 'electric fan', meaning: 'พัดลม' },
+        { word: 'anything', meaning: 'อะไรก็ตาม ใช้ในประโยคปฏิเสธหรือคำถาม' }
       ],
       questions: [
         {
@@ -298,7 +303,7 @@ lessonData[31] = {
       teach: [
         {
           heading: 'ร้านหนังสือของคุณ Orn',
-          text: 'เรื่องนี้ยาวราว 135 คำ และแต่งขึ้นทั้งหมด ผู้เขียนไม่บอกทุกอย่างตรง ๆ ลองคิดต่อว่าเกิดอะไรขึ้นระหว่างวันอังคารกับวันเสาร์ (bookshop แปลว่า ร้านหนังสือ, street แปลว่า ถนน, daughter แปลว่า ลูกสาว, light แปลว่า ไฟ)',
+          text: 'เรื่องนี้ยาวราว 135 คำ และแต่งขึ้นทั้งหมด ผู้เขียนไม่บอกทุกอย่างตรง ๆ ลองคิดต่อว่าเกิดอะไรขึ้นระหว่างวันอังคารกับวันเสาร์ (bookshop แปลว่า ร้านหนังสือ, street แปลว่า ถนน, daughter แปลว่า ลูกสาว, light แปลว่า ไฟ, turn on แปลว่า เปิด)',
           points: []
         }
       ],
@@ -388,7 +393,8 @@ That evening Mrs Orn did not close at six. She turned on all the lights and call
         }
       ],
       vocab: [
-        { word: 'weather', meaning: 'อากาศ' }
+        { word: 'weather', meaning: 'อากาศ' },
+        { word: 'wear', meaning: 'ใส่ สวม' }
       ],
       questions: [
         {

@@ -57,7 +57,7 @@ lessonData[29] = {
           rule: 'main-topic',
           text: 'เรื่องนี้เกี่ยวกับอะไร',
           passage: 'Coffee is popular in many countries. Some people drink coffee in the morning because it helps them to start work. Some people drink coffee with friends in the afternoon. In Thailand, farmers grow coffee in the mountains, and small coffee shops open every year.',
-          thai: 'กาแฟเป็นที่นิยมในหลายประเทศ บางคนดื่มกาแฟตอนเช้าเพราะช่วยให้เริ่มงานได้ บางคนดื่มกาแฟกับเพื่อนตอนบ่าย ที่ประเทศไทย ชาวนาปลูกกาแฟบนภูเขาทางเหนือ และมีร้านกาแฟเล็ก ๆ เปิดใหม่ทุกปี',
+          thai: 'กาแฟเป็นที่นิยมในหลายประเทศ บางคนดื่มกาแฟตอนเช้าเพราะช่วยให้เริ่มงานได้ บางคนดื่มกาแฟกับเพื่อนตอนบ่าย ที่ประเทศไทย ชาวนาปลูกกาแฟบนภูเขา และมีร้านกาแฟเล็ก ๆ เปิดใหม่ทุกปี',
           choices: ['กาแฟ', 'ภูเขา'],
           correct: 'กาแฟ',
           why: 'เพราะคำว่า coffee ซ้ำทุกประโยค ส่วน mountains พูดถึงครั้งเดียว เป็นแค่ที่ปลูกกาแฟ',
@@ -116,7 +116,8 @@ lessonData[29] = {
         { word: 'that is why', meaning: 'นั่นคือเหตุผลที่' },
         { word: 'in short', meaning: 'สรุปสั้น ๆ' },
         { word: 'stranger', meaning: 'คนแปลกหน้า' },
-        { word: 'owner', meaning: 'เจ้าของ' }
+        { word: 'owner', meaning: 'เจ้าของ' },
+        { word: 'language', meaning: 'ภาษา' }
       ],
       questions: [
         {
@@ -183,7 +184,8 @@ lessonData[29] = {
         }
       ],
       vocab: [
-        { word: 'for example', meaning: 'ตัวอย่างเช่น' }
+        { word: 'for example', meaning: 'ตัวอย่างเช่น' },
+        { word: 'die', meaning: 'ตาย' }
       ],
       questions: [
         {
@@ -248,7 +250,8 @@ lessonData[29] = {
         { word: 'hungry', meaning: 'หิว' },
         { word: 'bee', meaning: 'ผึ้ง' },
         { word: 'degree', meaning: 'องศา' },
-        { word: 'chemical', meaning: 'สารเคมี' }
+        { word: 'chemical', meaning: 'สารเคมี' },
+        { word: 'flower', meaning: 'ดอกไม้' }
       ],
       questions: [
         {
@@ -299,7 +302,7 @@ lessonData[29] = {
       teach: [
         {
           heading: 'เรื่องยาวเรื่องแรก',
-          text: 'เรื่องนี้ยาวราว 125 คำ และแต่งขึ้นทั้งหมด ไม่ต้องรีบ อ่านทีละย่อหน้า แล้วถามตัวเองว่าย่อหน้านี้พูดเรื่องอะไร (day off แปลว่า วันหยุด, same แปลว่า เท่าเดิม, cost แปลว่า มีค่าใช้จ่าย)',
+          text: 'เรื่องนี้ยาวราว 125 คำ และแต่งขึ้นทั้งหมด ไม่ต้องรีบ อ่านทีละย่อหน้า แล้วถามตัวเองว่าย่อหน้านี้พูดเรื่องอะไร (different แปลว่า แตกต่าง, day off แปลว่า วันหยุด, same แปลว่า เท่าเดิม, cost แปลว่า มีค่าใช้จ่าย)',
           points: []
         }
       ],
@@ -432,7 +435,7 @@ Dao ทำงานที่บริษัทแบบนี้ ปีที่
       teach: [
         {
           heading: 'แบบทดสอบท้ายบท',
-          text: 'มี 10 ข้อ 7 ข้อแรกเป็นเรื่องอ่านสั้น ๆ 3 เรื่อง คำถามเป็นภาษาอังกฤษแบบข้อสอบ 3 ข้อสุดท้ายทบทวนบทที่ 28, 27 และ 26',
+          text: 'มี 10 ข้อ 7 ข้อแรกเป็นเรื่องอ่านสั้น ๆ 3 เรื่อง คำถามเป็นภาษาอังกฤษแบบข้อสอบ 3 ข้อสุดท้ายทบทวนบทที่ 28, 27 และ 26 (surprising แปลว่า น่าประหลาดใจ, way แปลว่า วิธี)',
           points: []
         }
       ],
