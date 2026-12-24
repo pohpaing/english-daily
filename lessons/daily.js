@@ -541,5 +541,95 @@ const dailyList = [
     choices: ['incorrect', 'uncorrect'],
     correct: 'incorrect',
     why: 'เพราะ correct ใช้คู่กับ in เป็น incorrect ส่วน un ใช้กับคำอื่น เช่น This road is unsafe.'
+  },
+  {
+    id: 'd-061',
+    lesson: 22,
+    rule: 'should-might',
+    text: 'คุณควรเปลี่ยนรหัสผ่าน: You ___ change your password.',
+    choices: ['might', 'should'],
+    correct: 'should',
+    why: 'เพราะเป็นคำแนะนำ จึงใช้ should ถ้ายังไม่แน่ว่าจะทำใช้ might เช่น I might change my password.'
+  },
+  {
+    id: 'd-062',
+    lesson: 22,
+    rule: 'should-might',
+    text: 'รถเมล์อาจจะมาสาย: The bus ___ be late.',
+    choices: ['might', 'should'],
+    correct: 'might',
+    why: 'เพราะยังไม่แน่ว่าจะสาย จึงใช้ might ส่วน should ใช้แนะนำ เช่น You should take the bus.'
+  },
+  {
+    id: 'd-063',
+    lesson: 22,
+    rule: 'should-base',
+    text: 'เขาควรดื่มน้ำให้มากขึ้น: He should ___ more water.',
+    choices: ['drinks', 'drink'],
+    correct: 'drink',
+    why: 'เพราะหลัง should ใช้รูปเดิม ไม่เติม s ถ้าไม่มี should จึงเติม เช่น He drinks water every day.'
+  },
+  {
+    id: 'd-064',
+    lesson: 22,
+    rule: 'should-not',
+    text: 'คุณไม่ควรขับรถตอนเหนื่อย: You ___ drive when you are tired.',
+    choices: ["shouldn't", "don't should"],
+    correct: "shouldn't",
+    why: "เพราะ should เติม not ได้เลย ไม่ต้องใช้ don't ส่วน don't ใช้กับกริยาทั่วไป เช่น I don't drive at night."
+  },
+  {
+    id: 'd-065',
+    lesson: 24,
+    rule: 'past-ing',
+    text: "เมื่อวานตอน 2 ทุ่ม ฉันกำลังทำงานอยู่: I was ___ at 8 o'clock yesterday.",
+    choices: ['working', 'work'],
+    correct: 'working',
+    why: 'เพราะตอนนั้นกำลังทำอยู่ จึงใช้ was กับกริยาเติม ing ถ้าทำเสร็จไปแล้วใช้กริยาช่อง 2 เช่น I worked yesterday.'
+  },
+  {
+    id: 'd-066',
+    lesson: 24,
+    rule: 'past-ing',
+    text: 'พวกเขากำลังกินข้าวอยู่ ตอนที่ฉันมาถึง: They ___ eating when I arrived.',
+    choices: ['was', 'were'],
+    correct: 'were',
+    why: 'เพราะ They คือหลายคน จึงใช้ were ถ้าคนเดียวใช้ was เช่น She was eating when I arrived.'
+  },
+  {
+    id: 'd-067',
+    lesson: 24,
+    rule: 'past-ing-when',
+    text: 'ฉันกำลังเดินไปตลาด ตอนที่ฝนเริ่มตก: I was walking to the market when the rain ___.',
+    choices: ['started', 'starts'],
+    correct: 'started',
+    why: 'เพราะฝนเป็นเรื่องที่แทรกเข้ามาในอดีต จึงใช้กริยาช่อง 2 ถ้าเป็นประจำใช้ starts เช่น The class starts at 9 every day.'
+  },
+  {
+    id: 'd-068',
+    lesson: 24,
+    rule: 'had-v3',
+    text: 'ตอนที่ฉันโทรไป พวกเขาเห็นข่าวแล้ว: They had ___ the news when I called.',
+    choices: ['saw', 'seen'],
+    correct: 'seen',
+    why: 'เพราะหลัง had ใช้กริยาช่อง 3 คือ seen ส่วน saw เป็นช่อง 2 ใช้โดยไม่มี had เช่น They saw the news yesterday.'
+  },
+  {
+    id: 'd-069',
+    lesson: 24,
+    rule: 'had-first',
+    text: 'ตอนที่ฉันมาถึงเมื่อวาน การประชุมเริ่มไปแล้ว: The meeting ___ started when I arrived yesterday.',
+    choices: ['had', 'has'],
+    correct: 'had',
+    why: 'เพราะการประชุมเริ่มก่อนฉันมาถึง และเป็นเรื่องของเมื่อวาน จึงใช้ had ถ้าพูดถึงตอนนี้ใช้ has เช่น The meeting has started.'
+  },
+  {
+    id: 'd-070',
+    lesson: 24,
+    rule: 'rep-had',
+    text: 'เมื่อคืน Ann บอกว่าเธอกินข้าวแล้ว: Last night Ann said that she ___ eaten.',
+    choices: ['has', 'had'],
+    correct: 'had',
+    why: 'เพราะเล่าคำพูดที่ผ่านไปแล้ว has จึงถอยเป็น had ถ้าเธอกินแล้วตอนนี้ใช้ has เช่น Ann has eaten.'
   }
 ];
