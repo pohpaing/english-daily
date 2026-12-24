@@ -239,10 +239,10 @@ function verbNote(text) {
     .join('\n');
 }
 
-// รูปประกอบคำสอน วางคู่กันให้เทียบความต่าง
+// รูปประกอบคำสอน วางคู่กันให้เทียบความต่าง ถ้ามี 3 รูปจะรวมในกรอบเดียว
 function showPictures(box, pictures) {
   const pair = addText(box, 'div', '');
-  pair.className = 'pictures';
+  pair.className = pictures.length === 3 ? 'pictures three' : 'pictures';
   for (const picture of pictures) {
     const figure = addText(pair, 'figure', '');
     const image = addText(figure, 'img', '');

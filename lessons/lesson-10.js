@@ -162,6 +162,10 @@ lessonData[10] = {
         {
           heading: 'ตอนนี้ หรือ ทุกวัน',
           text: 'ดูคำบอกเวลาในประโยค',
+          pictures: [
+            { file: 'pictures/now.svg', word: 'is calling', meaning: 'ตอนนี้\n(กำลังโทร)', alt: 'คนกำลังคุยโทรศัพท์' },
+            { file: 'pictures/every-day.svg', word: 'calls', meaning: 'ทุกวัน\n(โทรประจำ)', alt: 'คนคุยโทรศัพท์ ข้าง ๆ มีปฏิทินที่ติ๊กถูกทุกวัน' }
+          ],
           points: [
             'กำลังทำตอนนี้ (now) ใช้ am, is, are กับ ing เช่น He *is calling* the shop now.',
             'ทำเป็นประจำ เช่น ทุกวัน (every day) ใช้แบบบทที่ 1 เช่น He *calls* the shop every day.'

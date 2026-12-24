@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160">
+  <style>
+    svg { fill: #FFFFFF; stroke: #17323F; stroke-linejoin: round; stroke-linecap: round; }
+    .line { fill: none; }
+    .key { fill: #7A3B69; } /* สิ่งที่กำลังพูดถึง */
+  </style>
+  <path class="line" stroke-width="4" d="M0 150H200" />
+  <g transform="translate(100 150) scale(0.75)" stroke-width="5.33">
+    <path d="M-34 0V-42H34V0Z" />
+    <path class="key" d="M-44-40L0-78L44-40Z" />
+    <path d="M-9 0V-24H9V0Z" />
+  </g>
+</svg>

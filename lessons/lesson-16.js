@@ -168,6 +168,11 @@ lessonData[16] = {
         {
           heading: '"ที่สุด"',
           text: 'ใช้เมื่อเทียบตั้งแต่ 3 สิ่งขึ้นไป และใส่ the ข้างหน้าเสมอ',
+          pictures: [
+            { file: 'pictures/big.svg', word: 'big', meaning: 'ใหญ่', alt: 'บ้านหลังแรก เล็กกว่าอีก 2 หลัง' },
+            { file: 'pictures/bigger.svg', word: 'bigger', meaning: 'ใหญ่กว่า', alt: 'บ้านหลังที่ 2 ใหญ่กว่าหลังแรก' },
+            { file: 'pictures/biggest.svg', word: 'the biggest', meaning: 'ใหญ่ที่สุด', alt: 'บ้านหลังที่ 3 ใหญ่ที่สุด' }
+          ],
           points: [
             'คำสั้นเติม est เช่น *the* old*est* car (รถที่เก่าที่สุด)',
             'คำยาวใส่ most เช่น *the most beautiful* beach (ชายหาดที่สวยที่สุด)',

@@ -34,6 +34,10 @@ lessonData[8] = {
         {
           heading: 'อยู่ในหรืออยู่บน',
           text: 'in กับ on บอกว่าของหรือคนอยู่ตรงไหน',
+          pictures: [
+            { file: 'pictures/in.svg', word: 'in', meaning: 'อยู่ข้างใน', alt: 'ไข่อยู่ข้างในกล่อง' },
+            { file: 'pictures/on.svg', word: 'on', meaning: 'อยู่บนผิว', alt: 'ไข่วางอยู่บนกล่อง' }
+          ],
           points: [
             '*in* คืออยู่ข้างใน เช่น *in* the shop (ในร้าน)',
             '*in* ใช้กับเมืองและประเทศด้วย เช่น *in* Phuket, *in* Japan',

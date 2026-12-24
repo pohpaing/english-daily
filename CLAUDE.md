@@ -59,7 +59,7 @@
 - database/ คำสั่ง SQL ที่เจ้าของรันเองใน Supabase แก้แล้วต้องบอกให้เจ้าของรันใหม่
 - server/remind.ts โปรแกรมส่งอีเมลเตือนบน Supabase (Edge Function ชื่อ remind ปิด Verify JWT) แก้แล้วต้องบอกให้เจ้าของวางใหม่และกด Deploy ความลับอยู่ใน Edge Function Secrets: GMAIL_USER, GMAIL_PASSWORD, REMIND_KEY
 - stop.html + stop.js หน้าปิดการเตือนจากลิงก์ท้ายอีเมล รหัสอยู่หลัง #
-- pictures/ รูปประกอบ (.svg ไฟล์ละรูป) ใส่ในคำสอนด้วย `pictures` ใน teach ดูบทที่ 3 ตอนที่ 3 สีเขียนเป็นรหัสในไฟล์รูป ถ้าเปลี่ยน --text หรือ --accent ต้องแก้ในรูปด้วย
+- pictures/ รูปประกอบ (.svg ไฟล์ละรูป) ใส่ในคำสอนด้วย `pictures` ใน teach 2 รูป (ดูบทที่ 3 ตอนที่ 3) หรือ 3 รูปเทียบขนาด (ดูบทที่ 16 ตอนที่ 3) สีเขียนเป็นรหัสในไฟล์รูป ถ้าเปลี่ยน --text หรือ --accent ต้องแก้ในรูปด้วย
 - lessons/list.js รายชื่อบท, lessons/lesson-NN.js เนื้อหาในรูป `lessonData[N] = {...}`
 
 ## สถิติ

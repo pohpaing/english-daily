@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160">
+  <style>
+    svg { fill: #FFFFFF; stroke: #17323F; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+    .line { fill: none; }
+    .key { fill: #7A3B69; } /* สิ่งที่กำลังพูดถึง */
+  </style>
+  <path class="line" d="M0 136H200" />
+  <rect x="58" y="68" width="84" height="68" />
+  <path class="line" d="M92 68v16h16V68" />
+  <path class="key" transform="translate(100 47)" d="M0-20C9-20 15-7 15 3C15 13 9 19 0 19S-15 13-15 3C-15-7-9-20 0-20Z" />
+</svg>
