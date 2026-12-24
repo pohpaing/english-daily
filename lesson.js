@@ -239,6 +239,23 @@ function verbNote(text) {
     .join('\n');
 }
 
+// รูปประกอบคำสอน วางคู่กันให้เทียบความต่าง
+function showPictures(box, pictures) {
+  const pair = addText(box, 'div', '');
+  pair.className = 'pictures';
+  for (const picture of pictures) {
+    const figure = addText(pair, 'figure', '');
+    const image = addText(figure, 'img', '');
+    image.width = 200; // จองที่ไว้ก่อนรูปมา ข้อความจะได้ไม่กระโดด
+    image.height = 160;
+    image.alt = picture.alt;
+    image.src = picture.file;
+    const caption = addText(figure, 'figcaption', '');
+    addText(caption, 'strong', picture.word).className = 'mark';
+    addText(caption, 'div', picture.meaning);
+  }
+}
+
 function showTeach(box) {
   const part = lesson.parts[partIndex];
   box.replaceChildren();
@@ -248,6 +265,9 @@ function showTeach(box) {
       addText(box, 'h2', section.heading);
     }
     addText(box, 'p', section.text);
+    if (section.pictures) {
+      showPictures(box, section.pictures);
+    }
     if (section.form) {
       const form = addText(box, 'div', '');
       form.className = 'block form';

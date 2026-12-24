@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160">
+  <style>
+    svg { fill: #FFFFFF; stroke: #17323F; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+    .line { fill: none; }
+    .ink { fill: #17323F; }
+    .key { fill: #7A3B69; } /* สิ่งที่กำลังพูดถึง */
+    .sleeve { fill: none; stroke-width: 19; }
+    .sleeve + .sleeve { stroke: #FFFFFF; stroke-width: 14; }
+  </style>
+  <path class="line" d="M0 122H200" />
+  <path d="M152 108h5v28h-5zM185 108h5v28h-5z" />
+  <rect x="146" y="102" width="50" height="7" rx="2" />
+  <path d="M175 102h10l-6-12z" />
+  <rect class="key" x="162" y="72" width="18" height="30" rx="4" />
+  <rect x="165.5" y="77" width="11" height="18" rx="1" stroke-width="1.5" />
+  <path d="M9 164C9 120 24 105 49 105S87 120 87 164Z" />
+  <rect x="40" y="86" width="18" height="25" rx="8" />
+  <circle cx="50" cy="67" r="25" />
+  <path class="ink" d="M68 49C59 33 24 34 22 65C21 80 28 87 32 87C35 76 35 68 40 61C52 61 62 58 68 49Z" />
+  <circle class="ink" cx="64" cy="67" r="1" />
+  <path class="line" d="M58 79q6 3 10-1" />
+  <path class="sleeve" d="M62 130L98 112" />
+  <path class="sleeve" d="M62 130L98 112" />
+  <path d="M100 104l9-3 17-3q5 0 4 4l-13 5-2 8q-6 6-11 3z" />
+  <path class="line" d="M137 97L154 92" stroke-dasharray="1 7" />
+</svg>

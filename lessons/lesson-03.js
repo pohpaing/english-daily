@@ -153,6 +153,11 @@ lessonData[3] = {
         {
           heading: 'นี่ กับ นั่น',
           text: 'ใช้กับสิ่งเดียว ถ้ามีหลายสิ่งจะเรียนในบทที่ 4',
+          // word คือคำใต้รูป alt คือคำบรรยายสำหรับคนที่มองไม่เห็นรูป
+          pictures: [
+            { file: 'pictures/this.svg', word: 'This', meaning: 'นี่ (ใกล้ตัว)', alt: 'คนถือโทรศัพท์อยู่ในมือ' },
+            { file: 'pictures/that.svg', word: 'That', meaning: 'นั่น (ไกลตัว)', alt: 'คนชี้ไปที่โทรศัพท์บนโต๊ะที่อยู่ไกลออกไป' }
+          ],
           points: [
             'ใกล้ตัว ใช้ *this* เช่น *This* is my phone.',
             'ไกลตัว ใช้ *that* เช่น *That* is your phone.',
