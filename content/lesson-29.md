@@ -162,18 +162,18 @@
 > Many people read the news on their phones, but not all of it is true. Fake news usually has a surprising title, because the writer wants you to click. It does not say where the story came from. Before you share a story, check the date and look for the same news on other websites. If you cannot find it, don't share it.
 
 1. What is this about? (New phones / Fake news / Famous writers / Website prices)
-2. What is the main idea? (Fake news has a surprising title. / Many people have phones. / We must check the news before we share it. / All news online is fake.)
-3. What is the best title? (How to Check the News / How to Write a Story / The Best Phones / Websites of the World)
+2. What is the main idea? (Fake news usually has a surprising title. / Many people read the news on their phones. / We must check the news before we share it. / All the news on phones and websites is fake.)
+3. What is the best title? (How to Check the News / How to Write a Story / The Best Phones This Year / Websites of the World)
 
 > Big cities are hotter than small towns. Roads and buildings are hot all day, and there are not many trees. In 2015, one city planted 5,000 trees near its roads. Now these roads are cooler, and more people walk there. So trees are a simple way to make a city cooler.
 
-4. Which sentence is the main idea? (There are not many trees. / More people walk there. / One city planted 5,000 trees. / So trees are a simple way to make a city cooler.)
-5. What is the best title? (Life in Small Towns / Trees for Cooler Cities / How to Build a Road / The World's Weather)
+4. Which sentence is the main idea? (Roads and buildings are hot all day, and there are not many trees. / Now these roads are cooler, and more people walk there. / In 2015, one city planted 5,000 trees near its roads. / So trees are a simple way to make a city cooler.)
+5. What is the best title? (A Quiet Life in Small Towns / Trees for Cooler Cities / How to Build a Road / The World's Weather)
 
 > Some hospitals now use robots. The robots take food and medicine to the rooms, so nurses have more time to talk to sick people. The robots are never tired, and they can work all night. But robots cannot understand people well, so hospitals still need nurses.
 
-6. What is this about? (Robots in hospitals / Food for nurses / Sick robots / Night shops)
-7. What is the main idea? (Robots take food to the rooms. / Nurses do not like robots. / Robots help nurses, but we still need nurses. / Hospitals do not need nurses now.)
+6. What is this about? (Robots in hospitals / Food for tired nurses / Sick robots / Night shops)
+7. What is the main idea? (Robots take food and medicine to the rooms. / Nurses do not like working with robots. / Robots help nurses, but we still need nurses. / Hospitals have robots, so they do not need nurses.)
 8. This article is not correct. It is ___. (incorrect / correct / correctly / correction)
 9. Everyone ___ mistakes. (does / takes / gives / makes)
 10. The article was very ___. (interest / interested / interesting / interests)

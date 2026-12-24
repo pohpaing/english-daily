@@ -1,6 +1,9 @@
 // การทำงานของหน้าบทเรียน ใช้ร่วมกันทุกบท
 // เนื้อหาของแต่ละบทอยู่ในโฟลเดอร์ lessons
 
+// ข้อความตอนเปิดบทที่ทำค้างไว้ แก้ได้ตามใจ
+const resumeMessage = 'เรียนต่อจากที่ค้างไว้ ถ้าอยากเริ่มใหม่ กดชื่อตอนที่มุมขวาบน';
+
 let partIndex = 0; // ตอนที่กำลังเรียน เริ่มนับจาก 0
 let current = 0; // ข้อที่กำลังทำ เริ่มนับจาก 0
 let score = 0;
@@ -57,8 +60,54 @@ function startLesson() {
     return;
   }
   // ลิงก์ที่มี part เช่น lesson.html?id=13&part=1 เปิดตอนนั้นเลย ไม่มีหรือผิดให้เริ่มตอนแรก
-  const part = Number(new URLSearchParams(location.search).get('part'));
-  openPart(lesson.parts[part] ? part : 0);
+  const link = new URLSearchParams(location.search);
+  if (link.has('part')) {
+    const part = Number(link.get('part'));
+    openPart(lesson.parts[part] ? part : 0);
+    forgetLinkPart();
+  } else {
+    openPlace();
+  }
+}
+
+// ---------- จำที่ค้างไว้ ----------
+
+// จำว่าถัดไปต้องเปิดตอนไหน ข้อไหน (-1 คือจอเรียน) โหมดทบทวนไม่ต้องจำ
+function rememberPlace(part, question, isRetry) {
+  if (!isReview) {
+    savePlace(lessonId, { part: part, question: question, score: question < 0 ? 0 : score, retrying: isRetry });
+  }
+}
+
+// เปิดต่อจากที่ค้างไว้ ถ้าไม่มีหรือใช้ไม่ได้แล้วให้เริ่มตอนแรก
+function openPlace() {
+  const place = isReview ? null : loadPlaces()[lessonId];
+  const part = place && lesson.parts[place.part];
+  if (!part) {
+    openPart(0);
+    return;
+  }
+  openPart(place.part);
+  const question = part.questions[place.question];
+  if (question) {
+    current = place.question;
+    score = place.score;
+    retrying = Boolean(place.retrying && question.retry);
+    showQuestion();
+  }
+  if (question || place.part > 0) {
+    find('resumed').textContent = resumeMessage;
+    find('resumed').hidden = false;
+  }
+}
+
+// เปิดตอนตามลิงก์แล้ว ตัด part ออกจากลิงก์ โหลดหน้าใหม่จะได้ใช้ที่ค้างไว้แทน
+function forgetLinkPart() {
+  try {
+    window.history.replaceState(null, '', 'lesson.html?id=' + lessonId);
+  } catch (error) {
+    // เบราว์เซอร์ไม่ให้เปลี่ยนลิงก์ ไม่เป็นไร
+  }
 }
 
 // ---------- ทบทวน: หยิบโจทย์จากกฎที่เคยพลาด ----------
@@ -145,6 +194,8 @@ function openPart(index) {
     showNext('start', 'เริ่มทำโจทย์ ' + part.questions.length + ' ข้อ');
   }
   showProgress(0);
+  find('resumed').hidden = true;
+  rememberPlace(partIndex, -1, false);
   window.scrollTo(0, 0);
 }
 
@@ -267,6 +318,8 @@ function showQuestion() {
   const q = getQuestion();
   picked = -1;
   stopSpeaking();
+  rememberPlace(partIndex, current, retrying);
+  find('resumed').hidden = true;
 
   find('title').hidden = true;
   find('learn').hidden = true;
@@ -407,10 +460,12 @@ function check(number) {
   // ตอบข้อหลักผิดไปข้อสำรอง นอกนั้นไปข้อถัดไปหรือจบตอน
   if (isWrong && !retrying && q.retry) {
     showNext('retry', 'ลองอีกข้อ');
+    rememberPlace(partIndex, current, true);
   } else {
     showProgress(2 + current);
     if (current < part.questions.length - 1) {
       showNext('question', 'ข้อต่อไป');
+      rememberPlace(partIndex, current + 1, false);
     } else {
       finishPart();
     }
@@ -452,12 +507,15 @@ function finishPart() {
 
   if (!isPassed) {
     showNext('again', 'ทำแบบทดสอบอีกครั้ง');
+    rememberPlace(partIndex, -1, false);
   } else if (isReview) {
     showNext('stats', 'ดูการเรียนของฉัน');
   } else if (isLastPart) {
     showNext('home', 'กลับหน้าแรก');
+    savePlace(lessonId); // จบบทแล้ว เปิดครั้งหน้าเริ่มจากตอนแรก
   } else {
     showNext('part', 'ไปตอนต่อไป');
+    rememberPlace(partIndex + 1, -1, false);
   }
 }
 

@@ -453,7 +453,7 @@ Dao ทำงานที่บริษัทแบบนี้ ปีที่
           text: 'What is the main idea?',
           passage: "Many people read the news on their phones, but not all of it is true. Fake news usually has a surprising title, because the writer wants you to click. It does not say where the story came from. Before you share a story, check the date and look for the same news on other websites. If you cannot find it, don't share it.",
           thai: 'ใจความสำคัญคืออะไร: พวกเราต้องเช็กข่าวก่อนแชร์',
-          choices: ['Fake news has a surprising title.', 'Many people have phones.', 'We must check the news before we share it.', 'All news online is fake.'],
+          choices: ['Fake news usually has a surprising title.', 'Many people read the news on their phones.', 'We must check the news before we share it.', 'All the news on phones and websites is fake.'],
           correct: 'We must check the news before we share it.',
           why: 'เพราะครึ่งหลังของเรื่องบอกวิธีเช็กก่อนแชร์ ส่วนชื่อเรื่องน่าตกใจเป็นแค่รายละเอียด และเรื่องบอกว่า not all of it is true ไม่ได้บอกว่าปลอมทั้งหมด'
         },
@@ -463,7 +463,7 @@ Dao ทำงานที่บริษัทแบบนี้ ปีที่
           text: 'What is the best title?',
           passage: "Many people read the news on their phones, but not all of it is true. Fake news usually has a surprising title, because the writer wants you to click. It does not say where the story came from. Before you share a story, check the date and look for the same news on other websites. If you cannot find it, don't share it.",
           thai: 'ชื่อเรื่องที่เหมาะที่สุด: วิธีเช็กข่าว',
-          choices: ['How to Check the News', 'How to Write a Story', 'The Best Phones', 'Websites of the World'],
+          choices: ['How to Check the News', 'How to Write a Story', 'The Best Phones This Year', 'Websites of the World'],
           correct: 'How to Check the News',
           why: 'เพราะเรื่องบอกว่าข่าวปลอมเป็นอย่างไรและต้องเช็กอะไร ส่วน Websites of the World กว้างไป และเรื่องไม่ได้สอนเขียน'
         },
@@ -473,7 +473,7 @@ Dao ทำงานที่บริษัทแบบนี้ ปีที่
           text: 'Which sentence is the main idea?',
           passage: 'Big cities are hotter than small towns. Roads and buildings are hot all day, and there are not many trees. In 2015, one city planted 5,000 trees near its roads. Now these roads are cooler, and more people walk there. So trees are a simple way to make a city cooler.',
           thai: 'ประโยคไหนคือใจความสำคัญ: ต้นไม้เป็นวิธีง่าย ๆ ที่ทำให้เมืองเย็นลง',
-          choices: ['There are not many trees.', 'More people walk there.', 'One city planted 5,000 trees.', 'So trees are a simple way to make a city cooler.'],
+          choices: ['Roads and buildings are hot all day, and there are not many trees.', 'Now these roads are cooler, and more people walk there.', 'In 2015, one city planted 5,000 trees near its roads.', 'So trees are a simple way to make a city cooler.'],
           correct: 'So trees are a simple way to make a city cooler.',
           why: 'เพราะเป็นประโยคสุดท้ายที่ขึ้นต้นด้วย So คือข้อสรุป ส่วนต้นไม้ 5,000 ต้นเป็นตัวเลขในตัวอย่าง'
         },
@@ -483,7 +483,7 @@ Dao ทำงานที่บริษัทแบบนี้ ปีที่
           text: 'What is the best title?',
           passage: 'Big cities are hotter than small towns. Roads and buildings are hot all day, and there are not many trees. In 2015, one city planted 5,000 trees near its roads. Now these roads are cooler, and more people walk there. So trees are a simple way to make a city cooler.',
           thai: 'ชื่อเรื่องที่เหมาะที่สุด: ต้นไม้เพื่อเมืองที่เย็นลง',
-          choices: ['Life in Small Towns', 'Trees for Cooler Cities', 'How to Build a Road', "The World's Weather"],
+          choices: ['A Quiet Life in Small Towns', 'Trees for Cooler Cities', 'How to Build a Road', "The World's Weather"],
           correct: 'Trees for Cooler Cities',
           why: "เพราะเรื่องบอกว่าต้นไม้ช่วยให้เมืองเย็นลง ส่วน The World's Weather กว้างไป และเรื่องไม่ได้สอนสร้างถนน"
         },
@@ -493,7 +493,7 @@ Dao ทำงานที่บริษัทแบบนี้ ปีที่
           text: 'What is this about?',
           passage: 'Some hospitals now use robots. The robots take food and medicine to the rooms, so nurses have more time to talk to sick people. The robots are never tired, and they can work all night. But robots cannot understand people well, so hospitals still need nurses.',
           thai: 'เรื่องนี้เกี่ยวกับอะไร: หุ่นยนต์ในโรงพยาบาล',
-          choices: ['Robots in hospitals', 'Food for nurses', 'Sick robots', 'Night shops'],
+          choices: ['Robots in hospitals', 'Food for tired nurses', 'Sick robots', 'Night shops'],
           correct: 'Robots in hospitals',
           why: 'เพราะคำว่า robots กับ hospitals ซ้ำบ่อยที่สุด ส่วน food พูดถึงครั้งเดียว เป็นแค่สิ่งที่หุ่นยนต์นำไปส่ง'
         },
@@ -503,7 +503,7 @@ Dao ทำงานที่บริษัทแบบนี้ ปีที่
           text: 'What is the main idea?',
           passage: 'Some hospitals now use robots. The robots take food and medicine to the rooms, so nurses have more time to talk to sick people. The robots are never tired, and they can work all night. But robots cannot understand people well, so hospitals still need nurses.',
           thai: 'ใจความสำคัญคืออะไร: หุ่นยนต์ช่วยพยาบาลได้ แต่เรายังต้องมีพยาบาล',
-          choices: ['Robots take food to the rooms.', 'Nurses do not like robots.', 'Robots help nurses, but we still need nurses.', 'Hospitals do not need nurses now.'],
+          choices: ['Robots take food and medicine to the rooms.', 'Nurses do not like working with robots.', 'Robots help nurses, but we still need nurses.', 'Hospitals have robots, so they do not need nurses.'],
           correct: 'Robots help nurses, but we still need nurses.',
           why: 'เพราะครึ่งแรกบอกว่าหุ่นยนต์ช่วยอะไร และหลัง But บอกว่ายังต้องมีพยาบาล ข้อนี้จึงครอบคลุมทั้งเรื่อง ส่วนการส่งอาหารเป็นแค่รายละเอียด'
         },

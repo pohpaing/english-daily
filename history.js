@@ -62,6 +62,7 @@ function deleteHistory(user = historyUser()) {
     for (const key of examKeys(user)) {
       localStorage.removeItem(key);
     }
+    localStorage.removeItem(placeKey(user));
     return true;
   } catch (error) {
     return false;
@@ -77,6 +78,7 @@ function moveGuestHistory(user) {
   mine.tests = mine.tests.concat(guest.tests).sort(byTime);
   if (saveHistory(mine, user)) {
     moveGuestExams(user);
+    moveGuestPlaces(user);
     deleteHistory('');
   }
 }
@@ -117,6 +119,41 @@ function moveGuestExams(user) {
         localStorage.setItem(target, localStorage.getItem(key));
       }
     }
+  } catch (error) {
+    // ย้ายไม่ได้ ไม่เป็นไร การล็อกอินต้องไปต่อได้
+  }
+}
+
+// ---------- บทเรียนที่ทำค้างไว้ อยู่ในเครื่องนี้เท่านั้น ----------
+// เก็บเป็น { เลขบท: { part, question, score, retrying } } question -1 คือจอเรียน
+
+function placeKey(user = historyUser()) {
+  return keyOf(user) + '-place';
+}
+
+function loadPlaces(user = historyUser()) {
+  try {
+    return JSON.parse(localStorage.getItem(placeKey(user))) || {};
+  } catch (error) {
+    return {};
+  }
+}
+
+// ไม่ใส่ place = ลบที่ค้างไว้ของบทนั้น
+function savePlace(lessonNumber, place) {
+  const places = loadPlaces();
+  places[lessonNumber] = place;
+  try {
+    localStorage.setItem(placeKey(), JSON.stringify(places));
+  } catch (error) {
+    // เครื่องนี้เก็บข้อมูลไม่ได้ เรียนต่อได้ตามปกติ
+  }
+}
+
+// ล็อกอินระหว่างเรียน: ถ้าบัญชีมีที่ค้างไว้ของบทเดียวกันแล้วใช้ของบัญชี
+function moveGuestPlaces(user) {
+  try {
+    localStorage.setItem(placeKey(user), JSON.stringify({ ...loadPlaces(''), ...loadPlaces(user) }));
   } catch (error) {
     // ย้ายไม่ได้ ไม่เป็นไร การล็อกอินต้องไปต่อได้
   }

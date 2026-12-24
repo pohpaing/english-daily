@@ -205,14 +205,18 @@ footer {
 
 /* คำศัพท์: คำอยู่ซ้าย ความหมายอยู่ขวา */
 .word {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(min-content, 140px) minmax(min-content, 1fr); /* ปุ่มแคบลงเองถ้าความหมายยาว */
   align-items: center;
   gap: 12px;
   margin-bottom: 8px;
 }
 
+.word span {
+  overflow-wrap: break-word; /* คำยาวมากตัดบรรทัดได้ ไม่ล้นจอ */
+}
+
 .word button {
-  flex: 0 0 140px;
   margin: 0;
   padding: 8px;
 }

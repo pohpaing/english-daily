@@ -169,13 +169,13 @@
 
 > Dear customers, Our restaurant is moving! From 1 July you can find us next to the new hospital on River Road. The old place had only eight tables, and many of you waited outside in the hot sun. The new place has thirty tables and a big car park. Come in the first week, and your drink is free.
 
-4. Why did the writer write this? (To thank the hospital / To find new workers / To tell customers about the new place / To warn people about the sun)
-5. Why is the restaurant probably moving? (The food was bad. / The old place was too small. / There was a flood. / The customers were angry.)
+4. Why did the writer write this? (To thank the new hospital on River Road / To find new workers for the restaurant / To tell customers about the new place / To warn people about the sun)
+5. Why is the restaurant probably moving? (The food was bad. / The old place was too small. / There was a flood at the old place. / The customers were angry.)
 
 > Jane's dog, Lucky, usually runs to the door when she comes home. Yesterday he did not get up, and all his food was still there. Jane called a taxi and took Lucky with her. She came home without him at 10 and could not sleep. But in the morning the doctor called her with good news.
 
-6. Where did Jane probably take Lucky? (To an animal hospital / To the airport / To a park / To a hotel)
-7. What can we guess about Lucky now? (He is very old. / He never eats. / He does not like Jane. / He is probably better.)
+6. Where did Jane probably take Lucky? (To an animal hospital / To the airport / To a park near her home / To a hotel)
+7. What can we guess about Lucky now? (He is very old. / He never eats his food. / He does not like Jane. / He is probably better.)
 
 > Ann left her umbrella on the train yesterday. It was raining, so she went to the market and bought a new one.
 
@@ -183,7 +183,7 @@
 
 > First, turn off the lights when you leave a room. Second, charge your phone only when you need to. Third, use the sun to dry your clothes. Your electricity bill will be smaller next month.
 
-9. What is the best title? (How to Clean Your House / The World's Energy / Why We Need the Sun / How to Use Less Electricity)
+9. What is the best title? (How to Clean Your House Quickly / The World's Energy / Why We Need the Sun / How to Use Less Electricity)
 10. I ___ the notice, so I went on the wrong day. (misread / reread / reader / reading)
 
 ---

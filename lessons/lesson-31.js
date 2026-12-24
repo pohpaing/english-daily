@@ -481,7 +481,7 @@ That evening Mrs Orn did not close at six. She turned on all the lights and call
           text: 'Why did the writer write this?',
           passage: 'Dear customers, Our restaurant is moving! From 1 July you can find us next to the new hospital on River Road. The old place had only eight tables, and many of you waited outside in the hot sun. The new place has thirty tables and a big car park. Come in the first week, and your drink is free.',
           thai: 'ผู้เขียนเขียนเพื่ออะไร: บอกลูกค้าเรื่องที่ตั้งใหม่',
-          choices: ['To thank the hospital', 'To find new workers', 'To tell customers about the new place', 'To warn people about the sun'],
+          choices: ['To thank the new hospital on River Road', 'To find new workers for the restaurant', 'To tell customers about the new place', 'To warn people about the sun'],
           correct: 'To tell customers about the new place',
           why: 'เพราะขึ้นต้นว่า Our restaurant is moving แล้วบอกที่ตั้งใหม่และชวนให้มา ส่วน hospital และ sun เป็นแค่รายละเอียด'
         },
@@ -491,7 +491,7 @@ That evening Mrs Orn did not close at six. She turned on all the lights and call
           text: 'Why is the restaurant probably moving?',
           passage: 'Dear customers, Our restaurant is moving! From 1 July you can find us next to the new hospital on River Road. The old place had only eight tables, and many of you waited outside in the hot sun. The new place has thirty tables and a big car park. Come in the first week, and your drink is free.',
           thai: 'ทำไมร้านน่าจะย้าย: ที่เก่าเล็กเกินไป',
-          choices: ['The food was bad.', 'The old place was too small.', 'There was a flood.', 'The customers were angry.'],
+          choices: ['The food was bad.', 'The old place was too small.', 'There was a flood at the old place.', 'The customers were angry.'],
           correct: 'The old place was too small.',
           why: 'เพราะคำใบ้คือ ที่เก่ามีแค่ 8 โต๊ะ และลูกค้าต้องรอข้างนอก ส่วนข้ออื่นไม่มีคำใบ้ในเรื่อง'
         },
@@ -501,7 +501,7 @@ That evening Mrs Orn did not close at six. She turned on all the lights and call
           text: 'Where did Jane probably take Lucky?',
           passage: "Jane's dog, Lucky, usually runs to the door when she comes home. Yesterday he did not get up, and all his food was still there. Jane called a taxi and took Lucky with her. She came home without him at 10 and could not sleep. But in the morning the doctor called her with good news.",
           thai: 'Jane น่าจะพา Lucky ไปที่ไหน: โรงพยาบาลสัตว์',
-          choices: ['To an animal hospital', 'To the airport', 'To a park', 'To a hotel'],
+          choices: ['To an animal hospital', 'To the airport', 'To a park near her home', 'To a hotel'],
           correct: 'To an animal hospital',
           why: 'เพราะคำใบ้คือ Lucky ไม่กินและไม่ลุก แล้วหมอก็โทรมา จึงน่าจะเป็นโรงพยาบาลสัตว์'
         },
@@ -511,7 +511,7 @@ That evening Mrs Orn did not close at six. She turned on all the lights and call
           text: 'What can we guess about Lucky now?',
           passage: "Jane's dog, Lucky, usually runs to the door when she comes home. Yesterday he did not get up, and all his food was still there. Jane called a taxi and took Lucky with her. She came home without him at 10 and could not sleep. But in the morning the doctor called her with good news.",
           thai: 'ตอนนี้เราสรุปอะไรเกี่ยวกับ Lucky ได้: น่าจะดีขึ้นแล้ว',
-          choices: ['He is very old.', 'He never eats.', 'He does not like Jane.', 'He is probably better.'],
+          choices: ['He is very old.', 'He never eats his food.', 'He does not like Jane.', 'He is probably better.'],
           correct: 'He is probably better.',
           why: 'เพราะคำใบ้คือ หมอโทรมาบอก good news ส่วนเรื่องอายุไม่มีในเรื่อง และ never แรงเกินเรื่อง'
         },
@@ -531,7 +531,7 @@ That evening Mrs Orn did not close at six. She turned on all the lights and call
           text: 'What is the best title?',
           passage: 'First, turn off the lights when you leave a room. Second, charge your phone only when you need to. Third, use the sun to dry your clothes. Your electricity bill will be smaller next month.',
           thai: 'ชื่อเรื่องที่เหมาะที่สุด: วิธีใช้ไฟฟ้าน้อยลง',
-          choices: ['How to Clean Your House', "The World's Energy", 'Why We Need the Sun', 'How to Use Less Electricity'],
+          choices: ['How to Clean Your House Quickly', "The World's Energy", 'Why We Need the Sun', 'How to Use Less Electricity'],
           correct: 'How to Use Less Electricity',
           why: "เพราะทั้ง 3 ข้อเป็นวิธีใช้ไฟน้อยลง ส่วน The World's Energy กว้างไป และเรื่องไม่ได้สอนทำความสะอาดบ้าน"
         },
