@@ -21,6 +21,11 @@ function addText(parent, tag, text) {
   return element;
 }
 
+// ข้อสอบจำลองใช้คนละหน้ากับบทเรียน
+function linkOf(lesson) {
+  return (lesson.exam ? 'exam.html?id=' : 'lesson.html?id=') + lesson.id;
+}
+
 // เปิดไฟล์บทเรียนทีละไฟล์ ครบแล้วเรียก done ถ้าเปิดไม่ได้เรียก failed
 function loadFiles(files, done, failed) {
   if (files.length === 0) {

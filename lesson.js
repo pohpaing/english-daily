@@ -23,7 +23,12 @@ function loadLesson() {
     find('title').textContent = 'ไม่พบบทเรียนนี้';
     return;
   }
-  let files = lessonList.map(item => item.file); // ทบทวนใช้โจทย์จากทุกบท
+  if (!isReview && lessonInfo.exam) {
+    location.replace(linkOf(lessonInfo));
+    return;
+  }
+  // ทบทวนใช้โจทย์จากทุกบท ยกเว้นข้อสอบ จะได้ไม่เห็นเฉลยก่อนสอบ
+  let files = lessonList.filter(item => !item.exam).map(item => item.file);
   if (!isReview) {
     files = [lessonInfo.file];
   }

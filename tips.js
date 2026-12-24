@@ -22,7 +22,7 @@ function showTips() {
       showRule(group, rule);
     }
     const link = addText(group, 'a', 'ไปบทที่ ' + lesson.id);
-    link.href = 'lesson.html?id=' + lesson.id;
+    link.href = linkOf(lesson);
   }
 }
 

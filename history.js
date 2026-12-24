@@ -6,6 +6,7 @@ const userKey = 'english-daily-user';
 const daysToPass = 2; // ต้องตอบถูกกี่วัน (คนละวัน) จึงถือว่าเข้าใจแล้ว
 const reviewSize = 5; // ทบทวนครั้งละไม่เกินกี่ข้อ
 const passPercent = 70; // แบบทดสอบต้องได้กี่เปอร์เซ็นต์ขึ้นไปจึงถือว่าผ่าน
+const examPassPercent = 60; // ข้อสอบจำลองใช้เป้าเดียวกับ TEGS
 
 // รหัสของคนที่ล็อกอินในเครื่องนี้ ว่างคือไม่ได้ล็อกอิน
 function historyUser() {
@@ -58,6 +59,9 @@ function saveHistory(data, user = historyUser()) {
 function deleteHistory(user = historyUser()) {
   try {
     localStorage.removeItem(keyOf(user));
+    for (const key of examKeys(user)) {
+      localStorage.removeItem(key);
+    }
     return true;
   } catch (error) {
     return false;
@@ -72,7 +76,49 @@ function moveGuestHistory(user) {
   mine.answers = mine.answers.concat(guest.answers).sort(byTime);
   mine.tests = mine.tests.concat(guest.tests).sort(byTime);
   if (saveHistory(mine, user)) {
+    moveGuestExams(user);
     deleteHistory('');
+  }
+}
+
+// ---------- ข้อสอบที่ทำค้างไว้ อยู่ในเครื่องนี้เท่านั้น ----------
+
+function examKey(lessonNumber, user = historyUser()) {
+  return keyOf(user) + '-exam-' + lessonNumber;
+}
+
+function examKeys(user) {
+  return Object.keys(localStorage).filter(key => key.startsWith(examKey('', user)));
+}
+
+function loadExam(lessonNumber) {
+  try {
+    return JSON.parse(localStorage.getItem(examKey(lessonNumber)));
+  } catch (error) {
+    return null;
+  }
+}
+
+function saveExam(lessonNumber, state) {
+  try {
+    localStorage.setItem(examKey(lessonNumber), JSON.stringify(state));
+    return true;
+  } catch (error) {
+    return false;
+  }
+}
+
+// ล็อกอินระหว่างทำข้อสอบ: ย้ายที่ทำค้างไว้ไปด้วย ถ้าบัญชีมีของตัวเองแล้วใช้ของบัญชี
+function moveGuestExams(user) {
+  try {
+    for (const key of examKeys('')) {
+      const target = key.replace(keyOf(''), keyOf(user));
+      if (!localStorage.getItem(target)) {
+        localStorage.setItem(target, localStorage.getItem(key));
+      }
+    }
+  } catch (error) {
+    // ย้ายไม่ได้ ไม่เป็นไร การล็อกอินต้องไปต่อได้
   }
 }
 
@@ -105,13 +151,15 @@ function saveTest(lessonNumber, score, total) {
   return saveHistory(data);
 }
 
-function isPassScore(score, total) {
-  return score / total * 100 >= passPercent;
+function isPassScore(score, total, percent = passPercent) {
+  return score / total * 100 >= percent;
 }
 
 // เลขบทที่เคยผ่านแบบทดสอบอย่างน้อย 1 ครั้ง
 function passedLessons(tests) {
-  return new Set(tests.filter(test => isPassScore(test.score, test.total)).map(test => test.lesson));
+  const exams = lessonList.filter(item => item.exam).map(item => item.id);
+  const percentOf = test => exams.includes(test.lesson) ? examPassPercent : passPercent;
+  return new Set(tests.filter(test => isPassScore(test.score, test.total, percentOf(test))).map(test => test.lesson));
 }
 
 // วันที่ตามเวลาของเครื่อง เช่น '2026-12-23'

@@ -384,6 +384,56 @@ a.second {
   display: block;
 }
 
+/* หน้าข้อสอบ: ปุ่มล่าง 2 ปุ่ม และปุ่มเลขข้อ */
+#buttons {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 10px;
+}
+
+#buttons button {
+  margin: 0;
+}
+
+#buttons button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin: 4px 0 16px;
+}
+
+.numbers button {
+  margin: 0;
+  padding: 8px 0;
+}
+
+.answered {
+  font-weight: bold;
+  background: var(--block);
+}
+
+/* ปุ่มฟังเสียง ให้ต่างจากปุ่มคำตอบ */
+.play {
+  margin-bottom: 24px;
+  border-color: var(--block);
+  font-weight: bold;
+  background: var(--block);
+}
+
+#passage,
+.wrong p {
+  white-space: pre-line;
+}
+
+p.after {
+  margin-top: 12px;
+}
+
 /* หน้ากริยา 3 ช่อง: แต่ละคำเป็นปุ่ม แบ่ง 3 ช่องเท่ากัน */
 a.second {
   border: 2px solid var(--accent);

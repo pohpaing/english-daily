@@ -17,7 +17,7 @@ function showHome() {
   if (next) {
     const word = data.answers.length === 0 ? 'เริ่มเรียน' : 'เรียนต่อ';
     button.textContent = word + ': บทที่ ' + next.id;
-    button.href = 'lesson.html?id=' + next.id;
+    button.href = linkOf(next);
   }
   showStages(passed, next);
 }
@@ -44,7 +44,7 @@ function showStages(passed, next) {
 
     for (const lesson of lessons) {
       const link = addText(group, 'a', '');
-      link.href = 'lesson.html?id=' + lesson.id;
+      link.href = linkOf(lesson);
       addText(link, 'strong', lesson.id + '. ' + lesson.title);
       addText(link, 'span', passed.has(lesson.id) ? '*✓ ผ่านแล้ว*' : lesson.time);
     }
