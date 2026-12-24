@@ -21,7 +21,7 @@ const rules = {
   'es-add': {
     lesson: 1,
     name: 'กริยาลงท้ายด้วย s, sh, ch, x, o เติม es',
-    detail: 'ใช้กับ he, she, it หรือคนเดียว สิ่งเดียว เช่น watch เป็น watches, go เป็น goes, fix เป็น fixes',
+    detail: 'ใช้กับ he, she, it หรือคนเดียว สิ่งเดียว เช่น watch เป็น watches, go เป็น goes, fix เป็น fixes ส่วน study เปลี่ยน y เป็น ies คือ studies',
     wrong: 'She watchs TV.',
     right: 'She watches TV.'
   },

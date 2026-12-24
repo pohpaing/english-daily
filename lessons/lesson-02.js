@@ -6,7 +6,7 @@ lessonData[2] = {
     {
       name: 'คำศัพท์',
       teach: [
-        { heading: 'คำศัพท์ 10 คำ', text: 'กดที่คำเพื่อฟังเสียง', points: [] }
+        { heading: 'คำศัพท์ 14 คำ', text: 'กดที่คำเพื่อฟังเสียง', points: [] }
       ],
       vocab: [
         { word: 'news', meaning: 'ข่าว' },
@@ -18,7 +18,11 @@ lessonData[2] = {
         { word: 'hot', meaning: 'ร้อน' },
         { word: 'high', meaning: 'สูง' },
         { word: 'safe', meaning: 'ปลอดภัย' },
-        { word: 'busy', meaning: 'ยุ่ง' }
+        { word: 'busy', meaning: 'ยุ่ง' },
+        { word: 'good', meaning: 'ดี' },
+        { word: 'bad', meaning: 'แย่ ไม่ดี' },
+        { word: 'today', meaning: 'วันนี้' },
+        { word: 'see', meaning: 'เห็น' }
       ],
       questions: []
     },
@@ -32,7 +36,8 @@ lessonData[2] = {
           points: [
             'I ใช้ *am*',
             'he, she, it หรือคนเดียว สิ่งเดียว ใช้ *is*',
-            'you, we, they หรือหลายคน หลายสิ่ง ใช้ *are*'
+            'you, we, they หรือหลายคน หลายสิ่ง ใช้ *are*',
+            'ถ้ามีกริยาอย่าง read, eat อยู่แล้ว ไม่ต้องใส่ am, is, are เช่น She *reads*. ไม่ใช่ She is reads.'
           ],
           form: [
             'ประธาน + am, is, are + คำบอกลักษณะหรือสถานที่'
@@ -102,7 +107,7 @@ lessonData[2] = {
       teach: [
         {
           heading: 'หนึ่งหรือหลาย',
-          text: 'ก่อนเลือก ให้ดูว่าประธานมีหนึ่งหรือหลาย',
+          text: 'ก่อนเลือก ให้ดูว่าประธานมีหนึ่งหรือหลาย ตัว s ท้ายสิ่งของ แปลว่ามีหลายอัน คนละเรื่องกับ s ท้ายกริยาในบทที่ 1',
           points: [
             'The phone *is* new. มีเครื่องเดียว',
             'The phones *are* new. มีหลายเครื่อง',

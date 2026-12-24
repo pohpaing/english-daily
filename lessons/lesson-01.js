@@ -4,20 +4,58 @@ lessonData[1] = {
 
   parts: [
     {
+      name: 'คำเรียกคน',
+      teach: [
+        { heading: 'คำเรียกคนและสิ่งของ 7 คำ', text: 'กดที่คำเพื่อฟังเสียง', points: [] }
+      ],
+      vocab: [
+        { word: 'I', meaning: 'ฉัน' },
+        { word: 'you', meaning: 'คุณ' },
+        { word: 'we', meaning: 'พวกเรา' },
+        { word: 'they', meaning: 'พวกเขา พวกมัน' },
+        { word: 'he', meaning: 'เขา (ผู้ชาย)' },
+        { word: 'she', meaning: 'เธอ (ผู้หญิง)' },
+        { word: 'it', meaning: 'มัน ใช้กับสิ่งของหรือสัตว์' }
+      ],
+      questions: []
+    },
+
+    {
+      name: 'คำศัพท์',
+      teach: [
+        { heading: 'คำศัพท์ 10 คำ', text: 'กดที่คำเพื่อฟังเสียง', points: [] }
+      ],
+      vocab: [
+        { word: 'eat', meaning: 'กิน' },
+        { word: 'drink', meaning: 'ดื่ม' },
+        { word: 'read', meaning: 'อ่าน' },
+        { word: 'play', meaning: 'เล่น' },
+        { word: 'cook', meaning: 'ทำอาหาร' },
+        { word: 'go', meaning: 'ไป' },
+        { word: 'do', meaning: 'ทำ' },
+        { word: 'watch', meaning: 'ดู เช่น ดูทีวี' },
+        { word: 'wash', meaning: 'ล้าง' },
+        { word: 'fix', meaning: 'ซ่อม' }
+      ],
+      questions: []
+    },
+
+    {
       name: 'บทเรียน',
 
       // คำสอนก่อนทำโจทย์ แสดงตามลำดับ
       teach: [
         {
           heading: '',
-          text: 'ประธาน คือผู้ที่ทำกริยานั้นๆ ส่วนกริยา คือสิ่งที่ทำ',
+          text: 'ประธาน คือคนหรือสิ่งที่เราพูดถึง ส่วนกริยา คือสิ่งที่ทำ เช่น I drink water. คำว่า *I* คือประธาน คำว่า *drink* คือกริยา',
           points: [
-            'I, you, we, they: กริยาไม่เติม s เช่น I *run*.',
-            'he, she, it หรือคนเดียว สิ่งเดียว: กริยาเติม s เช่น She *runs*.'
+            'I, you, we, they: กริยาไม่เติม s เช่น I *run*. (ฉันวิ่ง)',
+            'he, she, it หรือคนเดียว สิ่งเดียว: กริยาเติม s เช่น She *runs*. (เธอวิ่ง)'
           ],
+          // บทแรกยังไม่ใช้คำว่า V1 คนเรียนยังไม่รู้จัก เริ่มใช้ในบทที่ 5
           form: [
-            'I, you, we, they + V1',
-            'he, she, it + V1 เติม s หรือ es'
+            'I, you, we, they + กริยารูปเดิม',
+            'he, she, it + กริยาเติม s หรือ es'
           ]
         },
         {
@@ -27,6 +65,19 @@ lessonData[1] = {
             'wash เป็น *washes* เช่น She *washes* the car.',
             'fix เป็น *fixes* เช่น He *fixes* the car.'
           ]
+        },
+        {
+          heading: 'กริยาลงท้ายด้วย y',
+          text: 'ให้ดูตัวที่อยู่หน้า y',
+          points: [
+            'ถ้าเป็น a, e, i, o, u เติมแค่ s เช่น play เป็น *plays*, buy (ซื้อ) เป็น *buys*',
+            'ถ้าเป็นตัวอื่น เปลี่ยน y เป็น ies เช่น study (เรียน) เป็น *studies*'
+          ]
+        },
+        {
+          heading: 'เจอคำว่า the',
+          text: 'เช่น the car คำนี้จะเรียนในบทที่ 4 ตอนนี้ข้ามไปก่อนได้',
+          points: []
         }
       ],
 
