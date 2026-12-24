@@ -33,10 +33,10 @@ lessonData[16] = {
       teach: [
         {
           heading: '"กว่า" ด้วย er',
-          text: 'คำสั้นเติม er แล้วตามด้วย than ใช้เทียบ 2 สิ่ง',
+          text: 'คำสั้นเติม er แล้วตามด้วย than ใช้เทียบ 2 สิ่ง คำสั้นคือคำพยางค์เดียว หรือคำ 2 พยางค์ที่ลงท้ายด้วย y',
           points: [
             'My phone is old*er than* your phone. (โทรศัพท์ของฉันเก่ากว่าของคุณ)',
-            'คำสั้นบางคำเพิ่มตัวท้าย เช่น hot เป็น hot*ter*',
+            'คำพยางค์เดียวที่ลงท้ายด้วยสระ 1 ตัวและพยัญชนะ 1 ตัว เพิ่มตัวท้ายอีกตัว เช่น hot เป็น hot*ter* แต่ cheap มีสระ 2 ตัว จึงเป็น cheap*er*',
             'ลงท้ายด้วย y เปลี่ยนเป็น ier เช่น busy เป็น bus*ier*'
           ],
           form: [
@@ -107,7 +107,7 @@ lessonData[16] = {
       teach: [
         {
           heading: '"กว่า" ด้วย more และคำพิเศษ',
-          text: 'คำยาวไม่เติม er แต่ใส่ more ข้างหน้า',
+          text: 'คำที่ยาวกว่านั้นส่วนใหญ่ไม่เติม er แต่ใส่ more ข้างหน้า',
           points: [
             'This photo is *more beautiful than* that photo. (beautiful แปลว่า สวย)',
             'เลือกอย่างเดียว ใช้ er แล้วไม่ใส่ more อีก',
@@ -285,6 +285,9 @@ lessonData[16] = {
           points: []
         }
       ],
+      vocab: [
+        { word: 'a month', meaning: 'ต่อเดือน (ตามหลังราคา)' }
+      ],
       passage: `My mother and I saw 2 houses last week. The house on River Road is bigger, and the rent is 9,000 baht a month. The house on Park Road is smaller and older, but it is cleaner. The rent is 6,000 baht a month.
 My salary is not high, and I must save money. We are going to take the house on Park Road.`,
       passageThai: `สัปดาห์ที่แล้วแม่กับฉันไปดูบ้าน 2 หลัง บ้านบนถนน River ใหญ่กว่า ค่าเช่าเดือนละ 9,000 บาท บ้านบนถนน Park เล็กกว่าและเก่ากว่า แต่สะอาดกว่า ค่าเช่าเดือนละ 6,000 บาท
@@ -333,6 +336,12 @@ My salary is not high, and I must save money. We are going to take the house on 
           text: 'กดฟังกี่ครั้งก็ได้ ตัวเลข 13 กับ 30 หรือ 15 กับ 50 เสียงคล้ายกัน แบบ teen ลงเสียงหนักท้ายคำ แบบ ty ลงเสียงหนักต้นคำ',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'thirteen', meaning: '13' },
+        { word: 'thirty', meaning: '30' },
+        { word: 'fifteen', meaning: '15' },
+        { word: 'fifty', meaning: '50' }
       ],
       questions: [
         {

@@ -41,6 +41,7 @@ lessonData[15] = {
           ],
           form: [
             'จะ: ประธาน + will + V1',
+            'จะเป็น จะอยู่: ประธาน + will be + คำบอกลักษณะ สถานที่ หรือเวลา',
             "จะไม่: ประธาน + won't + V1"
           ]
         }
@@ -76,7 +77,7 @@ lessonData[15] = {
             id: '15-02r',
             rule: 'will-be',
             text: "The meeting will ___ at 10 o'clock tomorrow.",
-            thai: 'พรุ่งนี้การประชุมจะเริ่ม 10 นาฬิกา',
+            thai: 'พรุ่งนี้การประชุมจะมีตอน 10 นาฬิกา',
             choices: ['be', 'is'],
             correct: 'be',
             why: "เพราะประโยคนี้ไม่มีกริยาหลัก หลัง will จึงใส่ be ถ้าพูดถึงวันนี้ใช้ is เช่น The meeting is at 10 o'clock today."
@@ -294,6 +295,12 @@ lessonData[15] = {
           text: 'อ่านแล้วตอบคำถามด้านล่าง ไม่ต้องแปลทุกคำ',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'always', meaning: 'เสมอ' },
+        { word: 'right', meaning: 'ถูกต้อง' },
+        { word: 'its', meaning: 'ของมัน' },
+        { word: 'there will be', meaning: 'จะมี (There is, There are ในอนาคต)' }
       ],
       passage: `My sister is a doctor. She uses an AI tool at work every day. The tool helps her team, but it is not always right. The doctors must check its answers.
 Next year there will be 2 robots at her work. They will carry boxes. My sister says, "AI will help doctors, but it won't take my job."

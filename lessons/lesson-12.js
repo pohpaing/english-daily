@@ -67,7 +67,7 @@ lessonData[12] = {
           id: '12-02',
           rule: 'past-ed',
           text: "The match ___ at 7 o'clock last night.",
-          thai: 'เมื่อคืนการแข่งขันเริ่ม 7 นาฬิกา',
+          thai: 'เมื่อคืนการแข่งขันเริ่มตอน 1 ทุ่ม',
           choices: ['starts', 'started'],
           correct: 'started',
           why: "เพราะ last night คือผ่านไปแล้ว จึงเติม ed ถ้าเริ่มเวลานี้เป็นประจำจึงเติม s เช่น The match starts at 7 o'clock every day.",
@@ -111,7 +111,9 @@ lessonData[12] = {
           points: [
             'ลงท้ายด้วย e เติมแค่ d เช่น change เป็น change*d*',
             'ลงท้ายด้วย y และตัวหน้า y ไม่ใช่ a, e, i, o, u เปลี่ยน y เป็น ied เช่น try (ลอง) เป็น tr*ied* แต่ play เป็น play*ed*',
-            'คำสั้นบางคำเพิ่มตัวท้ายอีกตัว เช่น plan (วางแผน) เป็น plan*ned*'
+            'คำพยางค์เดียวที่ลงท้ายด้วยสระ 1 ตัวและพยัญชนะ 1 ตัว เพิ่มตัวท้ายอีกตัว เช่น plan (วางแผน) เป็น plan*ned*',
+            'ถ้ามีสระ 2 ตัวหรือพยัญชนะ 2 ตัว เติม ed ได้เลย เช่น wait เป็น wait*ed*, jump เป็น jump*ed*',
+            'ยกเว้นคำที่ลงท้ายด้วย w, x, y ไม่ต้องเพิ่มตัวท้าย เช่น fix เป็น fix*ed*'
           ]
         }
       ],
@@ -273,7 +275,7 @@ lessonData[12] = {
         }
       ],
       passage: `My brother plays football every day. Yesterday his team played a match in the park. The match started at 5 o'clock and finished at 7 o'clock. There were many fans. My brother kicked the ball, and it was a goal! My mother and I were at home. We watched the match on my phone.`,
-      passageThai: `พี่ชายหรือน้องชายของฉันเล่นฟุตบอลทุกวัน เมื่อวานทีมของเขาแข่งในสวน การแข่งขันเริ่ม 5 โมงและจบตอน 7 โมง มีแฟนกีฬามากมาย พี่ชายหรือน้องชายของฉันเตะบอล แล้วเข้าประตู! แม่กับฉันอยู่ที่บ้าน พวกเราดูการแข่งขันในโทรศัพท์ของฉัน`,
+      passageThai: `พี่ชายหรือน้องชายของฉันเล่นฟุตบอลทุกวัน เมื่อวานทีมของเขาแข่งในสวน การแข่งขันเริ่ม 5 โมงเย็นและจบตอน 1 ทุ่ม มีแฟนกีฬามากมาย พี่ชายหรือน้องชายของฉันเตะบอล แล้วเข้าประตู! แม่กับฉันอยู่ที่บ้าน พวกเราดูการแข่งขันในโทรศัพท์ของฉัน`,
       questions: [
         {
           id: '12-10',

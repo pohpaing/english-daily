@@ -16,7 +16,7 @@ lessonData[14] = {
       vocab: [
         { word: 'flood', meaning: 'น้ำท่วม' },
         { word: 'earthquake', meaning: 'แผ่นดินไหว' },
-        { word: 'rain', meaning: 'ฝน ฝนตก' },
+        { word: 'rain', meaning: 'ฝน ฝนตก (เล่าว่าฝนตก ต้องมี It เสมอ เช่น It rained.)' },
         { word: 'river', meaning: 'แม่น้ำ' },
         { word: 'house', meaning: 'บ้าน (ตัวบ้าน)' },
         { word: 'warning', meaning: 'คำเตือน' },
@@ -321,6 +321,9 @@ lessonData[14] = {
           text: 'นักข่าว (Reporter) คุยกับนก (Nok) เรื่องนี้แต่งขึ้น อ่านแล้วตอบคำถาม ไม่ต้องแปลทุกคำ',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'very', meaning: 'มาก เช่น very hot (ร้อนมาก)' }
       ],
       passage: `Reporter: When did the flood happen?
 Nok: Last night. It rained, and the river was very high.

@@ -493,7 +493,7 @@ const rules = {
   'ed-spell': {
     lesson: 12,
     name: 'เติม ed แล้วบางคำเปลี่ยนตัวสะกด',
-    detail: 'ลงท้ายด้วย e เติมแค่ d เช่น shared ตัว y บางคำเปลี่ยนเป็น ied เช่น study เป็น studied คำสั้นบางคำเพิ่มตัวท้าย เช่น stop เป็น stopped',
+    detail: 'ลงท้ายด้วย e เติมแค่ d เช่น shared ตัว y บางคำเปลี่ยนเป็น ied เช่น study เป็น studied คำพยางค์เดียวที่ลงท้ายด้วยสระ 1 ตัวและพยัญชนะ 1 ตัว เพิ่มตัวท้ายอีกตัว เช่น stop เป็น stopped ยกเว้นคำที่ลงท้ายด้วย w, x, y เช่น fix เป็น fixed',
     wrong: 'I studyed English last night.',
     right: 'I studied English last night.'
   },
@@ -643,14 +643,14 @@ const rules = {
   'er-spell': {
     lesson: 16,
     name: 'เติม er แล้วบางคำเปลี่ยนตัวสะกด',
-    detail: 'คำสั้นบางคำเพิ่มตัวท้าย เช่น big เป็น bigger ลงท้ายด้วย y เปลี่ยนเป็น ier เช่น easy เป็น easier',
+    detail: 'คำพยางค์เดียวที่ลงท้ายด้วยสระ 1 ตัวและพยัญชนะ 1 ตัว เพิ่มตัวท้ายอีกตัว เช่น big เป็น bigger ลงท้ายด้วย y เปลี่ยนเป็น ier เช่น easy เป็น easier',
     wrong: 'This car is biger than that car.',
     right: 'This car is bigger than that car.'
   },
   'more-long': {
     lesson: 16,
     name: 'คำยาวใช้ more ไม่เติม er',
-    detail: 'เช่น more expensive than, more difficult than',
+    detail: 'คำพยางค์เดียว หรือคำ 2 พยางค์ที่ลงท้ายด้วย y ใช้ er คำที่ยาวกว่านั้นส่วนใหญ่ใช้ more เช่น more expensive than, more difficult than',
     wrong: 'This hotel is expensiver than that hotel.',
     right: 'This hotel is more expensive than that hotel.'
   },
