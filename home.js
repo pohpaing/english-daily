@@ -4,12 +4,6 @@
 // ข้อความในกรอบ "วันนี้" ตอนที่ยังไม่ได้เริ่ม แก้ได้ตามใจ
 const notYetMessage = 'ยังไม่ได้เริ่ม ทำสักนิดก็ยังดี';
 
-// บทที่ควรเรียนต่อ: บทถัดจากบทไกลที่สุดที่ผ่าน ถ้าไม่มีแล้วให้กลับไปบทแรกที่ยังไม่ผ่าน
-function findNextLesson(passed) {
-  const last = Math.max(0, ...passed);
-  return lessonList.find(item => item.id > last) || lessonList.find(item => !passed.has(item.id));
-}
-
 function showHome() {
   const data = loadHistory();
   const passed = passedLessons(data.tests);

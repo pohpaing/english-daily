@@ -308,6 +308,29 @@ footer:not(.end)::before {
   background: var(--accent);
 }
 
+/* กล่องสรุปวันนี้ในหน้าสถิติ */
+.summary h2 {
+  margin-bottom: 0;
+}
+
+.summary > div,
+.summary > ul {
+  margin: 0 0 10px;
+}
+
+.summary ul {
+  padding: 0;
+  list-style: none;
+}
+
+.summary li {
+  margin: 4px 0;
+}
+
+.summary a.main {
+  margin: 14px 0 4px;
+}
+
 summary {
   min-height: 44px;
   padding: 6px 0;

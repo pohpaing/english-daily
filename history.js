@@ -199,6 +199,12 @@ function passedLessons(tests) {
   return new Set(tests.filter(test => isPassScore(test.score, test.total, percentOf(test))).map(test => test.lesson));
 }
 
+// บทที่ควรเรียนต่อ: บทถัดจากบทไกลที่สุดที่ผ่าน ถ้าไม่มีแล้วให้กลับไปบทแรกที่ยังไม่ผ่าน
+function findNextLesson(passed) {
+  const last = Math.max(0, ...passed);
+  return lessonList.find(item => item.id > last) || lessonList.find(item => !passed.has(item.id));
+}
+
 // วันที่ตามเวลาของเครื่อง เช่น '2026-12-23'
 function dayOf(time) {
   const date = new Date(time);

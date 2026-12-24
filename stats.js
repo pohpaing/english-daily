@@ -1,6 +1,14 @@
 // หน้าสถิติ: ภาพรวม, ที่พลาด, ประวัติ
 
 let data = loadHistory();
+
+// ข้อความในกล่องสรุปวันนี้ แก้ได้ตามใจ
+const idleMessage = 'วันนี้ยังไม่ได้เริ่ม ทำแค่ 1 ข้อก็นับแล้ว';
+const goodMessage = '✓ วันนี้ไม่มีเรื่องที่พลาด เก่งมาก';
+const fixedMessage = 'พลาดแล้วแก้ได้';
+
+const listSize = 3; // แสดงชื่อเรื่องไม่เกินกี่เรื่อง
+
 const places = {}; // รหัสข้อ -> โจทย์และชื่อตอน
 
 function addBlock(parent, title) {
@@ -53,8 +61,6 @@ function showAll() {
 
 function showOverview() {
   const box = find('overview');
-  const today = dayOf(new Date());
-  const todayAnswers = data.answers.filter(item => dayOf(item.time) === today);
 
   if (!canSaveHistory()) {
     addText(box, 'p', '*เครื่องนี้เก็บประวัติไม่ได้* ลองปิดโหมดไม่ระบุตัวตน หรือเปิดด้วยเบราว์เซอร์อื่น');
@@ -64,26 +70,111 @@ function showOverview() {
     return;
   }
 
-  const todayBlock = addBlock(box, 'วันนี้');
-  const text = todayAnswers.length === 0
-    ? 'ยังไม่ได้เริ่ม'
-    : 'ทำ ' + todayAnswers.length + ' ข้อ ถูก ' + countCorrect(todayAnswers) + ' ข้อ';
-  addText(todayBlock, 'div', text).className = 'big';
-
+  const today = dayOf(new Date());
+  const answers = data.answers.filter(item => dayOf(item.time) === today);
+  const step = nextStep(answers);
+  showSummary(box, answers, step);
   showWeek(box);
 
+  // ถ้าปุ่มในกล่องสรุปพาไปทบทวนอยู่แล้ว ตรงนี้บอกแค่จำนวน
   const review = rulesToReview(data.answers);
   if (review.length > 0) {
-    const block = addBlock(box, 'ควรทบทวน ' + review.length + ' เรื่อง');
+    const block = addBlock(box, 'ควรทบทวนทั้งหมด ' + review.length + ' เรื่อง');
     addText(block, 'span', 'เริ่มจาก: ' + rules[review[0].rule].name);
-    const link = addText(box, 'a', 'ทบทวนไม่เกิน ' + reviewSize + ' ข้อ');
-    link.className = 'main';
-    link.href = 'lesson.html?review=1';
+    if (!step || !step.isReview) {
+      const link = addText(box, 'a', 'ทบทวนไม่เกิน ' + reviewSize + ' ข้อ');
+      link.className = 'main second';
+      link.href = 'lesson.html?review=1';
+    }
   } else {
     addBlock(box, 'ไม่มีเรื่องค้างทบทวน');
   }
 
   showTests(box);
+}
+
+// สิ่งที่ควรทำต่อ มีข้อเดียวเสมอ จะได้ไม่ต้องเลือก
+function nextStep(todayAnswers) {
+  const today = dayOf(new Date());
+  const waiting = rulesToReview(data.answers).filter(item => !item.correctDays.includes(today));
+  const daily = { text: 'ทำ Daily Quiz 1 ข้อ', href: 'index.html' };
+  const lesson = findNextLesson(passedLessons(data.tests));
+
+  if (todayAnswers.length === 0) {
+    return daily; // เริ่มจากของง่ายที่สุด
+  }
+  if (waiting.length > 0) {
+    return { text: 'ทบทวนเรื่องที่พลาด', href: 'lesson.html?review=1', isReview: true };
+  }
+  if (!todayAnswers.some(isDaily)) {
+    return daily;
+  }
+  return lesson ? { text: 'เรียนต่อ: บทที่ ' + lesson.id, href: linkOf(lesson) } : null;
+}
+
+// แยกเรื่องที่พลาดวันนี้ ดูจากคำตอบล่าสุดของเรื่องนั้น
+function missedToday(todayAnswers) {
+  const last = {};
+  const missed = new Set();
+  for (const item of todayAnswers) {
+    last[item.rule] = item.correct;
+    if (!item.correct && rules[item.rule]) {
+      missed.add(item.rule);
+    }
+  }
+  return {
+    still: [...missed].filter(rule => !last[rule]),
+    fixed: [...missed].filter(rule => last[rule])
+  };
+}
+
+function addRules(box, title, mark, list) {
+  if (list.length === 0) {
+    return;
+  }
+  addText(box, 'strong', title + ' ' + list.length + ' เรื่อง');
+  const names = addText(box, 'ul', '');
+  for (const rule of list.slice(0, listSize)) {
+    addText(names, 'li', mark + ' ' + rules[rule].name);
+  }
+  if (list.length > listSize) {
+    addText(names, 'li', 'และอีก ' + (list.length - listSize) + ' เรื่อง');
+  }
+}
+
+function showSummary(box, answers, step) {
+  const today = dayOf(new Date());
+  const block = addText(box, 'section', '');
+  block.className = 'block summary';
+  addText(block, 'h2', 'สรุปวันนี้');
+
+  const streak = countStreak(data.answers);
+  if (answers.length === 0) {
+    addText(block, 'div', idleMessage);
+    if (streak >= 2) {
+      addText(block, 'div', 'เรียนต่อเนื่องมา *' + streak + ' วัน* เรียนวันนี้เพื่อนับต่อ');
+    }
+  } else {
+    addText(block, 'div', 'ทำ ' + answers.length + ' ข้อ ถูก ' + countCorrect(answers) + ' ข้อ').className = 'big';
+    if (streak >= 2) {
+      addText(block, 'div', 'เรียนต่อเนื่อง *' + streak + ' วัน*');
+    }
+    for (const test of data.tests.filter(item => dayOf(item.time) === today)) {
+      addText(block, 'div', 'แบบทดสอบบทที่ ' + test.lesson + ': ได้ ' + test.score + ' จาก ' + test.total);
+    }
+    const missed = missedToday(answers);
+    addRules(block, 'ยังพลาดอยู่', '✗', missed.still);
+    addRules(block, fixedMessage, '✓', missed.fixed);
+    if (countCorrect(answers) === answers.length) {
+      addText(block, 'div', goodMessage);
+    }
+  }
+
+  if (step) {
+    const link = addText(block, 'a', step.text);
+    link.className = 'main';
+    link.href = step.href;
+  }
 }
 
 function showWeek(box) {
@@ -328,3 +419,11 @@ function start() {
 
 // ถ้าเปิดบทเรียนไม่ได้ ก็ยังแสดงสถิติเท่าที่มี
 loadFiles(lessonList.map(item => item.file), start, start);
+
+// กดย้อนกลับมาหน้านี้ เบราว์เซอร์อาจแสดงหน้าเดิมที่จำไว้ จึงต้องนับใหม่
+window.addEventListener('pageshow', event => {
+  if (event.persisted) {
+    data = loadHistory();
+    showAll();
+  }
+});
