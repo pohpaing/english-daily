@@ -221,6 +221,11 @@ lessonData[4] = {
         {
           heading: 'these กับ those',
           text: 'ใช้แทน this และ that เมื่อมีหลายสิ่ง และใช้กับ are',
+          // \n คือขึ้นบรรทัดใหม่
+          pictures: [
+            { file: 'pictures/these.svg', word: 'These', meaning: 'พวกนี้\n(ใกล้ตัว)', alt: 'คนถือถาดไข่ 3 ฟองอยู่ในมือ' },
+            { file: 'pictures/those.svg', word: 'Those', meaning: 'พวกนั้น\n(ไกลตัว)', alt: 'คนชี้ไปที่กล่อง 3 ใบบนโต๊ะที่อยู่ไกลออกไป' }
+          ],
           points: [
             'ใกล้ตัว: this egg เป็น *these* eggs',
             'ไกลตัว: that box เป็น *those* boxes',

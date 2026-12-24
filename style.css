@@ -283,6 +283,7 @@ footer:not(.end)::before {
 .pictures figcaption {
   padding: 8px 8px 12px;
   line-height: 1.4;
+  white-space: pre-line; /* ขึ้นบรรทัดใหม่ตาม \n ในไฟล์บทเรียน */
 }
 
 .pictures .mark {
