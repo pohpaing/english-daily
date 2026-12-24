@@ -388,6 +388,9 @@ lessonData[23] = {
           points: []
         }
       ],
+      vocab: [
+        { word: 'with', meaning: 'กับ ที่มี หรือด้วย ดูคำข้างหลัง เช่น a city with a river (เมืองที่มีแม่น้ำ)' }
+      ],
       passage: `Da lives in a city with a population of 90,000. Many people there are over 60.
 Da was a nurse. She retired in 2024, and she was lonely at home. Now she is a volunteer at the hospital. She enjoys talking to sick people.
 Her son wants to buy a robot to help her at home. "I don't need a robot," she says. "I need to see my friends!"`,

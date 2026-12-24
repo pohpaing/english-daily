@@ -199,7 +199,8 @@ lessonData[26] = {
           heading: 'เคล็ดลับ: ing แปลว่า "น่า..."',
           text: 'interesting น่าสนใจ, boring น่าเบื่อ, exciting น่าตื่นเต้น ส่วน ed แปลว่า "รู้สึก..."',
           points: [
-            'ระวัง I am *boring*. แปลว่า ฉันเป็นคนน่าเบื่อ'
+            'ระวัง I am *boring*. แปลว่า ฉันเป็นคนน่าเบื่อ',
+            'จำคำที่ตามหลังเป็นคู่: *interested in* (สนใจเรื่อง) และ *bored with* (เบื่อเรื่อง)'
           ]
         }
       ],
@@ -270,6 +271,9 @@ lessonData[26] = {
           text: 'มีหลายตัวก็ดูตัวแรก เช่น ตัวแรกเติม ing ตัวที่เหลือก็เติม ing',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'office', meaning: 'ออฟฟิศ ที่ทำงาน' }
       ],
       questions: [
         {

@@ -306,6 +306,7 @@ lessonData[24] = {
           text: 'คำสั่งไม่มีประธาน จึงเล่าด้วย to แบบบทที่ 23',
           points: [
             '"Wait here." เล่าต่อ: He told me *to wait* there. (เขาบอกให้ฉันรอที่นั่น)',
+            'here เปลี่ยนเป็น there เพราะตอนเล่าต่อ คนเล่าไม่ได้อยู่ตรงนั้นแล้ว',
             `"Don't wait." เล่าต่อ: He told me *not to wait*. (เขาบอกฉันว่าอย่ารอ)`,
             "เคล็ดลับ: Don't กลายเป็น *not to* ทั้งก้อน"
           ],
@@ -416,6 +417,9 @@ An expert said that the plan was good but expensive.`,
           text: 'กดฟังกี่ครั้งก็ได้ ฟังว่าใครเป็นคนพูด ใครเป็นคนฟัง และมี not ไหม',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'was raining', meaning: 'ตอนนั้นฝนกำลังตก (ถอยจาก is raining)' }
       ],
       questions: [
         {

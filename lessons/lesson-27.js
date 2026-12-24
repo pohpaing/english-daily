@@ -104,7 +104,8 @@ lessonData[27] = {
       ],
       vocab: [
         { word: 'which means', meaning: 'ซึ่งหมายความว่า' },
-        { word: 'such as', meaning: 'เช่น' }
+        { word: 'such as', meaning: 'เช่น' },
+        { word: 'some', meaning: 'บาง บ้าง (ใช้ตอนบอกว่ามี ส่วน any ในบทที่ 9 ใช้ตอนบอกว่าไม่มี)' }
       ],
       questions: [
         {
@@ -321,6 +322,9 @@ lessonData[27] = {
           text: 'ข่าวนี้แต่งขึ้น มีคำที่ยังไม่เคยเรียน ให้ลองเดาจากคำใบ้ (Earth แปลว่า โลก, star แปลว่า ดาวฤกษ์, near แปลว่า ใกล้)',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'times', meaning: 'เท่า เช่น 2 times bigger (ใหญ่กว่า 2 เท่า)' }
       ],
       passage: `Scientists at a university have discovered a new planet with a big telescope. The planet is enormous. It is 10 times bigger than Earth.
 It is very near its star, so it is scorching there. No one can live on it.

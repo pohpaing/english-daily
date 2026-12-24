@@ -329,6 +329,10 @@ lessonData[25] = {
           points: []
         }
       ],
+      vocab: [
+        { word: 'leave', meaning: 'วางทิ้งไว้ (อีกความหมายคือ ออกจาก)' },
+        { word: 'kitchen', meaning: 'ครัว' }
+      ],
       passage: `Last year a university did a survey about sleep. It asked 500 students.
 The results of the survey were not good. Most students slept for only 5 hours a night. One of the problems was the phone, because many students used it in bed.
 The university has had a new project since January. Each student in the project leaves the phone in the kitchen at night. Several students say that they sleep better now.`,

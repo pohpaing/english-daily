@@ -166,7 +166,8 @@ lessonData[28] = {
             'un: safe เป็น *un*safe (ไม่ปลอดภัย)',
             'im: possible (เป็นไปได้) เป็น *im*possible (เป็นไปไม่ได้)',
             'in: correct (ถูกต้อง) เป็น *in*correct (ไม่ถูกต้อง)',
-            'dis: agree เป็น *dis*agree (ไม่เห็นด้วย)'
+            'dis: agree เป็น *dis*agree (ไม่เห็นด้วย)',
+            'วิธีเลือก: im มักอยู่หน้าคำที่ขึ้นต้นด้วย m หรือ p เช่น *im*possible ส่วนตัวอื่นไม่มีกฎตายตัว ให้จำทั้งคำ'
           ],
           form: [
             'un, in, im, dis + คำเดิม = ไม่...'
@@ -359,6 +360,10 @@ lessonData[28] = {
           text: 'เรื่องนี้แต่งขึ้น ลองแยกคำนำหน้าและท้ายคำไปด้วย (village แปลว่า หมู่บ้าน, fish แปลว่า ปลา)',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'find, found, found', meaning: 'พบ หาเจอ' },
+        { word: 'bring', meaning: 'นำมา' }
       ],
       passage: `A small village had a big problem. There was plastic waste in the river, and the water was unsafe.
 Last year the farmers found a solution. They cleaned the river and recycled the plastic. Now visitors must bring a bag and reuse it.
