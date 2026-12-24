@@ -342,6 +342,13 @@ a.second {
   background: var(--base);
 }
 
+/* กรอบ "วันนี้" ในหน้าแรก */
+#today a {
+  display: inline-block;
+  padding: 8px 0;
+  color: var(--accent);
+}
+
 /* หน้าเคล็ดลับ */
 .tips summary {
   font-weight: bold;

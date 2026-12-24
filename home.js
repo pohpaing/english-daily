@@ -1,5 +1,8 @@
 // หน้าแรก: แสดงบทเรียนแยกตามช่วง บทที่ผ่านแล้ว และปุ่มเรียนต่อ
 
+// ข้อความในกรอบ "วันนี้" ตอนที่ยังไม่ได้เริ่ม แก้ได้ตามใจ
+const notYetMessage = 'ยังไม่ได้เริ่ม ทำสักนิดก็ยังดี';
+
 // บทที่ควรเรียนต่อ: บทถัดจากบทไกลที่สุดที่ผ่าน ถ้าไม่มีแล้วให้กลับไปบทแรกที่ยังไม่ผ่าน
 function findNextLesson(passed) {
   const last = Math.max(0, ...passed);
@@ -19,7 +22,35 @@ function showHome() {
     button.textContent = word + ': บทที่ ' + next.id;
     button.href = linkOf(next);
   }
+  showToday(data.answers);
   showStages(passed, next);
+}
+
+// สรุปของวันนี้ คนที่ยังไม่เคยเรียนไม่ต้องแสดง
+function showToday(answers) {
+  const box = find('today');
+  box.hidden = answers.length === 0;
+  box.replaceChildren();
+
+  const today = dayOf(new Date());
+  const done = answers.filter(item => dayOf(item.time) === today);
+  const right = done.filter(item => item.correct).length;
+  addText(box, 'strong', 'วันนี้');
+  addText(box, 'div', done.length > 0 ? 'ทำ ' + done.length + ' ข้อ ถูก ' + right + ' ข้อ' : notYetMessage);
+
+  const streak = countStreak(answers);
+  if (streak >= 2) {
+    addText(box, 'div', 'เรียนต่อเนื่อง *' + streak + ' วัน*' + (done.length > 0 ? '' : ' เรียนวันนี้เพื่อนับต่อ'));
+  }
+
+  // เรื่องที่วันนี้ตอบถูกแล้ว พรุ่งนี้ค่อยทบทวนต่อ
+  const review = rulesToReview(answers);
+  const waiting = review.filter(item => !item.correctDays.includes(today));
+  if (waiting.length > 0) {
+    addText(box, 'a', 'ทบทวน ' + waiting.length + ' เรื่องที่เคยพลาด').href = 'lesson.html?review=1';
+  } else if (review.length > 0) {
+    addText(box, 'div', '✓ วันนี้ทบทวนครบแล้ว');
+  }
 }
 
 function showStages(passed, next) {
@@ -70,5 +101,12 @@ updateHome();
 window.addEventListener('pageshow', event => {
   if (event.persisted) {
     showHome();
+  }
+});
+
+// เปิดหน้านี้ค้างไว้ข้ามวัน: กลับมาดูแล้วต้องเป็นของวันใหม่
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) {
+    showToday(loadHistory().answers);
   }
 });

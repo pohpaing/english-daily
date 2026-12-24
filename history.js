@@ -170,6 +170,21 @@ function dayOf(time) {
   return date.getFullYear() + '-' + month + '-' + day;
 }
 
+// เรียนต่อเนื่องกี่วัน นับถอยหลังจากวันนี้ ถ้าวันนี้ยังไม่ได้เรียนให้นับจากเมื่อวาน
+function countStreak(answers) {
+  const studied = new Set(answers.map(item => dayOf(item.time)));
+  const day = new Date();
+  if (!studied.has(dayOf(day))) {
+    day.setDate(day.getDate() - 1);
+  }
+  let count = 0;
+  while (studied.has(dayOf(day))) {
+    count = count + 1;
+    day.setDate(day.getDate() - 1);
+  }
+  return count;
+}
+
 // เลขบทจากรหัสข้อ เช่น '2-05r' คือบทที่ 2
 function lessonOf(id) {
   return Number(id.split('-')[0]);
