@@ -22,7 +22,7 @@ lessonData[19] = {
         { word: 'forest', meaning: 'ป่า' },
         { word: 'animal', meaning: 'สัตว์' },
         { word: 'plastic', meaning: 'พลาสติก' },
-        { word: 'plant', meaning: 'ปลูก' },
+        { word: 'plant', meaning: 'ปลูก (เอาต้นไม้ลงดิน)' },
         { word: 'reduce', meaning: 'ลด ทำให้น้อยลง' }
       ],
       questions: []
@@ -161,11 +161,21 @@ lessonData[19] = {
             'ยังทำอยู่: ประธาน + have, has + V3 + for + ระยะเวลา',
             'ยังทำอยู่: ประธาน + have, has + V3 + since + จุดเริ่ม'
           ]
+        },
+        {
+          heading: 'been คือช่อง 3 ของ am, is, are',
+          text: 'ไม่มีกริยาหลัก แค่บอกว่าเป็นอย่างไรหรืออยู่ที่ไหนมาจนถึงตอนนี้ ให้ใส่ been หลัง have, has',
+          points: [
+            'ตอนนี้: I *am* busy. (ฉันยุ่ง)',
+            'ตั้งแต่ตอนนั้นจนถึงตอนนี้: I *have been* busy *since* Monday. (ฉันยุ่งมาตั้งแต่วันจันทร์)',
+            'She *has been* here *for* 2 days. (เธออยู่ที่นี่มา 2 วันแล้ว)'
+          ]
         }
       ],
       vocab: [
         { word: 'for', meaning: 'เป็นเวลา' },
-        { word: 'since', meaning: 'ตั้งแต่' }
+        { word: 'since', meaning: 'ตั้งแต่' },
+        { word: 'been', meaning: 'เป็น อยู่ (ช่อง 3 ของ am, is, are)' }
       ],
       questions: [
         {
@@ -202,6 +212,24 @@ lessonData[19] = {
             choices: ['for', 'since'],
             correct: 'for',
             why: 'เพราะ 10 years คือนับว่านานเท่าไร จึงใช้ for ถ้าบอกปีที่เริ่มใช้ since เช่น He has worked in this team since 2016.'
+          }
+        },
+        {
+          id: '19-13',
+          rule: 'perf-been',
+          text: 'She has ___ sick since Monday.',
+          thai: 'เธอป่วยมาตั้งแต่วันจันทร์',
+          choices: ['was', 'been'],
+          correct: 'been',
+          why: 'เพราะประโยคนี้ไม่มีกริยาหลัก หลัง has จึงใช้ช่อง 3 คือ been ส่วน was เป็นช่อง 2 ใช้กับเรื่องที่จบไปแล้ว เช่น She was sick last week.',
+          retry: {
+            id: '19-13r',
+            rule: 'perf-been',
+            text: 'We have ___ at this hotel for 3 days.',
+            thai: 'พวกเราอยู่ที่โรงแรมนี้มา 3 วันแล้ว',
+            choices: ['been', 'were'],
+            correct: 'been',
+            why: 'เพราะประโยคนี้ไม่มีกริยาหลัก หลัง have จึงใช้ช่อง 3 คือ been ส่วน were เป็นช่อง 2 ใช้กับเรื่องที่จบไปแล้ว เช่น We were at this hotel last week.'
           }
         }
       ]
@@ -275,6 +303,10 @@ lessonData[19] = {
           text: 'เมืองนี้แต่งขึ้น อ่านแล้วแยกว่าอะไรจบไปแล้ว อะไรยังเป็นอยู่ (happy แปลว่า มีความสุข)',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'by the sea', meaning: 'ริมทะเล (by บอกว่าอยู่ติดกับอะไร)' },
+        { word: 'too', meaning: 'ด้วย เหมือนกัน (อยู่ท้ายประโยค)' }
       ],
       passage: `My father has lived in this city by the sea for 50 years. He has seen many storms. The summers are hotter now, and the beach is smaller.
 Last year people here planted 500 trees by the sea. They have reduced plastic too, so the beach is cleaner than last year.

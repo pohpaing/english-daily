@@ -19,7 +19,7 @@ lessonData[17] = {
         { word: 'tired', meaning: 'เหนื่อย' },
         { word: 'headache', meaning: 'อาการปวดหัว' },
         { word: 'hospital', meaning: 'โรงพยาบาล' },
-        { word: 'medicine', meaning: 'ยา' },
+        { word: 'medicine', meaning: 'ยา (กินยา ใช้ take medicine ไม่ใช่ eat)' },
         { word: 'exercise', meaning: 'ออกกำลังกาย' },
         { word: 'sleep', meaning: 'นอนหลับ' },
         { word: 'careful', meaning: 'ระมัดระวัง' },
@@ -287,6 +287,10 @@ lessonData[17] = {
           text: 'Nid ทำงานที่บ้านและเหนื่อยมาก อ่านแล้วตอบคำถาม ไม่ต้องแปลทุกคำ',
           points: []
         }
+      ],
+      vocab: [
+        { word: 'more', meaning: 'มากขึ้น เช่น sleep more (นอนให้มากขึ้น)' },
+        { word: 'a week', meaning: 'ต่อสัปดาห์ เช่น 3 days a week (สัปดาห์ละ 3 วัน)' }
       ],
       passage: `Nid works online at home. Last year she was always tired, and her headaches were bad. She worked hard, but she never exercised.
 In January she went to the hospital. The doctor talked clearly. "You are not sick, but you must sleep more."

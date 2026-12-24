@@ -105,7 +105,7 @@ lessonData[20] = {
       vocab: [
         { word: 'make, made, made', meaning: 'ทำ ผลิต' },
         { word: 'sell, sold, sold', meaning: 'ขาย' },
-        { word: 'grow, grew, grown', meaning: 'ปลูก' },
+        { word: 'grow, grew, grown', meaning: 'ปลูกและดูแลให้โต เช่น ข้าว กาแฟ (plant คือเอาลงดิน)' },
         { word: 'send, sent, sent', meaning: 'ส่ง' }
       ],
       questions: [
@@ -165,7 +165,7 @@ lessonData[20] = {
         }
       ],
       vocab: [
-        { word: 'by', meaning: 'โดย บอกว่าใครทำ' }
+        { word: 'by', meaning: 'โดย บอกว่าใครทำ (ต่างจาก by train โดยรถไฟ และ by the sea ริมทะเล)' }
       ],
       questions: [
         {

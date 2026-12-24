@@ -44,7 +44,8 @@ lessonData[18] = {
       vocab: [
         { word: 'and', meaning: 'และ' },
         { word: 'but', meaning: 'แต่' },
-        { word: 'or', meaning: 'หรือ' }
+        { word: 'or', meaning: 'หรือ' },
+        { word: 'by train', meaning: 'โดยรถไฟ (by บอกว่าเดินทางด้วยอะไร)' }
       ],
       questions: [
         {
@@ -214,7 +215,8 @@ lessonData[18] = {
           points: [
             '*If* she calls, I will help. (เธออาจไม่โทรมาก็ได้)',
             '*When* she calls, I will help. (รู้ว่าเธอโทรมาแน่ แค่รอเวลา)',
-            '*When* I was a child, I walked to school. (เกิดขึ้นแล้ว)'
+            '*When* I was a child, I walked to school. (เกิดขึ้นแล้ว)',
+            'ในบทนี้จะเจอ stay *home* แปลว่า อยู่บ้าน เหมือน stay *at home* ใช้ได้ทั้งคู่'
           ]
         },
         {

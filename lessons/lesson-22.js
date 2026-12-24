@@ -53,7 +53,8 @@ lessonData[22] = {
       ],
       vocab: [
         { word: 'have, had, had', meaning: 'มี' },
-        { word: 'would', meaning: 'จะ (เรื่องสมมติ)' }
+        { word: 'would', meaning: 'จะ (เรื่องสมมติ)' },
+        { word: 'near', meaning: 'ใกล้' }
       ],
       questions: [
         {
@@ -249,6 +250,7 @@ lessonData[22] = {
           points: [
             'เอาของเขามา ใช้ *borrow*: I *borrow* money *from* the bank. (ฉันยืมเงินจากธนาคาร)',
             'ให้คนอื่นยืม ใช้ *lend*: The bank *lends* me money. (ธนาคารให้ฉันยืมเงิน)',
+            'หลัง lend บอกคนที่ได้รับก่อน แล้วจึงบอกของ: lend + *me* + *money*',
             'enough อยู่หน้าสิ่งของ เช่น *enough* time แต่อยู่หลังคำบอกลักษณะ เช่น big *enough* (ใหญ่พอ)'
           ]
         }

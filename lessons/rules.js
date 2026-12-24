@@ -852,6 +852,13 @@ const rules = {
     wrong: 'I have worked here since 2 months.',
     right: 'I have worked here for 2 months.'
   },
+  'perf-been': {
+    lesson: 19,
+    name: 'been คือช่อง 3 ของ am, is, are',
+    detail: 'ไม่มีกริยาหลัก และเป็นมาจนถึงตอนนี้ ใช้ have been หรือ has been เช่น I have been busy since Monday.',
+    wrong: 'She has was sick since Monday.',
+    right: 'She has been sick since Monday.'
+  },
   'perf-not': {
     lesson: 19,
     name: "ยังไม่ได้ทำ ใช้ haven't, hasn't กับช่อง 3",
