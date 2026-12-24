@@ -36,7 +36,8 @@ lessonData[6] = {
           text: 'ภาษาไทยใส่ "ไหม" ไว้ท้ายประโยค ภาษาอังกฤษใส่ Do หรือ Does ไว้หน้าประโยค',
           points: [
             'I, you, we, they และหลายคน ใช้ *Do* เช่น *Do* you read the news?',
-            'he, she, it และคนเดียว สิ่งเดียว ใช้ *Does* เช่น *Does* she read the news?'
+            'he, she, it และคนเดียว สิ่งเดียว ใช้ *Does* เช่น *Does* she read the news?',
+            'Do ตรงนี้ไม่ได้แปลว่า "ทำ" แค่มาช่วยถาม เหมือนคำว่า "ไหม"'
           ],
           form: [
             'Do + I, you, we, they + V1?',

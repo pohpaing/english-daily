@@ -37,7 +37,7 @@ lessonData[9] = {
           points: [
             'สิ่งเดียว ใช้ *There is* เช่น *There is* a park in the city. (มีสวนในเมือง)',
             'หลายสิ่ง ใช้ *There are* เช่น *There are* 2 parks in the city.',
-            'อย่าขึ้นต้นด้วย Have เพราะ Have ไม่ได้ใช้บอกว่ามีอะไรอยู่ที่ไหน'
+            'อย่าขึ้นต้นด้วย Have เพราะ Have ไม่ได้ใช้บอกว่ามีอะไรอยู่ที่ไหน (have ใช้บอกว่าใครมีอะไร จะเรียนในตอนที่ 5)'
           ],
           form: [
             'There is + สิ่งเดียว',
@@ -190,11 +190,13 @@ lessonData[9] = {
           points: [
             "สิ่งเดียว: There *isn't a* park here. (ที่นี่ไม่มีสวน)",
             "หลายสิ่ง: There *aren't any* cars here. (ที่นี่ไม่มีรถเลย)",
-            'any ใช้กับหลายสิ่งในประโยคที่บอกว่าไม่มี ส่วน a ใช้กับสิ่งเดียว'
+            "นับไม่ได้: There *isn't any* water here. (ที่นี่ไม่มีน้ำ) ใช้ isn't เพราะนับไม่ได้ใช้ is เสมอ",
+            'any ใช้กับหลายสิ่งหรือสิ่งที่นับไม่ได้ในประโยคที่บอกว่าไม่มี ส่วน a ใช้กับสิ่งเดียว'
           ],
           form: [
             "There isn't + a, an + สิ่งเดียว",
-            "There aren't + any + หลายสิ่ง"
+            "There aren't + any + หลายสิ่ง",
+            "There isn't + any + สิ่งที่นับไม่ได้"
           ]
         }
       ],
@@ -215,6 +217,24 @@ lessonData[9] = {
             choices: ["isn't", "aren't"],
             correct: "aren't",
             why: "เพราะ seats คือหลายที่นั่ง จึงใช้ aren't ถ้าพูดถึงที่เดียวใช้ isn't เช่น There isn't a seat on the train."
+          }
+        },
+        {
+          id: '9-15',
+          rule: 'there-not',
+          text: 'There ___ any water in the box.',
+          thai: 'ในกล่องไม่มีน้ำเลย',
+          choices: ["isn't", "aren't"],
+          correct: "isn't",
+          why: "เพราะ water เป็นคำที่นับไม่ได้ จึงใช้ isn't แม้มี any ส่วนของที่นับได้หลายอย่างใช้ aren't เช่น There aren't any eggs in the box.",
+          retry: {
+            id: '9-15r',
+            rule: 'there-not',
+            text: 'There ___ any dust on my phone.',
+            thai: 'ไม่มีฝุ่นบนโทรศัพท์ของฉันเลย',
+            choices: ["aren't", "isn't"],
+            correct: "isn't",
+            why: "เพราะ dust เป็นคำที่นับไม่ได้ จึงใช้ isn't แม้มี any ส่วนของที่นับได้หลายอย่างใช้ aren't เช่น There aren't any photos on my phone."
           }
         },
         {
@@ -290,6 +310,82 @@ lessonData[9] = {
             choices: ['do', 'are'],
             correct: 'are',
             why: 'เพราะถามด้วย Are จึงตอบด้วย are ถ้าถามด้วย Do จึงตอบ do เช่น Do they use masks? Yes, they do.'
+          }
+        }
+      ]
+    },
+
+    {
+      name: 'ตอนที่ 5',
+      teach: [
+        {
+          heading: 'บอกว่า "ใครมีอะไร"',
+          text: 'ถ้าบอกว่าใครเป็นเจ้าของ ให้ขึ้นต้นด้วยคนนั้น แล้วตามด้วย have หรือ has',
+          points: [
+            'I *have* a car. (ฉันมีรถ)',
+            'She *has* a car. (เธอมีรถ) have เป็นคำพิเศษ เปลี่ยนเป็น has ไม่ใช้ haves',
+            "ไม่มี: He *doesn't have* a car. หลัง doesn't กลับเป็น have เหมือนบทที่ 5",
+            'เทียบกัน: *There is* a car here. (ที่นี่มีรถ) บอกว่ามีอะไรอยู่ที่ไหน ไม่ได้บอกว่าเป็นของใคร'
+          ],
+          form: [
+            'I, you, we, they + have + สิ่งของ',
+            'he, she, it + has + สิ่งของ'
+          ]
+        }
+      ],
+      questions: [
+        {
+          id: '9-16',
+          rule: 'have-has',
+          text: 'My sister ___ a car.',
+          thai: 'พี่สาวหรือน้องสาวของฉันมีรถ',
+          choices: ['have', 'has'],
+          correct: 'has',
+          why: 'เพราะ My sister คือคนเดียว จึงใช้ has ส่วน I, you, we, they ใช้ have เช่น I have a car.',
+          retry: {
+            id: '9-16r',
+            rule: 'have-has',
+            text: 'They ___ 2 masks.',
+            thai: 'พวกเขามีหน้ากาก 2 ชิ้น',
+            choices: ['have', 'has'],
+            correct: 'have',
+            why: 'เพราะ They คือหลายคน จึงใช้ have ส่วนคนเดียวใช้ has เช่น He has 2 masks.'
+          }
+        },
+        {
+          id: '9-17',
+          rule: 'have-has',
+          text: "He doesn't ___ a ticket.",
+          thai: 'เขาไม่มีตั๋ว',
+          choices: ['has', 'have'],
+          correct: 'have',
+          why: "เพราะหลัง doesn't กริยาเป็นรูปเดิม จึงใช้ have ถ้าไม่มี doesn't จึงใช้ has เช่น He has a ticket.",
+          retry: {
+            id: '9-17r',
+            rule: 'have-has',
+            text: 'Does she ___ a mask?',
+            thai: 'เธอมีหน้ากากไหม',
+            choices: ['have', 'has'],
+            correct: 'have',
+            why: 'เพราะมี Does แล้ว กริยาเป็นรูปเดิม จึงใช้ have ถ้าไม่มี Does จึงใช้ has เช่น She has a mask.'
+          }
+        },
+        {
+          id: '9-18',
+          rule: 'have-there',
+          text: 'ประโยคไหนแปลว่า "ฉันมีรถ"',
+          thai: 'ฉันมีรถ',
+          choices: ['There is a car.', 'I have a car.'],
+          correct: 'I have a car.',
+          why: 'เพราะบอกว่าใครเป็นเจ้าของ จึงขึ้นต้นด้วย I แล้วตามด้วย have ส่วน There is a car. บอกแค่ว่ามีรถอยู่ ไม่รู้ว่าของใคร',
+          retry: {
+            id: '9-18r',
+            rule: 'have-there',
+            text: 'ประโยคไหนแปลว่า "ในเมืองมีสวน"',
+            thai: 'ในเมืองมีสวน',
+            choices: ['There is a park in the city.', 'I have a park in the city.'],
+            correct: 'There is a park in the city.',
+            why: 'เพราะบอกว่ามีอะไรอยู่ที่ไหน จึงใช้ There is ส่วน I have a park in the city. แปลว่าฉันเป็นเจ้าของสวน'
           }
         }
       ]

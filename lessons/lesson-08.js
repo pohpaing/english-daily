@@ -153,6 +153,28 @@ lessonData[8] = {
     },
 
     {
+      name: 'ชื่อเดือน',
+      teach: [
+        { heading: 'ชื่อเดือน 12 เดือน', text: 'กดที่คำเพื่อฟังเสียง ไม่ต้องจำให้หมดทีเดียว ตัวแรกเขียนตัวใหญ่เสมอ', points: [] }
+      ],
+      vocab: [
+        { word: 'January', meaning: 'เดือนมกราคม' },
+        { word: 'February', meaning: 'เดือนกุมภาพันธ์' },
+        { word: 'March', meaning: 'เดือนมีนาคม' },
+        { word: 'April', meaning: 'เดือนเมษายน' },
+        { word: 'May', meaning: 'เดือนพฤษภาคม' },
+        { word: 'June', meaning: 'เดือนมิถุนายน' },
+        { word: 'July', meaning: 'เดือนกรกฎาคม' },
+        { word: 'August', meaning: 'เดือนสิงหาคม' },
+        { word: 'September', meaning: 'เดือนกันยายน' },
+        { word: 'October', meaning: 'เดือนตุลาคม' },
+        { word: 'November', meaning: 'เดือนพฤศจิกายน' },
+        { word: 'December', meaning: 'เดือนธันวาคม' }
+      ],
+      questions: []
+    },
+
+    {
       name: 'ตอนที่ 3',
       teach: [
         {

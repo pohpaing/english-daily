@@ -37,7 +37,8 @@ lessonData[10] = {
           points: [
             'I *am* read*ing* now. (ตอนนี้ฉันกำลังอ่าน)',
             'She *is* call*ing* the bank. (เธอกำลังโทรหาธนาคาร)',
-            'They *are* buy*ing* tickets. (พวกเขากำลังซื้อตั๋ว)'
+            'They *are* buy*ing* tickets. (พวกเขากำลังซื้อตั๋ว)',
+            "คนมักพูดย่อ เช่น I am เป็น *I'm*, she is เป็น *she's*, they are เป็น *they're* ความหมายเหมือนเดิม"
           ],
           form: [
             'ประธาน + am, is, are + Ving'

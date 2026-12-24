@@ -37,7 +37,8 @@ lessonData[5] = {
           points: [
             "I, you, we, they และหลายคน ใช้ *don't* เช่น I *don't* send money.",
             "he, she, it และคนเดียว สิ่งเดียว ใช้ *doesn't* เช่น She *doesn't* send money.",
-            "don't ย่อมาจาก do not ส่วน doesn't ย่อมาจาก does not"
+            "don't ย่อมาจาก do not ส่วน doesn't ย่อมาจาก does not",
+            'do ตรงนี้ไม่ได้แปลว่า "ทำ" เหมือนในบทที่ 1 แค่มาช่วยบอกว่าไม่ คำที่บอกว่าทำอะไรคือกริยาข้างหลัง'
           ],
           form: [
             "I, you, we, they + don't + V1",

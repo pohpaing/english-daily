@@ -36,7 +36,7 @@ lessonData[7] = {
           text: 'ทุกประธานใช้ can เหมือนกัน ไม่มี cans',
           points: [
             'หลัง can กริยาเป็นรูปเดิม ไม่เติม s เช่น She *can use* this app.',
-            "ทำไม่ได้ ใช้ can't เช่น He *can't* use this app.",
+            "ทำไม่ได้ ใช้ can't เช่น He *can't* use this app. (can't ย่อมาจาก cannot)",
             'เป็นกฎเดียวกับ do และ does ในบทที่ 6 คือมีกริยาช่วยแล้ว กริยาหลักใช้รูปเดิม ส่วน must ในตอนที่ 2 ก็เหมือนกัน'
           ],
           form: [
@@ -244,6 +244,78 @@ lessonData[7] = {
             choices: ['does', 'can'],
             correct: 'can',
             why: 'เพราะถามด้วย Can จึงตอบด้วย can ถ้าถามด้วย Does จึงตอบ does เช่น Does he lock the phone? Yes, he does.'
+          }
+        }
+      ]
+    },
+
+    {
+      name: 'ตอนที่ 4',
+      teach: [
+        {
+          heading: 'ใครทำ และทำกับใคร',
+          text: 'คำเรียกคนมี 2 แบบ อยู่หน้ากริยาเป็นคนทำ อยู่หลังกริยาเป็นคนที่ถูกทำด้วย ภาษาไทยใช้คำเดิม แต่ภาษาอังกฤษเปลี่ยนคำ',
+          points: [
+            'I เป็น *me*, he เป็น *him*, she เป็น *her*, we เป็น *us*, they เป็น *them*',
+            'you กับ it ใช้คำเดิมทั้ง 2 ที่',
+            '*He* can call *me*. (เขาโทรหาฉันได้) กับ *I* can call *him*. (ฉันโทรหาเขาได้)',
+            'หลังคำว่า to ก็ใช้แบบหลังกริยา เช่น Send the code to *me*. (ส่งรหัสมาให้ฉัน)'
+          ],
+          form: [
+            'คนทำ: I, he, she, we, they + กริยา',
+            'คนที่ถูกทำด้วย: กริยา + me, him, her, us, them'
+          ]
+        }
+      ],
+      questions: [
+        {
+          id: '7-14',
+          rule: 'object-word',
+          text: 'แม่โทรหาฉันได้: My mother can call ___.',
+          choices: ['I', 'me'],
+          correct: 'me',
+          why: 'เพราะอยู่หลังกริยา call คือคนที่ถูกโทรหา จึงใช้ me ส่วน I ใช้เป็นคนทำ เช่น I can call my mother.',
+          retry: {
+            id: '7-14r',
+            rule: 'object-word',
+            text: "เราโทรหาพวกเขาไม่ได้: We can't call ___.",
+            choices: ['them', 'they'],
+            correct: 'them',
+            why: "เพราะอยู่หลังกริยา call คือคนที่ถูกโทรหา จึงใช้ them ส่วน they ใช้เป็นคนทำ เช่น They can't call us."
+          }
+        },
+        {
+          id: '7-15',
+          rule: 'object-word',
+          text: "อย่าส่งรหัสให้เขา (ผู้ชาย): Don't send the code to ___.",
+          choices: ['him', 'he'],
+          correct: 'him',
+          why: 'เพราะอยู่หลัง to คือคนที่ได้รับ จึงใช้ him ส่วน he ใช้เป็นคนทำ เช่น He sends the code.',
+          retry: {
+            id: '7-15r',
+            rule: 'object-word',
+            text: 'คุณส่งรูปให้เธอ (ผู้หญิง) ได้: You can send the photo to ___.',
+            choices: ['she', 'her'],
+            correct: 'her',
+            why: 'เพราะอยู่หลัง to คือคนที่ได้รับ จึงใช้ her ส่วน she ใช้เป็นคนทำ เช่น She can send the photo.'
+          }
+        },
+        {
+          id: '7-16',
+          rule: 'object-word',
+          text: "___ can't see us.",
+          thai: 'พวกเขาเห็นเราไม่ได้',
+          choices: ['Them', 'They'],
+          correct: 'They',
+          why: "เพราะอยู่หน้ากริยา คือคนทำ จึงใช้ They ส่วน them อยู่หลังกริยา เช่น We can't see them. (เราเห็นพวกเขาไม่ได้)",
+          retry: {
+            id: '7-16r',
+            rule: 'object-word',
+            text: '___ must change the password.',
+            thai: 'เขาต้องเปลี่ยนรหัสผ่าน',
+            choices: ['He', 'Him'],
+            correct: 'He',
+            why: 'เพราะอยู่หน้ากริยา คือคนทำ จึงใช้ He ส่วน him อยู่หลังกริยา เช่น You must call him. (คุณต้องโทรหาเขา)'
           }
         }
       ]

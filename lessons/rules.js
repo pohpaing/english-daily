@@ -266,6 +266,13 @@ const rules = {
     name: 'ฟังว่า must หรือ must not',
     detail: 'ถ้ามี not คือห้ามทำ เช่น You must not share this photo. ถ้าไม่มี not คือต้องทำ'
   },
+  'object-word': {
+    lesson: 7,
+    name: 'หลังกริยาใช้ me, him, her, us, them',
+    detail: 'หน้ากริยาคือคนทำ ใช้ I, he, she, we, they หลังกริยาหรือหลัง to คือคนที่ถูกทำด้วย เช่น He can call me. กับ I can call him.',
+    wrong: 'My mother can call I.',
+    right: 'My mother can call me.'
+  },
 
   // บทที่ 8
   'place-in-on': {
@@ -355,6 +362,18 @@ const rules = {
     lesson: 9,
     name: 'ฟังว่ามีอะไร และมีหรือไม่มี',
     detail: "ถ้าได้ยิน isn't หรือ aren't คือไม่มี เช่น There isn't a hotel here. แล้วฟังต่อว่าพูดถึงอะไร"
+  },
+  'have-has': {
+    lesson: 9,
+    name: 'he, she, it ใช้ has นอกนั้นใช้ have',
+    detail: "เช่น I have a car. กับ She has a car. แต่หลัง do, does, don't, doesn't ใช้ have เสมอ เช่น She doesn't have a car.",
+    wrong: 'She have a car.',
+    right: 'She has a car.'
+  },
+  'have-there': {
+    lesson: 9,
+    name: 'ใครมีอะไรใช้ have อะไรอยู่ที่ไหนใช้ There is',
+    detail: 'I have a car. คือฉันเป็นเจ้าของรถ ส่วน There is a car here. คือมีรถอยู่ที่นี่ ไม่ได้บอกว่าเป็นของใคร'
   },
 
   // บทที่ 10
