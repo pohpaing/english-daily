@@ -357,6 +357,207 @@ lessonData[24] = {
     },
 
     {
+      name: 'ตอนที่ 6',
+      teach: [
+        {
+          heading: 'ตอนนั้นกำลังทำ',
+          text: 'บทที่ 10 ใช้ am, is, are กับกริยาเติม ing เล่าสิ่งที่กำลังทำตอนนี้ ถ้าเป็นตอนนั้นในอดีต เปลี่ยน am, is เป็น was และ are เป็น were',
+          points: [
+            'ตอนนี้: I *am cooking*. (ฉันกำลังทำอาหาร)',
+            "ตอนนั้น: I *was cooking* at 6 o'clock yesterday. (เมื่อวานตอน 6 โมงเย็น ฉันกำลังทำอาหาร)",
+            'มีเรื่องแทรก: I *was cooking* when he *called*. (ฉันกำลังทำอาหารอยู่ ตอนที่เขาโทรมา)'
+          ],
+          form: [
+            'ตอนนั้นกำลังทำ: ประธาน + was, were + Ving',
+            'มีเรื่องแทรก: ประธาน + was, were + Ving + when + ประธาน + V2'
+          ]
+        },
+        {
+          heading: 'เคล็ดลับ: เรื่องยาวกับเรื่องสั้น',
+          text: 'เรื่องที่ทำค้างอยู่เป็นเรื่องยาว ใช้ was, were กับ ing ส่วนเรื่องที่แทรกเข้ามาเป็นเรื่องสั้น ใช้กริยาช่อง 2',
+          points: [
+            'เล่าคำพูดคนอื่นก็ถอยแบบนี้ เช่น Ben: "I *am* waiting." เล่าต่อ: Ben said that he *was* waiting.'
+          ]
+        }
+      ],
+      questions: [
+        {
+          id: '24-16',
+          rule: 'past-ing',
+          text: 'I was ___ when he called.',
+          thai: 'ฉันกำลังทำอาหารอยู่ ตอนที่เขาโทรมา',
+          choices: ['cook', 'cooking'],
+          correct: 'cooking',
+          why: 'เพราะทำค้างอยู่ตอนนั้น จึงใช้ was กับกริยาเติม ing ถ้าทำเสร็จไปแล้วใช้กริยาช่อง 2 เช่น I cooked rice yesterday.',
+          retry: {
+            id: '24-16r',
+            rule: 'past-ing',
+            text: 'They were ___ TV when the storm started.',
+            thai: 'พวกเขากำลังดูทีวีอยู่ ตอนที่พายุเริ่ม',
+            choices: ['watching', 'watched'],
+            correct: 'watching',
+            why: 'เพราะทำค้างอยู่ตอนนั้น จึงใช้ were กับกริยาเติม ing ถ้าทำเสร็จไปแล้วใช้กริยาช่อง 2 เช่น They watched TV last night.'
+          }
+        },
+        {
+          id: '24-17',
+          rule: 'past-ing',
+          text: 'We ___ sleeping when the earthquake happened.',
+          thai: 'พวกเรากำลังนอนอยู่ ตอนที่แผ่นดินไหวเกิดขึ้น',
+          choices: ['were', 'was'],
+          correct: 'were',
+          why: 'เพราะ We คือหลายคน จึงใช้ were ถ้าคนเดียวใช้ was เช่น He was sleeping.',
+          retry: {
+            id: '24-17r',
+            rule: 'past-ing',
+            text: 'She ___ driving when I called her last night.',
+            thai: 'เธอกำลังขับรถอยู่ ตอนที่ฉันโทรหาเมื่อคืน',
+            choices: ['is', 'was'],
+            correct: 'was',
+            why: 'เพราะ last night คือผ่านไปแล้ว จึงใช้ was ถ้ากำลังขับตอนนี้ใช้ is เช่น She is driving now.'
+          }
+        },
+        {
+          id: '24-18',
+          rule: 'past-ing-when',
+          text: 'I was reading when she ___ home.',
+          thai: 'ฉันกำลังอ่านหนังสืออยู่ ตอนที่เธอกลับถึงบ้าน',
+          choices: ['comes', 'came'],
+          correct: 'came',
+          why: "เพราะเป็นเรื่องที่แทรกเข้ามาในอดีต จึงใช้กริยาช่อง 2 คือ came ถ้าเป็นประจำใช้ comes เช่น She comes home at 6 o'clock every day.",
+          retry: {
+            id: '24-18r',
+            rule: 'past-ing-when',
+            text: 'We were eating when the bus ___.',
+            thai: 'พวกเรากำลังกินข้าวอยู่ ตอนที่รถเมล์มาถึง',
+            choices: ['arrived', 'arrives'],
+            correct: 'arrived',
+            why: "เพราะเป็นเรื่องที่แทรกเข้ามาในอดีต จึงใช้กริยาช่อง 2 คือ arrived ถ้าเป็นประจำใช้ arrives เช่น The bus arrives at 8 o'clock every day."
+          }
+        },
+        {
+          id: '24-19',
+          rule: 'rep-back',
+          text: 'Ben: "I am waiting." เล่าต่อ: Ben said that he ___ waiting at the station last night.',
+          thai: 'Ben บอกว่าเมื่อคืนเขากำลังรออยู่ที่สถานี',
+          choices: ['was', 'is'],
+          correct: 'was',
+          why: 'เพราะเล่าคำพูดที่ผ่านไปแล้ว am จึงถอยเป็น was ถ้าใช้ says ไม่ต้องถอย เช่น Ben says that he is waiting.',
+          retry: {
+            id: '24-19r',
+            rule: 'rep-back',
+            text: 'พวกเขา: "We are working." เล่าต่อ: They said that they ___ working last night.',
+            thai: 'พวกเขาบอกว่าเมื่อคืนพวกเขากำลังทำงานอยู่',
+            choices: ['are', 'were'],
+            correct: 'were',
+            why: 'เพราะเล่าคำพูดที่ผ่านไปแล้ว are จึงถอยเป็น were ถ้าใช้ say ไม่ต้องถอย เช่น They say that they are working.'
+          }
+        }
+      ]
+    },
+
+    {
+      name: 'ตอนที่ 7',
+      teach: [
+        {
+          heading: 'เกิดก่อนอีกเรื่องในอดีต',
+          text: 'เล่าอดีต 2 เรื่องที่เกิดไม่พร้อมกัน เรื่องที่เกิดก่อนใช้ had กับกริยาช่อง 3 จะได้รู้ว่าอะไรเกิดก่อน',
+          points: [
+            'When I arrived, the train *had left*. (ตอนฉันมาถึง รถไฟออกไปก่อนแล้ว) ฉันไม่ทันรถไฟ',
+            'When I arrived, the train *left*. (พอฉันมาถึง รถไฟก็ออก) ฉันมาถึงก่อน แล้วรถไฟจึงออก',
+            'had ใช้เหมือนกันทุกประธาน เช่น She *had* eaten. / They *had* eaten.'
+          ],
+          form: [
+            'เกิดก่อน: ประธาน + had + V3',
+            'เกิดทีหลัง: ประธาน + V2'
+          ]
+        },
+        {
+          heading: 'เคล็ดลับ: ใส่เลข 1 กับ 2',
+          text: 'เขียนเลข 1 บนเรื่องที่เกิดก่อน และเลข 2 บนเรื่องที่เกิดทีหลัง เลข 1 ใช้ *had กับกริยาช่อง 3*',
+          points: [
+            'เล่าคำพูดคนอื่น have, has ก็ถอยเป็น had เช่น Ben: "I *have* finished." เล่าต่อ: Ben said that he *had* finished.'
+          ],
+          verbs: true
+        }
+      ],
+      questions: [
+        {
+          id: '24-20',
+          rule: 'had-v3',
+          text: 'She had ___ home when I called.',
+          thai: 'ตอนที่ฉันโทรไป เธอกลับบ้านไปแล้ว',
+          choices: ['went', 'gone'],
+          correct: 'gone',
+          why: "เพราะหลัง had ใช้กริยาช่อง 3 คือ gone ส่วน went เป็นช่อง 2 ใช้โดยไม่มี had เช่น She went home at 6 o'clock.",
+          retry: {
+            id: '24-20r',
+            rule: 'had-v3',
+            text: 'They had ___ when we arrived.',
+            thai: 'ตอนที่พวกเราไปถึง พวกเขากินข้าวไปแล้ว',
+            choices: ['eaten', 'ate'],
+            correct: 'eaten',
+            why: 'เพราะหลัง had ใช้กริยาช่อง 3 คือ eaten ส่วน ate เป็นช่อง 2 ใช้โดยไม่มี had เช่น They ate at home yesterday.'
+          }
+        },
+        {
+          id: '24-21',
+          rule: 'had-first',
+          text: 'When I arrived, the bus had left. ฉันได้ขึ้นรถคันนั้นไหม',
+          thai: 'ตอนฉันมาถึง รถเมล์ออกไปแล้ว',
+          choices: ['ไม่ได้ขึ้น', 'ได้ขึ้น'],
+          correct: 'ไม่ได้ขึ้น',
+          why: 'เพราะ had left คือเกิดก่อน รถออกไปก่อนฉันมาถึง ถ้าฉันมาถึงก่อนจะเป็น When I arrived, the bus left.',
+          retry: {
+            id: '24-21r',
+            rule: 'had-first',
+            text: 'When he came home, his mother had cooked. ตอนเขาถึงบ้าน แม่ทำอาหารเสร็จหรือยัง',
+            thai: 'ตอนเขากลับถึงบ้าน แม่ทำอาหารเสร็จแล้ว',
+            choices: ['ยังไม่เสร็จ', 'เสร็จแล้ว'],
+            correct: 'เสร็จแล้ว',
+            why: 'เพราะ had cooked คือเกิดก่อน แม่ทำเสร็จก่อนเขาถึงบ้าน ถ้ากำลังทำอยู่จะเป็น his mother was cooking'
+          }
+        },
+        {
+          id: '24-22',
+          rule: 'had-first',
+          text: 'The shop ___ closed when I arrived yesterday.',
+          thai: 'ตอนที่ฉันไปถึงเมื่อวาน ร้านปิดไปแล้ว',
+          choices: ['has', 'had'],
+          correct: 'had',
+          why: 'เพราะร้านปิดก่อนฉันไปถึง และเป็นเรื่องของเมื่อวาน จึงใช้ had ถ้าพูดถึงตอนนี้ใช้ has เช่น The shop has closed.',
+          retry: {
+            id: '24-22r',
+            rule: 'had-first',
+            text: 'The match ___ finished when we arrived last night.',
+            thai: 'ตอนที่พวกเราไปถึงเมื่อคืน การแข่งขันจบไปแล้ว',
+            choices: ['had', 'has'],
+            correct: 'had',
+            why: 'เพราะการแข่งขันจบก่อนพวกเราไปถึง และเป็นเรื่องของเมื่อคืน จึงใช้ had ถ้าพูดถึงตอนนี้ใช้ has เช่น The match has finished.'
+          }
+        },
+        {
+          id: '24-23',
+          rule: 'rep-had',
+          text: 'พี่ชาย: "I have finished." เล่าต่อ: Last night my brother said that he ___ finished.',
+          thai: 'เมื่อคืนพี่ชายบอกว่าเขาทำเสร็จแล้ว',
+          choices: ['had', 'has'],
+          correct: 'had',
+          why: 'เพราะเล่าคำพูดที่ผ่านไปแล้ว have จึงถอยเป็น had ถ้าใช้ says ไม่ต้องถอย เช่น He says that he has finished.',
+          retry: {
+            id: '24-23r',
+            rule: 'rep-had',
+            text: 'พวกเขา: "We have seen the news." เล่าต่อ: Last night they said that they ___ seen the news.',
+            thai: 'เมื่อคืนพวกเขาบอกว่าเห็นข่าวแล้ว',
+            choices: ['have', 'had'],
+            correct: 'had',
+            why: 'เพราะเล่าคำพูดที่ผ่านไปแล้ว have จึงถอยเป็น had ถ้าใช้ say ไม่ต้องถอย เช่น They say that they have seen the news.'
+          }
+        }
+      ]
+    },
+
+    {
       name: 'อ่าน',
       teach: [
         {

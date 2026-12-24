@@ -299,6 +299,112 @@ lessonData[22] = {
     },
 
     {
+      name: 'ตอนที่ 5',
+      teach: [
+        {
+          heading: 'ควร และอาจจะ',
+          text: 'should แปลว่า "ควร" ใช้แนะนำ ส่วน might แปลว่า "อาจจะ" ใช้กับเรื่องที่ยังไม่แน่',
+          points: [
+            'You *should* rest. (คุณควรพัก)',
+            "You *shouldn't* work today. (วันนี้คุณไม่ควรทำงาน)",
+            'He *might* come tonight. (คืนนี้เขาอาจจะมา)',
+            'ใช้เหมือนกันทุกประธาน และกริยาข้างหลังไม่เติม s เหมือน can กับ will'
+          ],
+          form: [
+            "ควร: ประธาน + should, shouldn't + V1",
+            'อาจจะ: ประธาน + might, might not + V1'
+          ]
+        },
+        {
+          heading: 'เคล็ดลับ: ถามว่า "แน่แค่ไหน"',
+          text: 'แน่ใจว่าจะเกิดใช้ *will* ยังไม่แน่ใช้ *might* ถ้าอยากแนะนำใช้ *should*',
+          points: [
+            'may ก็แปลว่า "อาจจะ" เหมือน might เว็บนี้จึงไม่ให้เลือกระหว่างสองคำนี้'
+          ]
+        }
+      ],
+      vocab: [
+        { word: 'should', meaning: 'ควร' },
+        { word: 'might', meaning: 'อาจจะ' },
+        { word: 'rest', meaning: 'พัก พักผ่อน' }
+      ],
+      questions: [
+        {
+          id: '22-14',
+          rule: 'should-might',
+          text: 'แนะนำเพื่อนที่ป่วย: You ___ see a doctor.',
+          thai: 'คุณควรไปหาหมอ',
+          choices: ['might', 'should'],
+          correct: 'should',
+          why: 'เพราะเป็นคำแนะนำ จึงใช้ should ถ้ายังไม่แน่ว่าจะไปใช้ might เช่น I might see a doctor tomorrow.',
+          retry: {
+            id: '22-14r',
+            rule: 'should-might',
+            text: 'แนะนำเพื่อนที่อยากซื้อบ้าน: You ___ save money every month.',
+            thai: 'คุณควรเก็บเงินทุกเดือน',
+            choices: ['should', 'might'],
+            correct: 'should',
+            why: 'เพราะเป็นคำแนะนำ จึงใช้ should ถ้ายังไม่แน่ใช้ might เช่น I might save money this month.'
+          }
+        },
+        {
+          id: '22-15',
+          rule: 'should-might',
+          text: 'ฝนอาจตกหรือไม่ตกก็ได้: It ___ rain tonight.',
+          thai: 'คืนนี้ฝนอาจจะตก',
+          choices: ['might', 'should'],
+          correct: 'might',
+          why: 'เพราะยังไม่แน่ จึงใช้ might ส่วน should ใช้แนะนำ เช่น You should stay home tonight.',
+          retry: {
+            id: '22-15r',
+            rule: 'should-might',
+            text: 'ฉันยังไม่ได้ตัดสินใจ: I ___ buy a new phone.',
+            thai: 'ฉันอาจจะซื้อโทรศัพท์ใหม่',
+            choices: ['will', 'might'],
+            correct: 'might',
+            why: 'เพราะยังไม่ได้ตัดสินใจ จึงใช้ might ถ้าแน่ใจแล้วใช้ will เช่น I will buy a new phone tomorrow.'
+          }
+        },
+        {
+          id: '22-16',
+          rule: 'should-base',
+          text: 'She should ___ more.',
+          thai: 'เธอควรนอนให้มากขึ้น',
+          choices: ['sleeps', 'sleep'],
+          correct: 'sleep',
+          why: 'เพราะหลัง should ใช้รูปเดิม ไม่เติม s ถ้าไม่มี should จึงเติม เช่น She sleeps well every night.',
+          retry: {
+            id: '22-16r',
+            rule: 'should-base',
+            text: 'He might ___ late.',
+            thai: 'เขาอาจจะมาสาย',
+            choices: ['be', 'is'],
+            correct: 'be',
+            why: 'เพราะหลัง might ใช้รูปเดิม และรูปเดิมของ is คือ be ถ้าไม่มี might ใช้ is เช่น He is late today.'
+          }
+        },
+        {
+          id: '22-17',
+          rule: 'should-not',
+          text: 'แนะนำเพื่อน: You ___ click this link. It is a scam.',
+          thai: 'คุณไม่ควรกดลิงก์นี้ มันเป็นมิจฉาชีพ',
+          choices: ["shouldn't", 'should'],
+          correct: "shouldn't",
+          why: 'เพราะเป็นมิจฉาชีพ จึงแนะนำว่าไม่ควร ถ้าควรทำใช้ should เช่น You should change your password.',
+          retry: {
+            id: '22-17r',
+            rule: 'should-not',
+            text: 'แนะนำเพื่อนที่มีหนี้เยอะ: You ___ borrow more money.',
+            thai: 'คุณไม่ควรยืมเงินเพิ่ม',
+            choices: ['should', "shouldn't"],
+            correct: "shouldn't",
+            why: 'เพราะมีหนี้เยอะแล้ว จึงแนะนำว่าไม่ควร ถ้าควรทำใช้ should เช่น You should pay the debt first.'
+          }
+        }
+      ]
+    },
+
+    {
       name: 'อ่าน',
       teach: [
         {

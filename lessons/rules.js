@@ -1051,6 +1051,25 @@ const rules = {
     wrong: 'I have time enough. It is enough big.',
     right: 'I have enough time. It is big enough.'
   },
+  'should-might': {
+    lesson: 22,
+    name: 'should ควร, might อาจจะ',
+    detail: 'แนะนำใช้ should ยังไม่แน่ใช้ might ส่วนแน่ใจแล้วใช้ will'
+  },
+  'should-base': {
+    lesson: 22,
+    name: 'หลัง should, might ใช้กริยาช่อง 1',
+    detail: 'ไม่เติม s แม้ประธานเป็น he, she, it เหมือนหลัง can และ will',
+    wrong: 'She should sleeps more.',
+    right: 'She should sleep more.'
+  },
+  'should-not': {
+    lesson: 22,
+    name: "ไม่ควร ใช้ shouldn't",
+    detail: "เช่น You shouldn't click this link. ส่วน might ใช้ might not",
+    wrong: "You don't should work today.",
+    right: "You shouldn't work today."
+  },
   'listen-would': {
     lesson: 22,
     name: 'ฟัง would แล้วรู้ว่าแค่สมมติ',
@@ -1165,6 +1184,39 @@ const rules = {
     detail: `Don't กลายเป็น not to ทั้งก้อน เช่น "Don't wait." เล่าว่า He told me not to wait.`,
     wrong: "He told me don't wait.",
     right: 'He told me not to wait.'
+  },
+  'past-ing': {
+    lesson: 24,
+    name: 'ตอนนั้นกำลังทำ ใช้ was, were กับ ing',
+    detail: 'เปลี่ยน am, is เป็น was และ are เป็น were เช่น I was cooking when he called.',
+    wrong: 'I was cook when he called.',
+    right: 'I was cooking when he called.'
+  },
+  'past-ing-when': {
+    lesson: 24,
+    name: 'เรื่องที่แทรกเข้ามา ใช้กริยาช่อง 2',
+    detail: 'เรื่องยาวที่ทำค้างอยู่ใช้ was, were กับ ing ส่วนเรื่องสั้นที่แทรกใช้กริยาช่อง 2',
+    wrong: 'I was reading when she comes home.',
+    right: 'I was reading when she came home.'
+  },
+  'had-v3': {
+    lesson: 24,
+    name: 'หลัง had ใช้กริยาช่อง 3',
+    detail: 'ใช้เหมือนกันทุกประธาน เช่น She had gone home when I called.',
+    wrong: 'She had went home.',
+    right: 'She had gone home.'
+  },
+  'had-first': {
+    lesson: 24,
+    name: 'อดีต 2 เรื่อง เรื่องที่เกิดก่อนใช้ had',
+    detail: 'เช่น When I arrived, the train had left. คือรถไฟออกไปก่อนฉันมาถึง',
+    wrong: 'The shop has closed when I arrived yesterday.',
+    right: 'The shop had closed when I arrived yesterday.'
+  },
+  'rep-had': {
+    lesson: 24,
+    name: 'เล่าคำพูด have, has เป็น had',
+    detail: 'เช่น "I have finished." เล่าว่า Ben said that he had finished.'
   },
   'listen-who-said': {
     lesson: 24,
