@@ -25,6 +25,9 @@ function openTab(name) {
 
 // จดไว้ว่าโจทย์แต่ละข้ออยู่ตอนไหน
 function readLessons() {
+  for (const question of dailyList) {
+    places[question.id] = { question: question, part: 'Daily Quiz' };
+  }
   for (const lesson of Object.values(lessonData)) {
     for (const part of lesson.parts) {
       for (const question of part.questions) {
@@ -161,7 +164,8 @@ function showMistakes() {
 }
 
 function showLastWrong(block, wrong) {
-  const place = places[wrong.id];
+  // Daily Quiz ที่หยิบจากบทเรียน เช่น d-7-14 คือข้อ 7-14
+  const place = places[wrong.id] || places[wrong.id.replace(dailyStart, '')];
   if (!place) {
     return; // โจทย์ข้อนี้ถูกลบไปแล้ว
   }
@@ -197,7 +201,9 @@ function showDays() {
     const day = getDay(item.time);
     day.answers.push(item);
     let name = 'ทบทวน';
-    if (item.kind !== 'review' && places[item.id]) {
+    if (isDaily(item)) {
+      name = 'Daily Quiz';
+    } else if (item.kind !== 'review' && places[item.id]) {
       name = 'บทที่ ' + lessonOf(item.id) + ' ' + places[item.id].part;
     }
     if (!day.parts.includes(name)) {

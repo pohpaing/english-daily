@@ -1,4 +1,5 @@
-// หน้าแรก: แสดงบทเรียนแยกตามช่วง บทที่ผ่านแล้ว และปุ่มเรียนต่อ
+// หน้าแรก: สรุปของวันนี้ ปุ่มเรียนต่อ การ์ดบทเรียนแยกตามช่วง และทางลัดท้ายหน้า
+// Daily Quiz อยู่ใน daily.js เมฆอยู่ใน sky.js ข้อความจางอยู่ใน fade.js
 
 // ข้อความในกรอบ "วันนี้" ตอนที่ยังไม่ได้เริ่ม แก้ได้ตามใจ
 const notYetMessage = 'ยังไม่ได้เริ่ม ทำสักนิดก็ยังดี';
@@ -18,12 +19,14 @@ function showHome() {
   button.hidden = !next;
   find('allDone').hidden = Boolean(next);
   if (next) {
-    const word = data.answers.length === 0 ? 'เริ่มเรียน' : 'เรียนต่อ';
+    const word = data.answers.every(isDaily) ? 'เริ่มเรียน' : 'เรียนต่อ';
     button.textContent = word + ': บทที่ ' + next.id;
     button.href = linkOf(next);
   }
+  showDaily();
   showToday(data.answers);
   showStages(passed, next);
+  showEnd(next);
 }
 
 // สรุปของวันนี้ คนที่ยังไม่เคยเรียนไม่ต้องแสดง
@@ -53,33 +56,78 @@ function showToday(answers) {
   }
 }
 
+// ---------- การ์ดบทเรียน ----------
+
+// การ์ดช่วงบทเรียนแบบลอย กดแล้วการ์ดของแต่ละบทคลี่ออกมาซ้อนกันเป็นชั้น
+
+let openStage = ''; // ช่วงที่คลี่อยู่ ว่างคือปิดหมด
+
+// การ์ดของ 1 บท
+function makeCard(box, lesson, passed, next) {
+  const card = addText(box, 'a', '');
+  card.className = lesson === next ? 'sheet isNext' : 'sheet';
+  card.href = linkOf(lesson);
+  const top = addText(card, 'span', '');
+  top.className = 'sheetTop';
+  addText(top, 'span', 'บทที่ ' + lesson.id);
+  addText(top, 'span', passed.has(lesson.id) ? '*✓ ผ่านแล้ว*' : lesson.time);
+  addText(card, 'strong', lesson.title.replace(/ ๆ/g, '\u00a0ๆ'));
+  const isNext = lesson === next;
+  const action = addText(card, 'span', isNext ? 'เรียนบทนี้ต่อ' : passed.has(lesson.id) ? 'ทบทวนบทนี้' : 'เปิดบทนี้');
+  action.className = isNext ? 'sheetGo next' : 'sheetGo';
+  return card;
+}
+
 function showStages(passed, next) {
   const box = find('lessons');
-  // จำช่วงที่เปิดอยู่ไว้ เผื่อหน้านี้แสดงใหม่หลังรับประวัติออนไลน์
-  const opened = [...box.querySelectorAll('details[open]')].map(item => item.dataset.stage);
   box.replaceChildren();
-
-  for (const stage of new Set(lessonList.map(item => item.stage))) {
+  [...new Set(lessonList.map(item => item.stage))].forEach((stage, index) => {
     const lessons = lessonList.filter(item => item.stage === stage);
     const count = lessons.filter(item => passed.has(item.id)).length;
 
-    const group = addText(box, 'details', '');
-    group.className = 'block stage';
-    group.dataset.stage = stage;
-    group.open = opened.includes(stage) || lessons.includes(next);
+    const group = addText(box, 'section', '');
+    group.className = 'pile';
+    const lid = addText(group, 'button', '');
+    lid.className = 'lid';
+    lid.setAttribute('aria-expanded', 'false');
+    const number = addText(lid, 'span', String(index + 1));
+    number.className = 'lidNumber';
+    const words = addText(lid, 'span', '');
+    words.className = 'lidWords';
+    addText(words, 'strong', stage.replace(/^ช่วงที่ \d+: /, ''));
+    const info = addText(words, 'span', '');
+    info.className = 'lidInfo';
+    const first = lessons[0].id;
+    const last = lessons[lessons.length - 1].id;
+    addText(info, 'span', 'บท ' + (first === last ? first : first + '-' + last));
+    const result = 'ผ่าน ' + count + '/' + lessons.length;
+    addText(info, 'span', count === lessons.length ? '*✓ ' + result + '*' : result);
+    const bar = addText(words, 'span', '');
+    bar.className = 'bar';
+    addText(bar, 'i', '').style.width = (count / lessons.length * 100) + '%';
 
-    const summary = addText(group, 'summary', '');
-    addText(summary, 'strong', stage);
-    const result = 'ผ่าน ' + count + '/' + lessons.length + ' บท';
-    addText(summary, 'span', count === lessons.length ? '*✓ ' + result + '*' : result);
-
-    for (const lesson of lessons) {
-      const link = addText(group, 'a', '');
-      link.href = linkOf(lesson);
-      addText(link, 'strong', lesson.id + '. ' + lesson.title);
-      addText(link, 'span', passed.has(lesson.id) ? '*✓ ผ่านแล้ว*' : lesson.time);
-    }
-  }
+    const sheets = addText(group, 'div', '');
+    sheets.className = 'sheets';
+    const show = isOpen => {
+      if (isOpen === group.classList.contains('open')) {
+        return;
+      }
+      group.classList.toggle('open', isOpen);
+      lid.setAttribute('aria-expanded', String(isOpen));
+      sheets.replaceChildren();
+      if (isOpen) {
+        lessons.forEach((lesson, order) => {
+          makeCard(sheets, lesson, passed, next).style.setProperty('--order', order);
+        });
+      }
+    };
+    show(openStage === stage);
+    group.addEventListener('stage-change', () => show(openStage === stage));
+    lid.onclick = () => {
+      openStage = openStage === stage ? '' : stage; // เปิดทีละช่วง หน้าจะได้ไม่ยาว
+      box.querySelectorAll('.pile').forEach(pile => pile.dispatchEvent(new Event('stage-change')));
+    };
+  });
 }
 
 // คนที่ล็อกอิน: รับประวัติจากเครื่องอื่น แล้วแสดงใหม่ถ้ามีอะไรเปลี่ยน
@@ -94,6 +142,38 @@ async function updateHome() {
   }
 }
 
+// ---------- ท้ายหน้า ----------
+
+// ปุ่มใหญ่ท้ายหน้าไปบทเดียวกับปุ่มด้านบน
+function showEnd(next) {
+  find('endGo').hidden = !next;
+  find('endGo').textContent = find('continue').textContent;
+  find('endGo').href = find('continue').href;
+  find('endNote').textContent = next ? next.title + ' ' + next.time : '✓ ผ่านครบทุกบทแล้ว';
+  find('accountLink').textContent = historyUser() ? 'บัญชีของฉัน' : 'เข้าสู่ระบบ';
+}
+
+function scrollStyle() {
+  return matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+}
+
+// กดชื่อช่วง: เลื่อนขึ้นไปแล้วคลี่การ์ดของช่วงนั้น
+[...new Set(lessonList.map(item => item.stage))].forEach((stage, index) => {
+  const button = addText(find('mapStages'), 'button', stage.replace(/^ช่วงที่ \d+: /, ''));
+  button.onclick = () => {
+    const lid = document.querySelectorAll('.lid')[index];
+    if (openStage !== stage) {
+      lid.click();
+    }
+    lid.parentNode.scrollIntoView({ behavior: scrollStyle() });
+    lid.focus({ preventScroll: true });
+  };
+});
+
+find('toTop').onclick = () => window.scrollTo({ top: 0, behavior: scrollStyle() });
+
+// ---------- เริ่มทำงาน ----------
+
 showHome();
 updateHome();
 
@@ -107,6 +187,7 @@ window.addEventListener('pageshow', event => {
 // เปิดหน้านี้ค้างไว้ข้ามวัน: กลับมาดูแล้วต้องเป็นของวันใหม่
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden) {
+    showDaily();
     showToday(loadHistory().answers);
   }
 });

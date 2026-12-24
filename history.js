@@ -222,6 +222,13 @@ function countStreak(answers) {
   return count;
 }
 
+// คำตอบของ Daily Quiz มีรหัสขึ้นต้นด้วย d- เช่น d-001 หรือ d-7-14 (ข้อ 7-14 จากบทเรียน)
+const dailyStart = 'd-';
+
+function isDaily(item) {
+  return item.id.startsWith(dailyStart);
+}
+
 // เลขบทจากรหัสข้อ เช่น '2-05r' คือบทที่ 2
 function lessonOf(id) {
   return Number(id.split('-')[0]);

@@ -6,28 +6,82 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>อังกฤษวันละนิด</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 
 <body>
-  <main>
+  <nav class="pill" aria-label="เมนู">
+    <span class="logo" aria-hidden="true">a</span>
+    <a href="stats.html">การเรียนของฉัน</a>
+    <a href="tips.html">เคล็ดลับ</a>
+  </nav>
+
+  <section class="hero">
+    <canvas id="sky" aria-hidden="true"></canvas>
     <h1>เรียนรู้ภาษาอังกฤษ</h1>
-    <div id="shortcuts">
-      <a class="main second" href="stats.html">การเรียนของฉัน</a>
-      <a class="main second" href="tips.html">เคล็ดลับ</a>
+    <p class="lead">เริ่มจากศูนย์ วันละไม่กี่นาที</p>
+    <div class="hello" aria-hidden="true" lang="en">Welcome</div>
+
+    <div class="card">
+      <!-- โจทย์วันละ 1 ข้อ (daily.js) แล้วตามด้วยสรุปของวันนี้ -->
+      <div id="daily" hidden></div>
+      <div id="today" class="block" hidden></div>
     </div>
-    <div id="today" class="block" hidden></div>
+  </section>
+
+  <main>
     <a id="continue" class="main" href="lesson.html?id=1">เริ่มเรียน: บทที่ 1</a>
     <p id="allDone" hidden>✓ ผ่านครบทุกบทแล้ว เก่งมาก เลือกบทไหนมาทวนก็ได้</p>
+    <h2>บทเรียนทั้งหมด</h2>
     <div id="lessons"></div>
   </main>
+
+  <!-- ท้ายหน้า: ไปได้ทุกที่จากตรงนี้ -->
+  <footer class="end">
+    <h2>พร้อมเรียนต่อหรือยัง</h2>
+    <div class="hill">
+      <a id="endGo" class="main" href="lesson.html?id=1"></a>
+      <p id="endNote"></p>
+    </div>
+    <nav class="map" aria-label="ไปทุกหน้า">
+      <div>
+        <h3>เรียน</h3>
+        <a href="lesson.html?review=1">ทบทวนเรื่องที่พลาด</a>
+        <a href="exam.html?id=34">ข้อสอบจำลอง</a>
+      </div>
+      <div>
+        <h3>ตัวช่วยจำ</h3>
+        <a href="tips.html">เคล็ดลับ</a>
+        <a href="verbs.html">กริยา 3 ช่อง</a>
+        <a href="verb-drill.html">ฝึกจำกริยา 3 ช่อง</a>
+      </div>
+      <div>
+        <h3>ของฉัน</h3>
+        <a href="stats.html">การเรียนของฉัน</a>
+        <a id="accountLink" href="login.html">เข้าสู่ระบบ</a>
+      </div>
+      <div id="mapStages">
+        <h3>บทเรียน</h3>
+      </div>
+    </nav>
+    <div class="last">
+      <span>อังกฤษวันละนิด</span>
+      <button id="toTop">กลับขึ้นบน</button>
+    </div>
+  </footer>
 
   <script src="common.js"></script>
   <script src="lessons/list.js"></script>
   <script src="lessons/rules.js"></script>
+  <script src="lessons/daily.js"></script>
   <script src="history.js"></script>
   <script src="online.js"></script>
   <script src="sync.js"></script>
+  <script src="daily.js"></script>
   <script src="home.js"></script>
+  <script src="sky.js"></script>
+  <script src="fade.js"></script>
 </body>
 
 </html>

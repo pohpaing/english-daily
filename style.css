@@ -327,20 +327,6 @@ button.after {
   white-space: pre-line;
 }
 
-/* ปุ่มลัดในหน้าแรก วางข้างกัน 2 ปุ่ม */
-#shortcuts {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 10px;
-  margin-bottom: 16px;
-}
-
-#shortcuts a {
-  margin: 0;
-  padding: 10px 6px;
-  border: 2px solid var(--accent);
-}
-
 a.second {
   color: var(--accent);
   background: var(--base);
@@ -371,28 +357,6 @@ a.second {
   display: inline-block;
   padding: 8px 0;
   color: var(--accent);
-}
-
-/* หน้าแรก: กดชื่อช่วงเพื่อดูบทข้างใน */
-.stage summary strong {
-  display: inline;
-}
-
-.stage summary > span {
-  display: block;
-  padding-left: 20px;
-}
-
-.stage a {
-  display: block;
-  padding: 12px 0;
-  border-top: 2px solid var(--base);
-  color: var(--text);
-  text-decoration: none;
-}
-
-.stage a > span {
-  display: block;
 }
 
 /* หน้าข้อสอบ: ปุ่มล่าง 2 ปุ่ม และปุ่มเลขข้อ */
