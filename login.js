@@ -1,6 +1,12 @@
 // หน้าเข้าสู่ระบบ: กรอกอีเมล -> กรอกรหัส -> เข้าสู่ระบบแล้ว
 
 const waitSeconds = 60; // ต้องรอกี่วินาทีจึงขอรหัสใหม่ได้ (Supabase กำหนดไว้ 60)
+
+// อีเมลเตือน: ยังส่งไม่ได้ จึงแสดงเฉพาะตอนเปิด login.html?try=1 ส่งได้แล้วเปลี่ยน false เป็น true
+const reminderReady = false;
+const reminderOnText = '✓ เปิดอยู่ เราจะส่งอีเมลตอน 1 ทุ่ม เฉพาะวันที่ยังไม่ได้เรียน';
+const reminderOffText = 'ปิดอยู่ ถ้าเปิด เราจะส่งอีเมลตอน 1 ทุ่ม เฉพาะวันที่ยังไม่ได้เรียน';
+
 let email = '';
 let timer = null;
 let canResendAt = 0; // เวลาที่ขอรหัสใหม่ได้
@@ -38,7 +44,7 @@ function explain(error) {
   if (error.status >= 500) {
     return '✗ ระบบส่งอีเมลขัดข้อง ลองใหม่ภายหลัง' + detail;
   }
-  if (!error.status) {
+  if (!error.status && !error.code) {
     return '✗ ต่ออินเทอร์เน็ตไม่ได้ ตรวจแล้วลองใหม่' + detail;
   }
   return '✗ ทำไม่สำเร็จ ลองใหม่อีกครั้ง' + detail;
@@ -109,7 +115,51 @@ function showMember(user) {
     find('guestBox').hidden = false;
   }
   updateHistory();
+  loadReminder();
 }
+
+// ---------- อีเมลเตือน ----------
+// ในตาราง reminders มีแถวของเรา = เปิด ไม่มี = ปิด
+
+let reminderOn = false;
+
+function showReminder(isOn) {
+  reminderOn = isOn;
+  find('reminderText').textContent = isOn ? reminderOnText : reminderOffText;
+  find('reminderButton').textContent = isOn ? 'ปิดการเตือน' : 'เปิดการเตือน';
+  find('reminderBox').hidden = false;
+}
+
+async function loadReminder() {
+  find('reminderBox').hidden = true;
+  if (!reminderReady && !new URLSearchParams(location.search).has('try')) {
+    return;
+  }
+  const user = historyUser();
+  const result = await online.from('reminders').select('user_id').eq('user_id', user);
+  if (result.error) {
+    console.warn('อ่านการเตือนไม่ได้', result.error); // ไม่รู้ว่าเปิดหรือปิด จึงไม่แสดง
+    return;
+  }
+  if (historyUser() === user) {
+    showReminder(result.data.length > 0);
+  }
+}
+
+find('reminderButton').onclick = async () => {
+  const user = historyUser();
+  const table = online.from('reminders');
+  const turnOn = !reminderOn;
+  const done = await ask(() => turnOn
+    ? table.upsert({ user_id: user }, { onConflict: 'user_id', ignoreDuplicates: true })
+    : table.delete().eq('user_id', user));
+  if (done) {
+    showReminder(turnOn);
+    showMessage(turnOn ? '✓ เปิดการเตือนแล้ว' : '✓ ปิดการเตือนแล้ว');
+  }
+};
+
+// ---------- ประวัติ ----------
 
 // ส่งและรับประวัติ แล้วบอกผล
 async function updateHistory() {
