@@ -248,6 +248,7 @@ function showDays() {
 // ถามก่อนลบเสมอ
 function showDelete(box) {
   const area = addText(box, 'div', '');
+  area.className = 'ask';
   const start = addText(area, 'button', 'ลบประวัติทั้งหมด');
   start.onclick = () => {
     area.replaceChildren();

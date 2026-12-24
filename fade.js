@@ -48,5 +48,6 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   window.addEventListener('resize', askFade);
   new ResizeObserver(askFade).observe(document.body); // หน้ายาวขึ้นหรือสั้นลง เช่น ตอนคลี่การ์ด
   new MutationObserver(askFade).observe(find('lessons'), { childList: true, subtree: true });
+  document.addEventListener('animationend', askFade); // วัดใหม่หลังเด้งจบ ตำแหน่งจะได้ตรง
   askFade();
 }

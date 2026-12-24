@@ -62,6 +62,29 @@ function showToday(answers) {
 
 let openStage = ''; // ช่วงที่คลี่อยู่ ว่างคือปิดหมด
 
+const foldTime = 600; // ใช้เวลาเก็บการ์ดกี่มิลลิวินาที
+
+// เปิดทีละช่วง หน้าจะได้ไม่ยาว ส่วน isQuick คือปิดช่วงเก่าทันที ใช้เมื่อต้องเลื่อนหน้าไปด้วย
+function openOnly(stage, isQuick = false) {
+  openStage = stage;
+  document.querySelectorAll('.pile').forEach(pile => {
+    pile.dispatchEvent(new CustomEvent('stage-change', { detail: isQuick }));
+  });
+}
+
+// การ์ดเด้งกลับเข้าไปหลังกล่อง และกล่องล่าง ๆ เลื่อนขึ้นมาพร้อมกัน
+function foldCards(group, sheets) {
+  const height = sheets.offsetHeight;
+  group.style.setProperty('--fold-time', foldTime + 'ms');
+  group.classList.add('folding');
+  for (const card of sheets.children) {
+    card.style.setProperty('--back', 10 - card.offsetTop + 'px');
+  }
+  sheets.style.height = height + 'px';
+  sheets.offsetWidth; // ให้เบราว์เซอร์รับรู้ความสูงเดิมก่อน แล้วค่อยหด
+  sheets.style.height = 0;
+}
+
 // การ์ดของ 1 บท
 function makeCard(box, lesson, passed, next) {
   const card = addText(box, 'a', '');
@@ -108,25 +131,35 @@ function showStages(passed, next) {
 
     const sheets = addText(group, 'div', '');
     sheets.className = 'sheets';
-    const show = isOpen => {
+    let folding = 0;
+    const show = (isOpen, isQuick) => {
       if (isOpen === group.classList.contains('open')) {
         return;
       }
+      clearTimeout(folding);
+      group.classList.remove('folding');
+      sheets.style.height = '';
       group.classList.toggle('open', isOpen);
       lid.setAttribute('aria-expanded', String(isOpen));
-      sheets.replaceChildren();
       if (isOpen) {
+        sheets.replaceChildren();
         lessons.forEach((lesson, order) => {
           makeCard(sheets, lesson, passed, next).style.setProperty('--order', order);
         });
+      } else if (isQuick || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        sheets.replaceChildren();
+      } else {
+        foldCards(group, sheets);
+        folding = setTimeout(() => {
+          group.classList.remove('folding');
+          sheets.style.height = '';
+          sheets.replaceChildren();
+        }, foldTime);
       }
     };
     show(openStage === stage);
-    group.addEventListener('stage-change', () => show(openStage === stage));
-    lid.onclick = () => {
-      openStage = openStage === stage ? '' : stage; // เปิดทีละช่วง หน้าจะได้ไม่ยาว
-      box.querySelectorAll('.pile').forEach(pile => pile.dispatchEvent(new Event('stage-change')));
-    };
+    group.addEventListener('stage-change', event => show(openStage === stage, event.detail));
+    lid.onclick = () => openOnly(openStage === stage ? '' : stage);
   });
 }
 
@@ -162,9 +195,7 @@ function scrollStyle() {
   const button = addText(find('mapStages'), 'button', stage.replace(/^ช่วงที่ \d+: /, ''));
   button.onclick = () => {
     const lid = document.querySelectorAll('.lid')[index];
-    if (openStage !== stage) {
-      lid.click();
-    }
+    openOnly(stage, true);
     lid.parentNode.scrollIntoView({ behavior: scrollStyle() });
     lid.focus({ preventScroll: true });
   };

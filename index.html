@@ -8,9 +8,19 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="home.css">
+  <script>
+    // กลับมาจากบทเรียน: บังหน้าไว้ก่อน แล้ว slide.js จะเลื่อนลิ้นชักเก็บ
+    try {
+      if (sessionStorage.getItem('english-daily-slide') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('covered');
+      }
+    } catch (error) {
+      // แสดงแบบปกติ
+    }
+  </script>
 </head>
 
-<body>
+<body class="starting">
   <nav class="pill" aria-label="เมนู">
     <span class="logo" aria-hidden="true">a</span>
     <a href="stats.html">การเรียนของฉัน</a>
@@ -80,6 +90,8 @@
   <script src="sync.js"></script>
   <script src="daily.js"></script>
   <script src="home.js"></script>
+  <script src="slide.js"></script>
+  <script src="move.js"></script>
   <script src="sky.js"></script>
   <script src="fade.js"></script>
 </body>
