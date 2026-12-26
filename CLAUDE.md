@@ -57,6 +57,7 @@
 - common.js ฟังก์ชันที่ใช้หลายหน้า, history.js บันทึกและสรุปประวัติในเบราว์เซอร์ (localStorage)
 - login.html + login.js หน้าเข้าสู่ระบบ, online.js ต่อกับ Supabase, sync.js ส่งและรับประวัติ
 - database/ คำสั่ง SQL ที่เจ้าของรันเองใน Supabase แก้แล้วต้องบอกให้เจ้าของรันใหม่
+- report.js ปุ่ม "แจ้งข้อนี้" ใต้เฉลยในหน้าบทเรียน เก็บเป็นยอดนับใน Supabase ไม่เก็บว่าใครแจ้ง เหตุผลต้องตรงกับ database/reports.sql เจ้าของดูข้อที่ถูกแจ้งและสุขภาพเว็บด้วย `select * from site_health();` ใน SQL Editor
 - server/remind.ts โปรแกรมส่งอีเมลเตือนบน Supabase (Edge Function ชื่อ remind ปิด Verify JWT) แก้แล้วต้องบอกให้เจ้าของวางใหม่และกด Deploy ความลับอยู่ใน Edge Function Secrets: GMAIL_USER, GMAIL_PASSWORD, REMIND_KEY
 - stop.html + stop.js หน้าปิดการเตือนจากลิงก์ท้ายอีเมล รหัสอยู่หลัง #
 - pictures/ รูปประกอบ (.svg ไฟล์ละรูป) ใส่ในคำสอนด้วย `pictures` ใน teach 2 รูป (ดูบทที่ 3 ตอนที่ 3) หรือ 3 รูปเทียบขนาด (ดูบทที่ 16 ตอนที่ 3) สีเขียนเป็นรหัสในไฟล์รูป ถ้าเปลี่ยน --text หรือ --accent ต้องแก้ในรูปด้วย

@@ -348,6 +348,7 @@ function showQuestion() {
   find('translation').textContent = '';
   find('summary').textContent = '';
   find('sentence').textContent = '';
+  find('report').replaceChildren();
   find('next').hidden = true;
 
   let label = 'ข้อ ' + (current + 1) + ' จาก ' + part.questions.length;
@@ -471,6 +472,7 @@ function check(number) {
   if (q.thai) {
     find('translation').textContent = 'แปล: ' + q.thai;
   }
+  showReport(find('report'), q);
 
   // นับคะแนนเฉพาะข้อหลัก
   if (isCorrect && !retrying) {

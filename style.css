@@ -449,6 +449,24 @@ button.after {
   white-space: pre-line;
 }
 
+/* ปุ่มแจ้งข้อนี้ เว้นที่ล่างไว้ เลื่อนมาแล้วจะได้ไม่ถูกปุ่มล่างจอบัง */
+#report .block {
+  margin-top: 8px;
+  scroll-margin-bottom: 130px;
+}
+
+#report .block strong {
+  margin-bottom: 8px;
+}
+
+#report .block button:last-child {
+  margin-bottom: 0;
+}
+
+#report p:empty {
+  margin: 0;
+}
+
 a.second {
   color: var(--button);
   background: var(--surface);
@@ -709,6 +727,7 @@ a.more {
   .ask > *,
   #quiz > :not(#choices, [aria-live]),
   #result,
+  #report > *,
   #translation:not(:empty),
   #summary:not(:empty),
   #sentence:not(:empty),
